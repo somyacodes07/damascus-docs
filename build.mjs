@@ -161,7 +161,10 @@ async function main() {
 
     <div class="pillars-grid">
       <div class="pillar-card">
-        <div class="pillar-icon">👁️</div>
+        <svg class="pillar-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+          <circle cx="12" cy="12" r="3"></circle>
+        </svg>
         <h2 class="pillar-title">Vision & Mission</h2>
         <p class="pillar-desc">Explore the core philosophy, mission statement, and long-term objectives of the Damascus platform.</p>
         <a href="00-Vision/Mission.html" style="margin-top: auto; display: inline-flex; align-items: center; gap: 4px; font-size: 14px; font-weight: 600;">
@@ -170,7 +173,12 @@ async function main() {
         </a>
       </div>
       <div class="pillar-card">
-        <div class="pillar-icon">🔬</div>
+        <svg class="pillar-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          <line x1="11" y1="8" x2="11" y2="14"></line>
+          <line x1="8" y1="11" x2="14" y2="11"></line>
+        </svg>
         <h2 class="pillar-title">Research & Analysis</h2>
         <p class="pillar-desc">Deep dives into AI operating systems, multi-agent systems, memory architectures, and self-improving agents.</p>
         <a href="01-Research/AI-Operating-Systems.html" style="margin-top: auto; display: inline-flex; align-items: center; gap: 4px; font-size: 14px; font-weight: 600;">
@@ -179,7 +187,12 @@ async function main() {
         </a>
       </div>
       <div class="pillar-card">
-        <div class="pillar-icon">🏗️</div>
+        <svg class="pillar-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="3" width="7" height="9"></rect>
+          <rect x="14" y="3" width="7" height="5"></rect>
+          <rect x="14" y="12" width="7" height="9"></rect>
+          <rect x="3" y="16" width="7" height="5"></rect>
+        </svg>
         <h2 class="pillar-title">Core Architecture</h2>
         <p class="pillar-desc">Understand the Damascus Core, workspace system, orchestration layer, and dynamic tool management.</p>
         <a href="02-Architecture/Core-System.html" style="margin-top: auto; display: inline-flex; align-items: center; gap: 4px; font-size: 14px; font-weight: 600;">
@@ -188,7 +201,10 @@ async function main() {
         </a>
       </div>
       <div class="pillar-card">
-        <div class="pillar-icon">⚙️</div>
+        <svg class="pillar-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="4 17 10 11 4 5"></polyline>
+          <line x1="12" y1="19" x2="20" y2="19"></line>
+        </svg>
         <h2 class="pillar-title">Implementation</h2>
         <p class="pillar-desc">Details on the CLI/TUI design, development setup, code structure, configuration, and API specifications.</p>
         <a href="03-Implementation/Project-Structure.html" style="margin-top: auto; display: inline-flex; align-items: center; gap: 4px; font-size: 14px; font-weight: 600;">
@@ -197,7 +213,12 @@ async function main() {
         </a>
       </div>
       <div class="pillar-card">
-        <div class="pillar-icon">🚀</div>
+        <svg class="pillar-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+          <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+          <line x1="6" y1="6" x2="6.01" y2="6"></line>
+          <line x1="6" y1="18" x2="6.01" y2="18"></line>
+        </svg>
         <h2 class="pillar-title">Operations</h2>
         <p class="pillar-desc">Deployment guidelines, multi-environment strategies, telemetry setup, monitoring, and alerting configurations.</p>
         <a href="04-Operations/Deployment-Guide.html" style="margin-top: auto; display: inline-flex; align-items: center; gap: 4px; font-size: 14px; font-weight: 600;">
@@ -206,7 +227,13 @@ async function main() {
         </a>
       </div>
       <div class="pillar-card">
-        <div class="pillar-icon">🗺️</div>
+        <svg class="pillar-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="18" cy="18" r="3"></circle>
+          <circle cx="6" cy="6" r="3"></circle>
+          <circle cx="6" cy="18" r="3"></circle>
+          <path d="M18 15V9a4 4 0 0 0-4-4H9"></path>
+          <line x1="6" y1="9" x2="6" y2="15"></line>
+        </svg>
         <h2 class="pillar-title">Contributing</h2>
         <p class="pillar-desc">Information on contributing policies, coding standards, pull request flows, and the development roadmap.</p>
         <a href="05-Contributing/Contributing-Guide.html" style="margin-top: auto; display: inline-flex; align-items: center; gap: 4px; font-size: 14px; font-weight: 600;">
