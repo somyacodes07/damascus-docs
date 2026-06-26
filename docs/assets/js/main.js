@@ -27,37 +27,19 @@ document.addEventListener('DOMContentLoaded', () => {
 function initDiagrams() {
   document.querySelectorAll('pre > code.language-diagram').forEach(code => {
     const pre = code.parentElement;
-    const lines = code.textContent.split('\n').map(line => line.trimEnd()).filter(Boolean);
+    const rawText = code.textContent;
     const card = document.createElement('figure');
     card.className = 'architecture-diagram';
 
-    const body = document.createElement('div');
-    body.className = 'architecture-diagram-body';
+    const diagramPre = document.createElement('pre');
+    diagramPre.className = 'diagram-text-container';
 
-    let hasTree = false;
-    lines.forEach(line => {
-      if (/[├└]──?/.test(line)) {
-        hasTree = true;
-      }
-    });
-    body.classList.add(hasTree ? 'type-tree' : 'type-flow');
+    // Escape HTML and highlight connectors/tree lines
+    let html = escapeHTML(rawText);
+    html = html.replace(/(↓|↑|→|←|↔|⇄|⇅|▼|▲|►|◄|├|└|│|─|┌|┐|┼)/g, '<span class="diagram-accent">$1</span>');
 
-    lines.forEach(line => {
-      const row = document.createElement('div');
-      if (/^(↓|↑|→|←|↔|⇄|⇅|\+)$/.test(line.trim())) {
-        row.className = 'diagram-connector';
-      } else if (/^[↓↑→←↔⇄⇅]/.test(line.trim())) {
-        row.className = 'diagram-connector diagram-connector-label';
-      } else if (/[├└]──?/.test(line)) {
-        row.className = 'diagram-tree-row';
-      } else {
-        row.className = 'diagram-node';
-      }
-      row.textContent = line;
-      body.appendChild(row);
-    });
-
-    card.appendChild(body);
+    diagramPre.innerHTML = html;
+    card.appendChild(diagramPre);
     pre.replaceWith(card);
   });
 

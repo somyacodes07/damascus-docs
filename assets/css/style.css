@@ -782,69 +782,20 @@ article.doc-content tr:hover td {
   display: flex;
   flex-direction: column;
 }
-.architecture-diagram-body {
-  width: 100%;
-  max-width: 640px;
-  margin: 0 auto;
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-.architecture-diagram-body.type-flow {
-  align-items: center;
-}
-.architecture-diagram-body.type-tree {
-  align-items: flex-start;
-  padding-left: 12px;
-}
-.diagram-node {
-  padding: 10px 16px;
+.diagram-text-container {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  line-height: 1.55;
   color: var(--text-primary);
-  border: 1px solid var(--border-color);
-  background: var(--bg-secondary);
-  border-radius: 2px;
-  font-family: var(--font-mono);
-  font-size: 12px;
-  white-space: pre-wrap;
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  white-space: pre;
 }
-.type-flow .diagram-node {
-  width: fit-content;
-  min-width: 160px;
-  max-width: 540px;
-  text-align: center;
-}
-.type-tree .diagram-node {
-  width: fit-content;
-  min-width: 160px;
-  max-width: 540px;
-  text-align: left;
-}
-.diagram-connector {
-  padding: 4px 10px;
-  font-family: var(--font-mono);
+.diagram-accent {
   color: var(--accent-color);
   font-weight: 600;
-}
-.type-flow .diagram-connector {
-  text-align: center;
-}
-.type-tree .diagram-connector {
-  text-align: left;
-  padding-left: 16px;
-}
-.diagram-connector-label {
-  max-width: 540px;
-  color: var(--text-secondary);
-  font-weight: 400;
-}
-.diagram-tree-row {
-  width: 100%;
-  padding: 4px 0;
-  color: var(--text-secondary);
-  white-space: pre;
-  font-family: var(--font-mono);
-  font-size: 12px;
-  align-self: flex-start;
 }
 
 /* Mermaid Flowchart Custom Vibe Overrides */
