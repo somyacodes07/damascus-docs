@@ -34,13 +34,21 @@ function initDiagrams() {
     const body = document.createElement('div');
     body.className = 'architecture-diagram-body';
 
+    let hasTree = false;
+    lines.forEach(line => {
+      if (/[├└]──?/.test(line)) {
+        hasTree = true;
+      }
+    });
+    body.classList.add(hasTree ? 'type-tree' : 'type-flow');
+
     lines.forEach(line => {
       const row = document.createElement('div');
       if (/^(↓|↑|→|←|↔|⇄|⇅|\+)$/.test(line.trim())) {
         row.className = 'diagram-connector';
       } else if (/^[↓↑→←↔⇄⇅]/.test(line.trim())) {
         row.className = 'diagram-connector diagram-connector-label';
-      } else if (/[├└]──/.test(line)) {
+      } else if (/[├└]──?/.test(line)) {
         row.className = 'diagram-tree-row';
       } else {
         row.className = 'diagram-node';
