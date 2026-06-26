@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Configuration System | Damascus Docs</title>
+  <meta name="description" content="Damascus - Privacy-first, local-first intelligence operating system documentation">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    window.damascusMermaid = mermaid;
+  </script>
+</head>
+<body data-root="../">
+
+  <!-- Global Header -->
+  <header class="site-header">
+    <div class="brand">
+      <button class="mobile-header-btn" aria-label="Toggle sidebar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      <a href="../index.html" class="brand">
+        <div class="logo">D</div>
+        <span class="title">Damascus Docs</span>
+      </a>
+    </div>
+
+    <div class="header-controls">
+      <!-- Search Input Container -->
+      <div class="search-container">
+        <div class="search-input-wrapper">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="text" class="search-input" placeholder="Search docs..." aria-label="Search documentation">
+          <kbd class="search-shortcut">/</kbd>
+        </div>
+        
+        <!-- Results Dropdown -->
+        <div class="search-results-dropdown"></div>
+      </div>
+
+      <!-- Theme Switcher -->
+      <button class="theme-toggle-btn" aria-label="Toggle theme">
+        <!-- Sun (Light Theme Icon) -->
+        <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;">
+          <circle cx="12" cy="12" r="5"></circle>
+          <line x1="12" y1="1" x2="12" y2="3"></line>
+          <line x1="12" y1="21" x2="12" y2="23"></line>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+          <line x1="1" y1="12" x2="3" y2="12"></line>
+          <line x1="21" y1="12" x2="23" y2="12"></line>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+        <!-- Moon (Dark Theme Icon) -->
+        <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Overlay -->
+  <div class="sidebar-overlay"></div>
+
+  <!-- Layout Grid -->
+  <div class="layout-container">
+    
+    <!-- Left Navigation Sidebar -->
+    <aside class="site-sidebar">
+      <div class="sidebar-section">
+  <div class="sidebar-section-title">Vision</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../00-Vision/Mission.html" class="sidebar-nav-link ">Mission</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../00-Vision/Vision.html" class="sidebar-nav-link ">Damascus Vision</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../00-Vision/Why-Damascus.html" class="sidebar-nav-link ">Why Damascus Exists</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Research</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/AI-Operating-Systems.html" class="sidebar-nav-link ">AI Operating Systems</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Agent-Communication-Protocols.html" class="sidebar-nav-link ">Agent Communication Protocols</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Competitive-Landscape.html" class="sidebar-nav-link ">Competitive Landscape</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Hermes-Analysis.html" class="sidebar-nav-link ">Hermes Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Knowledge-Graphs.html" class="sidebar-nav-link ">Knowledge Graphs</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/LangGraph-Analysis.html" class="sidebar-nav-link ">LangGraph Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/MCP-Protocol-Analysis.html" class="sidebar-nav-link ">MCP Protocol Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Memory-Systems.html" class="sidebar-nav-link ">Memory Systems</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Multi-Agent-Systems.html" class="sidebar-nav-link ">Multi Agent Systems</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Odysseus-Analysis.html" class="sidebar-nav-link ">Odysseus Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/OpenHands-Analysis.html" class="sidebar-nav-link ">OpenHands Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Self-Improving-Agents.html" class="sidebar-nav-link ">Self Improving Agents</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Architecture</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Agent-Layer.html" class="sidebar-nav-link ">Agent Layer</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Benchmark-System.html" class="sidebar-nav-link ">Benchmark System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Core-System.html" class="sidebar-nav-link ">Core System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Event-System.html" class="sidebar-nav-link ">Event System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Evolution-Engine.html" class="sidebar-nav-link ">Evolution Engine</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/High-Level-Architecture.html" class="sidebar-nav-link ">High Level Architecture</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Memory-Architecture.html" class="sidebar-nav-link ">Memory Architecture</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Model-Abstraction-Layer.html" class="sidebar-nav-link ">Model Abstraction Layer</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Observability-System.html" class="sidebar-nav-link ">Observability System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Runtime-System.html" class="sidebar-nav-link ">Runtime System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Security-Architecture.html" class="sidebar-nav-link ">Security Architecture</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Tool-Layer.html" class="sidebar-nav-link ">Tool Layer</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Workspace-System.html" class="sidebar-nav-link ">Workspace System</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Implementation</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/API-Design-Guidelines.html" class="sidebar-nav-link ">API Design Guidelines</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Configuration-System.html" class="sidebar-nav-link active">Configuration System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Data-Models.html" class="sidebar-nav-link ">Data Models</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Development-Environment.html" class="sidebar-nav-link ">Development Environment</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Project-Structure.html" class="sidebar-nav-link ">Project Structure</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Technology-Stack.html" class="sidebar-nav-link ">Technology Stack</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Operations</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../04-Operations/Deployment-Guide.html" class="sidebar-nav-link ">Deployment Guide</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../04-Operations/Monitoring-And-Alerting.html" class="sidebar-nav-link ">Monitoring And Alerting</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Contributing</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../05-Contributing/Contributing-Guide.html" class="sidebar-nav-link ">Contributing Guide</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../05-Contributing/Roadmap.html" class="sidebar-nav-link ">Roadmap</a>
+    </li>
+  </ul>
+</div>
+
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      <div class="content-wrapper">
+        <article class="doc-content">
+          <div class="doc-meta"><span class="meta-badge">Version 0.1</span><span class="meta-badge status-implementation-guide">Implementation Guide</span><span class="meta-badge priority-high">Priority High</span></div> <h1 id="purpose">Purpose<a href="#purpose" class="heading-anchor">#</a></h1>
+<p>This document explains how Damascus manages configuration.</p>
+<p>Configuration controls how the platform behaves. It includes things like database connection strings, model provider keys, feature toggles, and workspace-level settings.</p>
+<p>Good configuration management means:</p>
+<ul>
+<li>Easy to change behavior without modifying code</li>
+<li>Different settings for development, testing, and production</li>
+<li>Secure handling of secrets (API keys, passwords)</li>
+<li>Clear documentation of every setting</li>
+</ul>
+<hr>
+<h1 id="configuration-hierarchy">Configuration Hierarchy<a href="#configuration-hierarchy" class="heading-anchor">#</a></h1>
+<p>Damascus uses a layered configuration system. Settings at higher layers override settings at lower layers.</p>
+<pre><code>Layer 1: Defaults (built into the code)
+↓ overridden by
+Layer 2: Configuration File (damascus.toml)
+↓ overridden by
+Layer 3: Environment Variables
+↓ overridden by
+Layer 4: Workspace Settings (stored in database)
+↓ overridden by
+Layer 5: Command Line Arguments
+</code></pre>
+<p>This means:</p>
+<ul>
+<li>Code has sensible defaults for everything</li>
+<li>Config files customize the deployment</li>
+<li>Environment variables override for specific environments</li>
+<li>Workspace settings let users customize their experience</li>
+<li>Command line arguments override everything (useful for debugging)</li>
+</ul>
+<hr>
+<h1 id="configuration-file">Configuration File<a href="#configuration-file" class="heading-anchor">#</a></h1>
+<p>Damascus uses a TOML configuration file.</p>
+<p>Default location: <code>~/.damascus/config.toml</code></p>
+<p>Example:</p>
+<pre><code class="language-toml">[server]
+host = &quot;0.0.0.0&quot;
+port = 8000
+workers = 4
+debug = false
+
+[database]
+url = &quot;postgresql://damascus:password@localhost:5432/damascus&quot;
+pool_size = 20
+max_overflow = 10
+
+[redis]
+url = &quot;redis://localhost:6379&quot;
+
+[qdrant]
+url = &quot;http://localhost:6333&quot;
+
+[nats]
+url = &quot;nats://localhost:4222&quot;
+
+[storage]
+type = &quot;minio&quot;
+endpoint = &quot;localhost:9000&quot;
+access_key = &quot;damascus&quot;
+# secret_key should be set via environment variable
+
+[models.ollama]
+enabled = true
+endpoint = &quot;http://localhost:11434&quot;
+default_model = &quot;llama3.1&quot;
+
+[models.openai]
+enabled = false
+# api_key should be set via environment variable
+
+[models.anthropic]
+enabled = false
+# api_key should be set via environment variable
+
+[evolution]
+enabled = true
+max_concurrent_experiments = 3
+auto_promote = false  # Require human approval for promotions
+
+[security]
+require_approval_for_tools = true
+sandbox_enabled = true
+audit_enabled = true
+
+[observability]
+tracing_enabled = true
+metrics_enabled = true
+log_level = &quot;info&quot;
+</code></pre>
+<hr>
+<h1 id="environment-variables">Environment Variables<a href="#environment-variables" class="heading-anchor">#</a></h1>
+<p>Every configuration setting can be set through environment variables.</p>
+<p>The naming convention is:</p>
+<pre><code>DAMASCUS_{SECTION}_{SETTING}
+</code></pre>
+<p>Examples:</p>
+<pre><code class="language-env"># Server
+DAMASCUS_SERVER_HOST=0.0.0.0
+DAMASCUS_SERVER_PORT=8000
+DAMASCUS_SERVER_DEBUG=true
+
+# Database
+DAMASCUS_DATABASE_URL=postgresql://damascus:password@localhost:5432/damascus
+
+# Redis
+DAMASCUS_REDIS_URL=redis://localhost:6379
+
+# Qdrant
+DAMASCUS_QDRANT_URL=http://localhost:6333
+
+# NATS
+DAMASCUS_NATS_URL=nats://localhost:4222
+
+# Model Providers (secrets)
+DAMASCUS_MODELS_OPENAI_API_KEY=sk-...
+DAMASCUS_MODELS_ANTHROPIC_API_KEY=sk-ant-...
+DAMASCUS_MODELS_GEMINI_API_KEY=...
+DAMASCUS_MODELS_OPENROUTER_API_KEY=...
+
+# Storage
+DAMASCUS_STORAGE_SECRET_KEY=your-minio-secret
+
+# Evolution
+DAMASCUS_EVOLUTION_ENABLED=true
+DAMASCUS_EVOLUTION_AUTO_PROMOTE=false
+
+# Security
+DAMASCUS_SECURITY_AUDIT_ENABLED=true
+
+# Observability
+DAMASCUS_OBSERVABILITY_LOG_LEVEL=debug
+</code></pre>
+<p>Environment variables always override config file values.</p>
+<hr>
+<h1 id="secrets-management">Secrets Management<a href="#secrets-management" class="heading-anchor">#</a></h1>
+<p>Secrets are sensitive values like API keys, passwords, and tokens.</p>
+<h2 id="rule-1-never-put-secrets-in-config-files">Rule 1: Never Put Secrets In Config Files<a href="#rule-1-never-put-secrets-in-config-files" class="heading-anchor">#</a></h2>
+<p>Config files may be committed to version control.</p>
+<p>Secrets should only exist in:</p>
+<ul>
+<li>Environment variables</li>
+<li>OS keychain</li>
+<li>Secret management tools</li>
+</ul>
+<hr>
+<h2 id="rule-2-never-log-secrets">Rule 2: Never Log Secrets<a href="#rule-2-never-log-secrets" class="heading-anchor">#</a></h2>
+<p>Damascus must never write secret values to logs, traces, or audit records.</p>
+<hr>
+<h2 id="rule-3-encrypt-secrets-at-rest">Rule 3: Encrypt Secrets At Rest<a href="#rule-3-encrypt-secrets-at-rest" class="heading-anchor">#</a></h2>
+<p>Secrets stored in the database (like workspace-level API keys) must be encrypted.</p>
+<hr>
+<h2 id="v1-secrets-management">V1: Secrets Management<a href="#v1-secrets-management" class="heading-anchor">#</a></h2>
+<p>For V1, Damascus supports:</p>
+<h3 id="environment-variables">Environment Variables<a href="#environment-variables" class="heading-anchor">#</a></h3>
+<p>The simplest approach. Good for development and single-user deployments.</p>
+<pre><code class="language-env">DAMASCUS_MODELS_OPENAI_API_KEY=sk-...
+</code></pre>
+<h3 id="os-keychain-integration">OS Keychain Integration<a href="#os-keychain-integration" class="heading-anchor">#</a></h3>
+<p>For desktop deployments, Damascus can store secrets in the operating system&#39;s keychain.</p>
+<ul>
+<li>macOS: Keychain Access</li>
+<li>Windows: Credential Manager</li>
+<li>Linux: libsecret / GNOME Keyring</li>
+</ul>
+<h3 id="encrypted-local-storage">Encrypted Local Storage<a href="#encrypted-local-storage" class="heading-anchor">#</a></h3>
+<p>For API keys configured through the UI, Damascus encrypts them before storing in PostgreSQL.</p>
+<hr>
+<h2 id="future-external-secret-providers">Future: External Secret Providers<a href="#future-external-secret-providers" class="heading-anchor">#</a></h2>
+<p>Future versions will support:</p>
+<ul>
+<li>HashiCorp Vault</li>
+<li>AWS Secrets Manager</li>
+<li>Azure Key Vault</li>
+<li>Google Secret Manager</li>
+</ul>
+<hr>
+<h1 id="workspace-settings">Workspace Settings<a href="#workspace-settings" class="heading-anchor">#</a></h1>
+<p>Users can customize settings at the workspace level through the UI.</p>
+<p>Workspace settings are stored in the database, not in config files.</p>
+<h2 id="examples">Examples<a href="#examples" class="heading-anchor">#</a></h2>
+<pre><code class="language-json">{
+  &quot;default_model&quot;: &quot;ollama/llama3.1&quot;,
+  &quot;preferred_coding_model&quot;: &quot;anthropic/claude-sonnet&quot;,
+  &quot;preferred_research_model&quot;: &quot;google/gemini-pro&quot;,
+  &quot;auto_save_memories&quot;: true,
+  &quot;memory_importance_threshold&quot;: 0.5,
+  &quot;evolution_enabled&quot;: true,
+  &quot;require_approval_for_promotions&quot;: true,
+  &quot;max_concurrent_workflows&quot;: 5,
+  &quot;theme&quot;: &quot;dark&quot;
+}
+</code></pre>
+<p>These settings apply to everything within that workspace.</p>
+<p>Different workspaces can have different settings.</p>
+<hr>
+<h1 id="feature-flags">Feature Flags<a href="#feature-flags" class="heading-anchor">#</a></h1>
+<p>Feature flags let you enable or disable features without changing code.</p>
+<h2 id="format">Format<a href="#format" class="heading-anchor">#</a></h2>
+<pre><code class="language-toml">[features]
+dynamic_team_generation = false
+active_research = false
+knowledge_graph = true
+evolution_arena = true
+mcp_gateway = false
+</code></pre>
+<p>Or via environment variables:</p>
+<pre><code class="language-env">DAMASCUS_FEATURES_DYNAMIC_TEAM_GENERATION=false
+DAMASCUS_FEATURES_ACTIVE_RESEARCH=false
+</code></pre>
+<h2 id="rules">Rules<a href="#rules" class="heading-anchor">#</a></h2>
+<ul>
+<li>New experimental features start with flag = false</li>
+<li>Features move to flag = true when they are stable</li>
+<li>Fully stable features eventually have their flags removed</li>
+<li>Feature flags should be simple booleans</li>
+</ul>
+<hr>
+<h1 id="environment-profiles">Environment Profiles<a href="#environment-profiles" class="heading-anchor">#</a></h1>
+<p>Damascus recognizes three standard environments:</p>
+<h2 id="development">Development<a href="#development" class="heading-anchor">#</a></h2>
+<pre><code class="language-env">DAMASCUS_ENV=development
+</code></pre>
+<p>Characteristics:</p>
+<ul>
+<li>Debug mode enabled</li>
+<li>Verbose logging</li>
+<li>Hot reload enabled</li>
+<li>All features available for testing</li>
+<li>Relaxed security (no approval required)</li>
+<li>Local model providers preferred</li>
+</ul>
+<hr>
+<h2 id="testing">Testing<a href="#testing" class="heading-anchor">#</a></h2>
+<pre><code class="language-env">DAMASCUS_ENV=testing
+</code></pre>
+<p>Characteristics:</p>
+<ul>
+<li>Separate test database</li>
+<li>Mocked external services</li>
+<li>Deterministic behavior where possible</li>
+<li>Full logging for debugging test failures</li>
+</ul>
+<hr>
+<h2 id="production">Production<a href="#production" class="heading-anchor">#</a></h2>
+<pre><code class="language-env">DAMASCUS_ENV=production
+</code></pre>
+<p>Characteristics:</p>
+<ul>
+<li>Debug mode disabled</li>
+<li>Structured JSON logging</li>
+<li>Performance optimized</li>
+<li>Full security enforcement</li>
+<li>Audit logging enabled</li>
+<li>Error reporting active</li>
+</ul>
+<hr>
+<h1 id="configuration-validation">Configuration Validation<a href="#configuration-validation" class="heading-anchor">#</a></h1>
+<p>When Damascus starts, it validates all configuration.</p>
+<h2 id="checks">Checks<a href="#checks" class="heading-anchor">#</a></h2>
+<ul>
+<li>All required settings have values</li>
+<li>Database URL is valid and reachable</li>
+<li>Redis is reachable</li>
+<li>At least one model provider is configured</li>
+<li>Secret values are not empty</li>
+<li>Port numbers are valid</li>
+<li>File paths exist</li>
+</ul>
+<h2 id="behavior-on-failure">Behavior On Failure<a href="#behavior-on-failure" class="heading-anchor">#</a></h2>
+<p>If a critical setting is missing or invalid:</p>
+<ul>
+<li>Damascus logs a clear error message explaining what is wrong</li>
+<li>Damascus refuses to start</li>
+<li>The error message tells you exactly how to fix the problem</li>
+</ul>
+<p>Example:</p>
+<pre><code>ERROR: DAMASCUS_DATABASE_URL is not set.
+Please set the DATABASE_URL environment variable or add [database] url to config.toml.
+Example: DAMASCUS_DATABASE_URL=postgresql://user:pass@localhost:5432/damascus
+</code></pre>
+<hr>
+<h1 id="key-insight">Key Insight<a href="#key-insight" class="heading-anchor">#</a></h1>
+<p>Configuration should be boring.</p>
+<p>It should work the way developers expect it to work.</p>
+<p>Environment variables override config files. Secrets never go in version control. Validation happens at startup, not at runtime.</p>
+<p>Damascus follows well-established patterns. No surprises. No clever tricks.</p>
+<p>The goal is to make configuration something you set up once and rarely think about again.</p>
+
+        </article>
+        <div class="doc-footer-nav">
+      <a href="../03-Implementation/API-Design-Guidelines.html" class="nav-card prev">
+        <span class="nav-card-label">Previous</span>
+        <span class="nav-card-title">API Design Guidelines</span>
+      </a>
+    
+      <a href="../03-Implementation/Data-Models.html" class="nav-card next">
+        <span class="nav-card-label">Next</span>
+        <span class="nav-card-title">Data Models</span>
+      </a>
+    </div>
+      </div>
+    </main>
+
+    <!-- Right Table of Contents Sidebar -->
+    
+    <aside class="site-toc">
+      <div class="toc-title">On this page</div>
+      <ul class="toc-list">
+        <li class="toc-item depth-2">
+  <a href="#rule-1-never-put-secrets-in-config-files" class="toc-link">Rule 1: Never Put Secrets In Config Files</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#rule-2-never-log-secrets" class="toc-link">Rule 2: Never Log Secrets</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#rule-3-encrypt-secrets-at-rest" class="toc-link">Rule 3: Encrypt Secrets At Rest</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#v1-secrets-management" class="toc-link">V1: Secrets Management</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#environment-variables" class="toc-link">Environment Variables</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#os-keychain-integration" class="toc-link">OS Keychain Integration</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#encrypted-local-storage" class="toc-link">Encrypted Local Storage</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#future-external-secret-providers" class="toc-link">Future: External Secret Providers</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#examples" class="toc-link">Examples</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#format" class="toc-link">Format</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#rules" class="toc-link">Rules</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#development" class="toc-link">Development</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#testing" class="toc-link">Testing</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#production" class="toc-link">Production</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#checks" class="toc-link">Checks</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#behavior-on-failure" class="toc-link">Behavior On Failure</a>
+</li>
+
+      </ul>
+    </aside>
+  
+
+  </div>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

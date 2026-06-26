@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roadmap | Damascus Docs</title>
+  <meta name="description" content="Damascus - Privacy-first, local-first intelligence operating system documentation">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    window.damascusMermaid = mermaid;
+  </script>
+</head>
+<body data-root="../">
+
+  <!-- Global Header -->
+  <header class="site-header">
+    <div class="brand">
+      <button class="mobile-header-btn" aria-label="Toggle sidebar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      <a href="../index.html" class="brand">
+        <div class="logo">D</div>
+        <span class="title">Damascus Docs</span>
+      </a>
+    </div>
+
+    <div class="header-controls">
+      <!-- Search Input Container -->
+      <div class="search-container">
+        <div class="search-input-wrapper">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="text" class="search-input" placeholder="Search docs..." aria-label="Search documentation">
+          <kbd class="search-shortcut">/</kbd>
+        </div>
+        
+        <!-- Results Dropdown -->
+        <div class="search-results-dropdown"></div>
+      </div>
+
+      <!-- Theme Switcher -->
+      <button class="theme-toggle-btn" aria-label="Toggle theme">
+        <!-- Sun (Light Theme Icon) -->
+        <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;">
+          <circle cx="12" cy="12" r="5"></circle>
+          <line x1="12" y1="1" x2="12" y2="3"></line>
+          <line x1="12" y1="21" x2="12" y2="23"></line>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+          <line x1="1" y1="12" x2="3" y2="12"></line>
+          <line x1="21" y1="12" x2="23" y2="12"></line>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+        <!-- Moon (Dark Theme Icon) -->
+        <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Overlay -->
+  <div class="sidebar-overlay"></div>
+
+  <!-- Layout Grid -->
+  <div class="layout-container">
+    
+    <!-- Left Navigation Sidebar -->
+    <aside class="site-sidebar">
+      <div class="sidebar-section">
+  <div class="sidebar-section-title">Vision</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../00-Vision/Mission.html" class="sidebar-nav-link ">Mission</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../00-Vision/Vision.html" class="sidebar-nav-link ">Damascus Vision</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../00-Vision/Why-Damascus.html" class="sidebar-nav-link ">Why Damascus Exists</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Research</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/AI-Operating-Systems.html" class="sidebar-nav-link ">AI Operating Systems</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Agent-Communication-Protocols.html" class="sidebar-nav-link ">Agent Communication Protocols</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Competitive-Landscape.html" class="sidebar-nav-link ">Competitive Landscape</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Hermes-Analysis.html" class="sidebar-nav-link ">Hermes Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Knowledge-Graphs.html" class="sidebar-nav-link ">Knowledge Graphs</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/LangGraph-Analysis.html" class="sidebar-nav-link ">LangGraph Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/MCP-Protocol-Analysis.html" class="sidebar-nav-link ">MCP Protocol Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Memory-Systems.html" class="sidebar-nav-link ">Memory Systems</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Multi-Agent-Systems.html" class="sidebar-nav-link ">Multi Agent Systems</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Odysseus-Analysis.html" class="sidebar-nav-link ">Odysseus Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/OpenHands-Analysis.html" class="sidebar-nav-link ">OpenHands Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Self-Improving-Agents.html" class="sidebar-nav-link ">Self Improving Agents</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Architecture</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Agent-Layer.html" class="sidebar-nav-link ">Agent Layer</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Benchmark-System.html" class="sidebar-nav-link ">Benchmark System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Core-System.html" class="sidebar-nav-link ">Core System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Event-System.html" class="sidebar-nav-link ">Event System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Evolution-Engine.html" class="sidebar-nav-link ">Evolution Engine</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/High-Level-Architecture.html" class="sidebar-nav-link ">High Level Architecture</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Memory-Architecture.html" class="sidebar-nav-link ">Memory Architecture</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Model-Abstraction-Layer.html" class="sidebar-nav-link ">Model Abstraction Layer</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Observability-System.html" class="sidebar-nav-link ">Observability System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Runtime-System.html" class="sidebar-nav-link ">Runtime System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Security-Architecture.html" class="sidebar-nav-link ">Security Architecture</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Tool-Layer.html" class="sidebar-nav-link ">Tool Layer</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Workspace-System.html" class="sidebar-nav-link ">Workspace System</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Implementation</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/API-Design-Guidelines.html" class="sidebar-nav-link ">API Design Guidelines</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Configuration-System.html" class="sidebar-nav-link ">Configuration System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Data-Models.html" class="sidebar-nav-link ">Data Models</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Development-Environment.html" class="sidebar-nav-link ">Development Environment</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Project-Structure.html" class="sidebar-nav-link ">Project Structure</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Technology-Stack.html" class="sidebar-nav-link ">Technology Stack</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Operations</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../04-Operations/Deployment-Guide.html" class="sidebar-nav-link ">Deployment Guide</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../04-Operations/Monitoring-And-Alerting.html" class="sidebar-nav-link ">Monitoring And Alerting</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Contributing</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../05-Contributing/Contributing-Guide.html" class="sidebar-nav-link ">Contributing Guide</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../05-Contributing/Roadmap.html" class="sidebar-nav-link active">Roadmap</a>
+    </li>
+  </ul>
+</div>
+
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      <div class="content-wrapper">
+        <article class="doc-content">
+          <div class="doc-meta"><span class="meta-badge">Version 0.1</span><span class="meta-badge status-strategic-document">Strategic Document</span><span class="meta-badge priority-high">Priority High</span></div> <h1 id="purpose">Purpose<a href="#purpose" class="heading-anchor">#</a></h1>
+<p>This document defines the phased development roadmap for Damascus.</p>
+<p>Building an intelligence operating system is a large undertaking. Trying to build everything at once would result in nothing being finished well.</p>
+<p>Instead, Damascus follows a phased approach:</p>
+<p>Build the foundation first. Add intelligence second. Evolve third.</p>
+<hr>
+<h1 id="philosophy">Philosophy<a href="#philosophy" class="heading-anchor">#</a></h1>
+<h2 id="ship-early-improve-always">Ship Early, Improve Always<a href="#ship-early-improve-always" class="heading-anchor">#</a></h2>
+<p>Each phase delivers working software.</p>
+<p>Not prototypes. Not demos. Working software that people can use.</p>
+<p>Each subsequent phase builds on the previous one.</p>
+<hr>
+<h2 id="boring-first-clever-later">Boring First, Clever Later<a href="#boring-first-clever-later" class="heading-anchor">#</a></h2>
+<p>V1 uses proven, stable technology.</p>
+<p>Innovation happens in the capabilities built on top of that technology.</p>
+<hr>
+<h2 id="depth-over-breadth">Depth Over Breadth<a href="#depth-over-breadth" class="heading-anchor">#</a></h2>
+<p>It is better to have three excellent capabilities than ten mediocre ones.</p>
+<hr>
+<h1 id="phase-overview">Phase Overview<a href="#phase-overview" class="heading-anchor">#</a></h1>
+<pre><code>Phase 1: Foundation (V1)
+├── Core Infrastructure
+├── Basic Workflow Execution
+├── Memory Layer (V1)
+├── CLI + TUI Interface
+└── Single Model Provider Support
+
+Phase 2: Intelligence (V2)
+├── Multi-Agent Teams
+├── Evolution Engine (V1)
+├── Benchmark System
+├── Research Layer
+├── Multi-Model Routing
+└── MCP Tool Integration
+
+Phase 3: Operating Layer (V3)
+├── Dynamic Team Generation
+├── Active Research Pipelines
+├── Advanced Evolution (Arena)
+├── Knowledge Graphs
+├── Cross-Workflow Learning
+└── Desktop Application (Tauri)
+</code></pre>
+<hr>
+<h1 id="phase-1-foundation-v1">Phase 1: Foundation (V1)<a href="#phase-1-foundation-v1" class="heading-anchor">#</a></h1>
+<p>Goal: Build a stable platform that can execute workflows with memory.</p>
+<p>Timeline: 3-4 months</p>
+<h2 id="milestone-11-core-infrastructure">Milestone 1.1: Core Infrastructure<a href="#milestone-11-core-infrastructure" class="heading-anchor">#</a></h2>
+<p>Build the base systems that everything else depends on.</p>
+<p>Deliverables:</p>
+<ul>
+<li>FastAPI backend with health checks</li>
+<li>PostgreSQL database with migrations</li>
+<li>Redis for working memory and caching</li>
+<li>NATS event bus (basic publish/subscribe)</li>
+<li>Docker Compose for all infrastructure</li>
+<li>Configuration system</li>
+<li>Basic logging and error handling</li>
+</ul>
+<p>Success criteria:</p>
+<ul>
+<li>All services start with one command</li>
+<li>Health check endpoint returns healthy</li>
+<li>Events can be published and received</li>
+</ul>
+<hr>
+<h2 id="milestone-12-workspace-and-workflow">Milestone 1.2: Workspace And Workflow<a href="#milestone-12-workspace-and-workflow" class="heading-anchor">#</a></h2>
+<p>Build the workspace system and basic workflow execution.</p>
+<p>Deliverables:</p>
+<ul>
+<li>Workspace CRUD operations</li>
+<li>Workflow definition format</li>
+<li>LangGraph runtime adapter</li>
+<li>Basic sequential workflow execution</li>
+<li>Workflow state management (start, pause, resume, cancel)</li>
+<li>Checkpoint and recovery</li>
+</ul>
+<p>Success criteria:</p>
+<ul>
+<li>A user can create a workspace</li>
+<li>A user can define a workflow</li>
+<li>A workflow can execute sequentially through multiple nodes</li>
+<li>A crashed workflow can be recovered from checkpoint</li>
+</ul>
+<hr>
+<h2 id="milestone-13-memory-layer-v1">Milestone 1.3: Memory Layer V1<a href="#milestone-13-memory-layer-v1" class="heading-anchor">#</a></h2>
+<p>Build the first version of the memory system.</p>
+<p>Deliverables:</p>
+<ul>
+<li>Working memory (Redis) for active execution state</li>
+<li>Episodic memory (PostgreSQL) for completed workflow records</li>
+<li>Semantic memory (Qdrant) for vector similarity search</li>
+<li>Basic memory storage and retrieval API</li>
+<li>Memory scoping by workspace</li>
+</ul>
+<p>Success criteria:</p>
+<ul>
+<li>Workflows can store memories</li>
+<li>Memories can be retrieved by semantic similarity</li>
+<li>Memories are isolated between workspaces</li>
+</ul>
+<hr>
+<h2 id="milestone-14-single-agent-execution">Milestone 1.4: Single Agent Execution<a href="#milestone-14-single-agent-execution" class="heading-anchor">#</a></h2>
+<p>Build basic single-agent workflow execution.</p>
+<p>Deliverables:</p>
+<ul>
+<li>Agent profile definitions</li>
+<li>Single model provider integration (Ollama)</li>
+<li>Basic tool integration (terminal, file system)</li>
+<li>Agent node execution within workflows</li>
+<li>Conversation history within workflow context</li>
+</ul>
+<p>Success criteria:</p>
+<ul>
+<li>An agent can research a topic and produce a summary</li>
+<li>An agent can write code to a file</li>
+<li>An agent can execute terminal commands</li>
+</ul>
+<hr>
+<h2 id="milestone-15-cli-and-tui">Milestone 1.5: CLI And TUI<a href="#milestone-15-cli-and-tui" class="heading-anchor">#</a></h2>
+<p>Build the primary user interface.</p>
+<p>Deliverables:</p>
+<ul>
+<li>CLI with workspace, workflow, memory, and config commands</li>
+<li>TUI dashboard showing active workflows</li>
+<li>TUI workflow execution view (live progress)</li>
+<li>TUI memory browser</li>
+<li>JSON output mode for scripting</li>
+<li><code>damascus</code> command installable via pip</li>
+</ul>
+<p>Success criteria:</p>
+<ul>
+<li>A user can manage workspaces from the command line</li>
+<li>A user can launch and monitor workflows from the TUI</li>
+<li>A user can browse memories from the TUI</li>
+<li>CLI output can be piped to other tools</li>
+</ul>
+<hr>
+<h2 id="v1-release-criteria">V1 Release Criteria<a href="#v1-release-criteria" class="heading-anchor">#</a></h2>
+<ul>
+<li>All Phase 1 milestones completed</li>
+<li>Test coverage above 80%</li>
+<li>Documentation complete for all features</li>
+<li>Docker deployment works on macOS and Linux</li>
+<li>At least 3 example workflows included</li>
+<li>No critical bugs</li>
+</ul>
+<hr>
+<h1 id="phase-2-intelligence-v2">Phase 2: Intelligence (V2)<a href="#phase-2-intelligence-v2" class="heading-anchor">#</a></h1>
+<p>Goal: Add multi-agent teams, evolution, and research capabilities.</p>
+<p>Timeline: 4-6 months after V1</p>
+<h2 id="milestone-21-multi-agent-teams">Milestone 2.1: Multi-Agent Teams<a href="#milestone-21-multi-agent-teams" class="heading-anchor">#</a></h2>
+<p>Build support for multiple agents collaborating within workflows.</p>
+<p>Deliverables:</p>
+<ul>
+<li>Multi-agent workflow nodes</li>
+<li>Agent role definitions (researcher, architect, coder, reviewer)</li>
+<li>Team composition configuration</li>
+<li>Inter-agent communication through shared state</li>
+<li>Agent performance tracking</li>
+</ul>
+<p>Success criteria:</p>
+<ul>
+<li>A workflow can use multiple specialized agents</li>
+<li>Agents can build on each other&#39;s work</li>
+<li>Agent performance is measurable</li>
+</ul>
+<hr>
+<h2 id="milestone-22-multi-model-routing">Milestone 2.2: Multi-Model Routing<a href="#milestone-22-multi-model-routing" class="heading-anchor">#</a></h2>
+<p>Build support for multiple AI model providers with intelligent routing.</p>
+<p>Deliverables:</p>
+<ul>
+<li>OpenAI, Anthropic, Gemini, OpenRouter provider adapters</li>
+<li>Model capability profiles</li>
+<li>Basic routing logic (select model by capability)</li>
+<li>Cost tracking per provider</li>
+<li>Fallback on provider failure</li>
+</ul>
+<p>Success criteria:</p>
+<ul>
+<li>Users can configure multiple providers</li>
+<li>The system selects appropriate models for tasks</li>
+<li>Provider failures do not crash workflows</li>
+</ul>
+<hr>
+<h2 id="milestone-23-mcp-tool-integration">Milestone 2.3: MCP Tool Integration<a href="#milestone-23-mcp-tool-integration" class="heading-anchor">#</a></h2>
+<p>Integrate the Model Context Protocol for extensible tool support.</p>
+<p>Deliverables:</p>
+<ul>
+<li>MCP client implementation</li>
+<li>Tool registration through MCP servers</li>
+<li>Tool permission system</li>
+<li>Tool execution logging</li>
+<li>At least 5 MCP server integrations</li>
+</ul>
+<p>Success criteria:</p>
+<ul>
+<li>Users can add tools through MCP</li>
+<li>Tool execution is logged and auditable</li>
+<li>Tool permissions are enforced</li>
+</ul>
+<hr>
+<h2 id="milestone-24-benchmark-system">Milestone 2.4: Benchmark System<a href="#milestone-24-benchmark-system" class="heading-anchor">#</a></h2>
+<p>Build the benchmark infrastructure for measuring workflow performance.</p>
+<p>Deliverables:</p>
+<ul>
+<li>Benchmark definition format</li>
+<li>Benchmark execution engine</li>
+<li>Benchmark result storage</li>
+<li>Benchmark comparison (before/after)</li>
+<li>At least 3 built-in benchmark suites</li>
+</ul>
+<p>Success criteria:</p>
+<ul>
+<li>A workflow&#39;s performance can be measured objectively</li>
+<li>Two workflow versions can be compared</li>
+<li>Results are stored and queryable</li>
+</ul>
+<hr>
+<h2 id="milestone-25-evolution-engine-v1">Milestone 2.5: Evolution Engine V1<a href="#milestone-25-evolution-engine-v1" class="heading-anchor">#</a></h2>
+<p>Build the first version of the Evolution Engine.</p>
+<p>Deliverables:</p>
+<ul>
+<li>Opportunity analysis (identify improvement candidates)</li>
+<li>Simple variant generation (parameter changes, node reordering)</li>
+<li>Experiment definitions</li>
+<li>Benchmark comparison between baseline and variants</li>
+<li>Promotion proposals</li>
+<li>Manual promotion with human approval</li>
+<li>Rollback capability</li>
+</ul>
+<p>Success criteria:</p>
+<ul>
+<li>The system can identify a workflow that might be improved</li>
+<li>The system can generate a variant</li>
+<li>The system can benchmark the variant against the baseline</li>
+<li>A human can approve or reject the promotion</li>
+<li>A failed promotion can be rolled back</li>
+</ul>
+<p>This is the most important milestone in the project.</p>
+<hr>
+<h2 id="milestone-26-research-layer">Milestone 2.6: Research Layer<a href="#milestone-26-research-layer" class="heading-anchor">#</a></h2>
+<p>Build basic research capabilities.</p>
+<p>Deliverables:</p>
+<ul>
+<li>Web search integration</li>
+<li>Document analysis</li>
+<li>Research memory storage</li>
+<li>Research workflow templates</li>
+<li>Finding extraction and storage</li>
+</ul>
+<p>Success criteria:</p>
+<ul>
+<li>Damascus can research a topic autonomously</li>
+<li>Research findings are stored in memory</li>
+<li>Future workflows can access past research</li>
+</ul>
+<hr>
+<h2 id="v2-release-criteria">V2 Release Criteria<a href="#v2-release-criteria" class="heading-anchor">#</a></h2>
+<ul>
+<li>All Phase 2 milestones completed</li>
+<li>Evolution Engine can demonstrably improve at least one workflow</li>
+<li>Multi-agent workflows work reliably</li>
+<li>Multiple model providers supported</li>
+<li>Benchmark system produces meaningful measurements</li>
+</ul>
+<hr>
+<h1 id="phase-3-operating-layer-v3">Phase 3: Operating Layer (V3)<a href="#phase-3-operating-layer-v3" class="heading-anchor">#</a></h1>
+<p>Goal: Transform Damascus from a tool into an intelligence operating layer.</p>
+<p>Timeline: 6-12 months after V2</p>
+<h2 id="milestone-31-dynamic-team-generation">Milestone 3.1: Dynamic Team Generation<a href="#milestone-31-dynamic-team-generation" class="heading-anchor">#</a></h2>
+<p>Instead of manually configuring teams, Damascus generates optimal teams based on task requirements.</p>
+<p>Deliverables:</p>
+<ul>
+<li>Task analysis for agent selection</li>
+<li>Dynamic team composition</li>
+<li>Team performance benchmarking</li>
+<li>Team evolution (evolve team structures)</li>
+</ul>
+<hr>
+<h2 id="milestone-32-advanced-evolution-arena">Milestone 3.2: Advanced Evolution (Arena)<a href="#milestone-32-advanced-evolution-arena" class="heading-anchor">#</a></h2>
+<p>Build the full Evolution Arena for controlled experimentation.</p>
+<p>Deliverables:</p>
+<ul>
+<li>Replay Arena (replay historical tasks)</li>
+<li>Shadow Arena (test against production inputs)</li>
+<li>Simulation Arena (simulated environments)</li>
+<li>Multi-metric evaluation</li>
+<li>Regression detection</li>
+<li>Automated promotion for low-risk improvements</li>
+</ul>
+<hr>
+<h2 id="milestone-33-active-research-pipelines">Milestone 3.3: Active Research Pipelines<a href="#milestone-33-active-research-pipelines" class="heading-anchor">#</a></h2>
+<p>Instead of research on demand, Damascus continuously discovers improvements.</p>
+<p>Deliverables:</p>
+<ul>
+<li>Paper monitoring (arxiv, etc.)</li>
+<li>Repository monitoring (GitHub, etc.)</li>
+<li>Technique extraction</li>
+<li>Automated experiment generation from research findings</li>
+<li>Research-driven evolution</li>
+</ul>
+<hr>
+<h2 id="milestone-34-knowledge-graphs">Milestone 3.4: Knowledge Graphs<a href="#milestone-34-knowledge-graphs" class="heading-anchor">#</a></h2>
+<p>Build the knowledge graph layer for relational memory.</p>
+<p>Deliverables:</p>
+<ul>
+<li>Apache AGE integration</li>
+<li>Entity and relationship extraction</li>
+<li>Temporal knowledge (facts change over time)</li>
+<li>Multi-hop reasoning</li>
+<li>Graph + vector hybrid retrieval</li>
+</ul>
+<hr>
+<h2 id="milestone-35-cross-workflow-learning">Milestone 3.5: Cross-Workflow Learning<a href="#milestone-35-cross-workflow-learning" class="heading-anchor">#</a></h2>
+<p>Enable learning that transfers across workflows.</p>
+<p>Deliverables:</p>
+<ul>
+<li>Procedural memory (learned strategies)</li>
+<li>Cross-workflow pattern detection</li>
+<li>Strategy recommendations</li>
+<li>Organizational learning metrics</li>
+</ul>
+<hr>
+<h2 id="milestone-36-desktop-application">Milestone 3.6: Desktop Application<a href="#milestone-36-desktop-application" class="heading-anchor">#</a></h2>
+<p>Build the Tauri desktop application for visual interaction.</p>
+<p>Deliverables:</p>
+<ul>
+<li>System tray agent</li>
+<li>Visual workflow builder</li>
+<li>Memory visualization</li>
+<li>Evolution dashboard</li>
+<li>Background daemon</li>
+</ul>
+<hr>
+<h2 id="v3-vision">V3 Vision<a href="#v3-vision" class="heading-anchor">#</a></h2>
+<p>At V3, Damascus should be able to:</p>
+<ul>
+<li>Execute complex tasks using dynamically generated teams</li>
+<li>Continuously improve its own performance through evolution</li>
+<li>Proactively research new techniques</li>
+<li>Maintain deep organizational knowledge through knowledge graphs</li>
+<li>Learn from every workflow execution</li>
+<li>Operate as a background intelligence layer on the user&#39;s machine</li>
+</ul>
+<hr>
+<h1 id="success-metrics-by-phase">Success Metrics By Phase<a href="#success-metrics-by-phase" class="heading-anchor">#</a></h1>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>V1</th>
+<th>V2</th>
+<th>V3</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Workflow completion rate</td>
+<td>&gt;90%</td>
+<td>&gt;95%</td>
+<td>&gt;98%</td>
+</tr>
+<tr>
+<td>Memory retrieval relevance</td>
+<td>&gt;70%</td>
+<td>&gt;85%</td>
+<td>&gt;90%</td>
+</tr>
+<tr>
+<td>Evolution improvement rate</td>
+<td>N/A</td>
+<td>&gt;20% improvements succeed</td>
+<td>&gt;50% improvements succeed</td>
+</tr>
+<tr>
+<td>Benchmark score trend</td>
+<td>N/A</td>
+<td>Stable or improving</td>
+<td>Consistently improving</td>
+</tr>
+<tr>
+<td>Time to execute common tasks</td>
+<td>Baseline</td>
+<td>20% faster than V1</td>
+<td>40% faster than V1</td>
+</tr>
+<tr>
+<td>Model cost per workflow</td>
+<td>Baseline</td>
+<td>15% lower than V1</td>
+<td>30% lower than V1</td>
+</tr>
+</tbody></table>
+<hr>
+<h1 id="technical-debt-budget">Technical Debt Budget<a href="#technical-debt-budget" class="heading-anchor">#</a></h1>
+<p>Each phase allocates 20% of development time to:</p>
+<ul>
+<li>Refactoring</li>
+<li>Performance optimization</li>
+<li>Test improvements</li>
+<li>Documentation updates</li>
+<li>Dependency upgrades</li>
+</ul>
+<p>Technical debt must not accumulate across phases.</p>
+<hr>
+<h1 id="key-insight">Key Insight<a href="#key-insight" class="heading-anchor">#</a></h1>
+<p>The most important milestone in the entire roadmap is Milestone 2.5: Evolution Engine V1.</p>
+<p>Everything before it is infrastructure that enables evolution.</p>
+<p>Everything after it is evolution becoming more sophisticated.</p>
+<p>If Damascus can demonstrably improve a workflow through benchmark-driven evolution, the project has validated its core thesis.</p>
+<p>If it cannot, no amount of additional features matters.</p>
+<p>The roadmap is structured to reach that validation point as quickly as possible while building on a stable foundation.</p>
+<hr>
+<h1 id="open-questions">Open Questions<a href="#open-questions" class="heading-anchor">#</a></h1>
+<ol>
+<li>What is the minimum viable Evolution Engine that proves the thesis?</li>
+<li>How should community contributions be prioritized across phases?</li>
+<li>Should V1 ship without evolution to get early users, or wait?</li>
+<li>How should the roadmap adapt based on user feedback?</li>
+<li>What is the resource allocation between phases?</li>
+</ol>
+<p>These questions will influence future strategic decisions.</p>
+
+        </article>
+        <div class="doc-footer-nav">
+      <a href="../05-Contributing/Contributing-Guide.html" class="nav-card prev">
+        <span class="nav-card-label">Previous</span>
+        <span class="nav-card-title">Contributing Guide</span>
+      </a>
+    </div>
+      </div>
+    </main>
+
+    <!-- Right Table of Contents Sidebar -->
+    
+    <aside class="site-toc">
+      <div class="toc-title">On this page</div>
+      <ul class="toc-list">
+        <li class="toc-item depth-2">
+  <a href="#ship-early-improve-always" class="toc-link">Ship Early, Improve Always</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#boring-first-clever-later" class="toc-link">Boring First, Clever Later</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#depth-over-breadth" class="toc-link">Depth Over Breadth</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#milestone-11-core-infrastructure" class="toc-link">Milestone 1.1: Core Infrastructure</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#milestone-12-workspace-and-workflow" class="toc-link">Milestone 1.2: Workspace And Workflow</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#milestone-13-memory-layer-v1" class="toc-link">Milestone 1.3: Memory Layer V1</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#milestone-14-single-agent-execution" class="toc-link">Milestone 1.4: Single Agent Execution</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#milestone-15-cli-and-tui" class="toc-link">Milestone 1.5: CLI And TUI</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#v1-release-criteria" class="toc-link">V1 Release Criteria</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#milestone-21-multi-agent-teams" class="toc-link">Milestone 2.1: Multi-Agent Teams</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#milestone-22-multi-model-routing" class="toc-link">Milestone 2.2: Multi-Model Routing</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#milestone-23-mcp-tool-integration" class="toc-link">Milestone 2.3: MCP Tool Integration</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#milestone-24-benchmark-system" class="toc-link">Milestone 2.4: Benchmark System</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#milestone-25-evolution-engine-v1" class="toc-link">Milestone 2.5: Evolution Engine V1</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#milestone-26-research-layer" class="toc-link">Milestone 2.6: Research Layer</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#v2-release-criteria" class="toc-link">V2 Release Criteria</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#milestone-31-dynamic-team-generation" class="toc-link">Milestone 3.1: Dynamic Team Generation</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#milestone-32-advanced-evolution-arena" class="toc-link">Milestone 3.2: Advanced Evolution (Arena)</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#milestone-33-active-research-pipelines" class="toc-link">Milestone 3.3: Active Research Pipelines</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#milestone-34-knowledge-graphs" class="toc-link">Milestone 3.4: Knowledge Graphs</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#milestone-35-cross-workflow-learning" class="toc-link">Milestone 3.5: Cross-Workflow Learning</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#milestone-36-desktop-application" class="toc-link">Milestone 3.6: Desktop Application</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#v3-vision" class="toc-link">V3 Vision</a>
+</li>
+
+      </ul>
+    </aside>
+  
+
+  </div>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

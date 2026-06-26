@@ -95,6 +95,12 @@
       <a href="../01-Research/AI-Operating-Systems.html" class="sidebar-nav-link ">AI Operating Systems</a>
     </li>
     <li class="sidebar-nav-item">
+      <a href="../01-Research/Agent-Communication-Protocols.html" class="sidebar-nav-link ">Agent Communication Protocols</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Competitive-Landscape.html" class="sidebar-nav-link ">Competitive Landscape</a>
+    </li>
+    <li class="sidebar-nav-item">
       <a href="../01-Research/Hermes-Analysis.html" class="sidebar-nav-link ">Hermes Analysis</a>
     </li>
     <li class="sidebar-nav-item">
@@ -102,6 +108,9 @@
     </li>
     <li class="sidebar-nav-item">
       <a href="../01-Research/LangGraph-Analysis.html" class="sidebar-nav-link ">LangGraph Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/MCP-Protocol-Analysis.html" class="sidebar-nav-link ">MCP Protocol Analysis</a>
     </li>
     <li class="sidebar-nav-item">
       <a href="../01-Research/Memory-Systems.html" class="sidebar-nav-link ">Memory Systems</a>
@@ -165,10 +174,47 @@
   </ul>
 </div>
 <div class="sidebar-section">
-  <div class="sidebar-section-title">03-Implementation</div>
+  <div class="sidebar-section-title">Implementation</div>
   <ul class="sidebar-nav-list">
     <li class="sidebar-nav-item">
+      <a href="../03-Implementation/API-Design-Guidelines.html" class="sidebar-nav-link ">API Design Guidelines</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Configuration-System.html" class="sidebar-nav-link ">Configuration System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Data-Models.html" class="sidebar-nav-link ">Data Models</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Development-Environment.html" class="sidebar-nav-link ">Development Environment</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Project-Structure.html" class="sidebar-nav-link ">Project Structure</a>
+    </li>
+    <li class="sidebar-nav-item">
       <a href="../03-Implementation/Technology-Stack.html" class="sidebar-nav-link active">Technology Stack</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Operations</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../04-Operations/Deployment-Guide.html" class="sidebar-nav-link ">Deployment Guide</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../04-Operations/Monitoring-And-Alerting.html" class="sidebar-nav-link ">Monitoring And Alerting</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Contributing</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../05-Contributing/Contributing-Guide.html" class="sidebar-nav-link ">Contributing Guide</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../05-Contributing/Roadmap.html" class="sidebar-nav-link ">Roadmap</a>
     </li>
   </ul>
 </div>
@@ -418,50 +464,77 @@ LangGraph Adapter (V1)
 </code></pre>
 <p>This allows Damascus to benefit from LangGraph while preserving long-term independence.</p>
 <hr>
-<h1 id="frontend-stack">Frontend Stack<a href="#frontend-stack" class="heading-anchor">#</a></h1>
-<h2 id="decision">Decision<a href="#decision" class="heading-anchor">#</a></h2>
-<p>Next.js</p>
-<p>React</p>
-<p>TypeScript</p>
+<h1 id="user-interface-stack">User Interface Stack<a href="#user-interface-stack" class="heading-anchor">#</a></h1>
+<p>Damascus is a local-first intelligence operating system.</p>
+<p>It is not a web application.</p>
+<p>The primary interface should feel native to developers and power users.</p>
 <hr>
-<h1 id="reasons">Reasons<a href="#reasons" class="heading-anchor">#</a></h1>
-<p>Strong ecosystem.</p>
-<p>Excellent developer experience.</p>
-<p>Large talent pool.</p>
-<p>Strong support for:</p>
+<h2 id="primary-interface-cli-tui">Primary Interface: CLI + TUI<a href="#primary-interface-cli-tui" class="heading-anchor">#</a></h2>
+<p>Damascus uses a CLI (Command Line Interface) for scripting and automation, and a TUI (Terminal User Interface) for interactive use.</p>
+<p>This matches the local-first, developer-focused identity of the project.</p>
+<p>Competitors like Claude Code and Hermes use terminal interfaces for the same reason.</p>
+<hr>
+<h2 id="cli-framework">CLI Framework<a href="#cli-framework" class="heading-anchor">#</a></h2>
+<p>Tyro (or Click)</p>
+<p>Purpose:</p>
 <ul>
-<li>dashboards</li>
-<li>workspaces</li>
-<li>administration interfaces</li>
-<li>observability tooling</li>
+<li>Execute commands from scripts</li>
+<li>Pipe output to other tools</li>
+<li>Automate workflows</li>
+<li>Manage workspaces and configuration</li>
+</ul>
+<p>Examples:</p>
+<pre><code>damascus workspace create &quot;My Project&quot;
+damascus workflow run research-and-code --input &quot;Build a REST API&quot;
+damascus memory search &quot;authentication patterns&quot;
+damascus benchmark run code-quality
+damascus evolution status
+</code></pre>
+<hr>
+<h2 id="tui-framework">TUI Framework<a href="#tui-framework" class="heading-anchor">#</a></h2>
+<p>Textual (Python)</p>
+<p>Rich (Python)</p>
+<p>Purpose:</p>
+<ul>
+<li>Interactive workflow execution</li>
+<li>Live progress display</li>
+<li>Memory browsing</li>
+<li>Evolution dashboard</li>
+<li>Agent conversation view</li>
+<li>Benchmark results display</li>
+</ul>
+<p>Reasons:</p>
+<ul>
+<li>Native Python (same language as backend)</li>
+<li>Beautiful terminal interfaces</li>
+<li>Mouse support</li>
+<li>Responsive layouts</li>
+<li>No browser needed</li>
+<li>Lightweight</li>
 </ul>
 <hr>
-<h1 id="ui-framework">UI Framework<a href="#ui-framework" class="heading-anchor">#</a></h1>
-<h2 id="decision">Decision<a href="#decision" class="heading-anchor">#</a></h2>
-<p>TailwindCSS</p>
-<p>shadcn/ui</p>
-<hr>
-<h1 id="reasons">Reasons<a href="#reasons" class="heading-anchor">#</a></h1>
+<h2 id="observability-dashboard">Observability Dashboard<a href="#observability-dashboard" class="heading-anchor">#</a></h2>
+<p>Grafana (already in the observability stack)</p>
+<p>Purpose:</p>
 <ul>
-<li>consistency</li>
-<li>accessibility</li>
-<li>customization</li>
-<li>developer productivity</li>
+<li>System metrics and charts</li>
+<li>Evolution progress over time</li>
+<li>Model usage and costs</li>
+<li>Memory growth</li>
 </ul>
+<p>Grafana provides a web dashboard where needed, without requiring a custom frontend.</p>
 <hr>
-<h1 id="desktop-application">Desktop Application<a href="#desktop-application" class="heading-anchor">#</a></h1>
-<h2 id="candidates">Candidates<a href="#candidates" class="heading-anchor">#</a></h2>
-<p>Electron</p>
-<p>Tauri</p>
-<hr>
-<h1 id="decision">Decision<a href="#decision" class="heading-anchor">#</a></h1>
-<p>Tauri</p>
-<hr>
-<h1 id="reasons">Reasons<a href="#reasons" class="heading-anchor">#</a></h1>
-<p>Smaller binaries.</p>
-<p>Lower memory usage.</p>
-<p>Rust security model.</p>
-<p>Better fit for local-first architecture.</p>
+<h2 id="future-desktop-application">Future: Desktop Application<a href="#future-desktop-application" class="heading-anchor">#</a></h2>
+<p>Tauri (Rust)</p>
+<p>Not required for V1.</p>
+<p>A future desktop application may provide:</p>
+<ul>
+<li>System tray agent</li>
+<li>Background intelligence layer</li>
+<li>Native OS integration</li>
+<li>Visual workflow builder</li>
+</ul>
+<p>This is a V2+ consideration.</p>
 <hr>
 <h1 id="structured-data-storage">Structured Data Storage<a href="#structured-data-storage" class="heading-anchor">#</a></h1>
 <h2 id="candidates">Candidates<a href="#candidates" class="heading-anchor">#</a></h2>
@@ -641,18 +714,11 @@ LangGraph Adapter (V1)
 <li>FastAPI</li>
 <li>LangGraph Adapter</li>
 </ul>
-<p>Frontend</p>
+<p>User Interface</p>
 <ul>
-<li>Next.js</li>
-<li>React</li>
-<li>TypeScript</li>
-<li>Tailwind</li>
-<li>shadcn/ui</li>
-</ul>
-<p>Desktop</p>
-<ul>
-<li>Tauri</li>
-<li>Rust</li>
+<li>CLI (Tyro/Click)</li>
+<li>TUI (Textual/Rich)</li>
+<li>Grafana (observability dashboard)</li>
 </ul>
 <p>Databases</p>
 <ul>
@@ -702,9 +768,14 @@ LangGraph Adapter (V1)
 
         </article>
         <div class="doc-footer-nav">
-      <a href="../02-Architecture/Workspace-System.html" class="nav-card prev">
+      <a href="../03-Implementation/Project-Structure.html" class="nav-card prev">
         <span class="nav-card-label">Previous</span>
-        <span class="nav-card-title">Workspace System</span>
+        <span class="nav-card-title">Project Structure</span>
+      </a>
+    
+      <a href="../04-Operations/Deployment-Guide.html" class="nav-card next">
+        <span class="nav-card-label">Next</span>
+        <span class="nav-card-title">Deployment Guide</span>
       </a>
     </div>
       </div>
@@ -773,13 +844,19 @@ LangGraph Adapter (V1)
   <a href="#custom-runtime" class="toc-link">Custom Runtime</a>
 </li>
 <li class="toc-item depth-2">
-  <a href="#decision" class="toc-link">Decision</a>
+  <a href="#primary-interface-cli-tui" class="toc-link">Primary Interface: CLI + TUI</a>
 </li>
 <li class="toc-item depth-2">
-  <a href="#decision" class="toc-link">Decision</a>
+  <a href="#cli-framework" class="toc-link">CLI Framework</a>
 </li>
 <li class="toc-item depth-2">
-  <a href="#candidates" class="toc-link">Candidates</a>
+  <a href="#tui-framework" class="toc-link">TUI Framework</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#observability-dashboard" class="toc-link">Observability Dashboard</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#future-desktop-application" class="toc-link">Future: Desktop Application</a>
 </li>
 <li class="toc-item depth-2">
   <a href="#candidates" class="toc-link">Candidates</a>

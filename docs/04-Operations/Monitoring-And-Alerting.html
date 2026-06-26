@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monitoring And Alerting | Damascus Docs</title>
+  <meta name="description" content="Damascus - Privacy-first, local-first intelligence operating system documentation">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    window.damascusMermaid = mermaid;
+  </script>
+</head>
+<body data-root="../">
+
+  <!-- Global Header -->
+  <header class="site-header">
+    <div class="brand">
+      <button class="mobile-header-btn" aria-label="Toggle sidebar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      <a href="../index.html" class="brand">
+        <div class="logo">D</div>
+        <span class="title">Damascus Docs</span>
+      </a>
+    </div>
+
+    <div class="header-controls">
+      <!-- Search Input Container -->
+      <div class="search-container">
+        <div class="search-input-wrapper">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="text" class="search-input" placeholder="Search docs..." aria-label="Search documentation">
+          <kbd class="search-shortcut">/</kbd>
+        </div>
+        
+        <!-- Results Dropdown -->
+        <div class="search-results-dropdown"></div>
+      </div>
+
+      <!-- Theme Switcher -->
+      <button class="theme-toggle-btn" aria-label="Toggle theme">
+        <!-- Sun (Light Theme Icon) -->
+        <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;">
+          <circle cx="12" cy="12" r="5"></circle>
+          <line x1="12" y1="1" x2="12" y2="3"></line>
+          <line x1="12" y1="21" x2="12" y2="23"></line>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+          <line x1="1" y1="12" x2="3" y2="12"></line>
+          <line x1="21" y1="12" x2="23" y2="12"></line>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+        <!-- Moon (Dark Theme Icon) -->
+        <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Overlay -->
+  <div class="sidebar-overlay"></div>
+
+  <!-- Layout Grid -->
+  <div class="layout-container">
+    
+    <!-- Left Navigation Sidebar -->
+    <aside class="site-sidebar">
+      <div class="sidebar-section">
+  <div class="sidebar-section-title">Vision</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../00-Vision/Mission.html" class="sidebar-nav-link ">Mission</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../00-Vision/Vision.html" class="sidebar-nav-link ">Damascus Vision</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../00-Vision/Why-Damascus.html" class="sidebar-nav-link ">Why Damascus Exists</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Research</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/AI-Operating-Systems.html" class="sidebar-nav-link ">AI Operating Systems</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Agent-Communication-Protocols.html" class="sidebar-nav-link ">Agent Communication Protocols</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Competitive-Landscape.html" class="sidebar-nav-link ">Competitive Landscape</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Hermes-Analysis.html" class="sidebar-nav-link ">Hermes Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Knowledge-Graphs.html" class="sidebar-nav-link ">Knowledge Graphs</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/LangGraph-Analysis.html" class="sidebar-nav-link ">LangGraph Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/MCP-Protocol-Analysis.html" class="sidebar-nav-link ">MCP Protocol Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Memory-Systems.html" class="sidebar-nav-link ">Memory Systems</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Multi-Agent-Systems.html" class="sidebar-nav-link ">Multi Agent Systems</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Odysseus-Analysis.html" class="sidebar-nav-link ">Odysseus Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/OpenHands-Analysis.html" class="sidebar-nav-link ">OpenHands Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Self-Improving-Agents.html" class="sidebar-nav-link ">Self Improving Agents</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Architecture</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Agent-Layer.html" class="sidebar-nav-link ">Agent Layer</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Benchmark-System.html" class="sidebar-nav-link ">Benchmark System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Core-System.html" class="sidebar-nav-link ">Core System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Event-System.html" class="sidebar-nav-link ">Event System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Evolution-Engine.html" class="sidebar-nav-link ">Evolution Engine</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/High-Level-Architecture.html" class="sidebar-nav-link ">High Level Architecture</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Memory-Architecture.html" class="sidebar-nav-link ">Memory Architecture</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Model-Abstraction-Layer.html" class="sidebar-nav-link ">Model Abstraction Layer</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Observability-System.html" class="sidebar-nav-link ">Observability System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Runtime-System.html" class="sidebar-nav-link ">Runtime System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Security-Architecture.html" class="sidebar-nav-link ">Security Architecture</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Tool-Layer.html" class="sidebar-nav-link ">Tool Layer</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Workspace-System.html" class="sidebar-nav-link ">Workspace System</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Implementation</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/API-Design-Guidelines.html" class="sidebar-nav-link ">API Design Guidelines</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Configuration-System.html" class="sidebar-nav-link ">Configuration System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Data-Models.html" class="sidebar-nav-link ">Data Models</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Development-Environment.html" class="sidebar-nav-link ">Development Environment</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Project-Structure.html" class="sidebar-nav-link ">Project Structure</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Technology-Stack.html" class="sidebar-nav-link ">Technology Stack</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Operations</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../04-Operations/Deployment-Guide.html" class="sidebar-nav-link ">Deployment Guide</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../04-Operations/Monitoring-And-Alerting.html" class="sidebar-nav-link active">Monitoring And Alerting</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Contributing</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../05-Contributing/Contributing-Guide.html" class="sidebar-nav-link ">Contributing Guide</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../05-Contributing/Roadmap.html" class="sidebar-nav-link ">Roadmap</a>
+    </li>
+  </ul>
+</div>
+
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      <div class="content-wrapper">
+        <article class="doc-content">
+          <div class="doc-meta"><span class="meta-badge">Version 0.1</span><span class="meta-badge status-operations-guide">Operations Guide</span><span class="meta-badge priority-high">Priority High</span></div> <h1 id="purpose">Purpose<a href="#purpose" class="heading-anchor">#</a></h1>
+<p>This document explains how to monitor a running Damascus instance.</p>
+<p>Monitoring answers three questions:</p>
+<ol>
+<li>Is Damascus working right now?</li>
+<li>Is Damascus working well?</li>
+<li>Is Damascus getting better over time?</li>
+</ol>
+<p>The first two are standard operational monitoring.</p>
+<p>The third is unique to Damascus — because evolution and improvement are core features.</p>
+<hr>
+<h1 id="observability-stack">Observability Stack<a href="#observability-stack" class="heading-anchor">#</a></h1>
+<p>Damascus uses four tools for observability:</p>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Purpose</th>
+<th>What It Does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Prometheus</td>
+<td>Metrics</td>
+<td>Collects numbers (latency, error rates, counts)</td>
+</tr>
+<tr>
+<td>Grafana</td>
+<td>Dashboards</td>
+<td>Visualizes metrics as charts and graphs</td>
+</tr>
+<tr>
+<td>Loki</td>
+<td>Logs</td>
+<td>Stores and searches log messages</td>
+</tr>
+<tr>
+<td>OpenTelemetry</td>
+<td>Tracing</td>
+<td>Tracks requests as they flow through the system</td>
+</tr>
+</tbody></table>
+<p>Together, they provide complete visibility into what Damascus is doing.</p>
+<hr>
+<h1 id="metrics-prometheus">Metrics (Prometheus)<a href="#metrics-prometheus" class="heading-anchor">#</a></h1>
+<p>Metrics are numbers that describe system behavior over time.</p>
+<h2 id="system-metrics">System Metrics<a href="#system-metrics" class="heading-anchor">#</a></h2>
+<p>These tell you if the infrastructure is healthy.</p>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>What It Means</th>
+<th>Healthy Range</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>damascus_cpu_usage</code></td>
+<td>CPU utilization</td>
+<td>Below 80%</td>
+</tr>
+<tr>
+<td><code>damascus_memory_usage</code></td>
+<td>RAM utilization</td>
+<td>Below 85%</td>
+</tr>
+<tr>
+<td><code>damascus_disk_usage</code></td>
+<td>Disk utilization</td>
+<td>Below 90%</td>
+</tr>
+<tr>
+<td><code>damascus_db_connections</code></td>
+<td>Active database connections</td>
+<td>Below pool max</td>
+</tr>
+<tr>
+<td><code>damascus_redis_memory</code></td>
+<td>Redis memory usage</td>
+<td>Below max memory</td>
+</tr>
+</tbody></table>
+<hr>
+<h2 id="application-metrics">Application Metrics<a href="#application-metrics" class="heading-anchor">#</a></h2>
+<p>These tell you if Damascus is working correctly.</p>
+<h3 id="api-metrics">API Metrics<a href="#api-metrics" class="heading-anchor">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>What It Means</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>damascus_api_requests_total</code></td>
+<td>Total API requests (by endpoint, method, status)</td>
+</tr>
+<tr>
+<td><code>damascus_api_latency_seconds</code></td>
+<td>How long API requests take</td>
+</tr>
+<tr>
+<td><code>damascus_api_errors_total</code></td>
+<td>Number of API errors</td>
+</tr>
+</tbody></table>
+<hr>
+<h3 id="workflow-metrics">Workflow Metrics<a href="#workflow-metrics" class="heading-anchor">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>What It Means</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>damascus_workflows_active</code></td>
+<td>Currently running workflows</td>
+</tr>
+<tr>
+<td><code>damascus_workflows_completed_total</code></td>
+<td>Total completed workflows</td>
+</tr>
+<tr>
+<td><code>damascus_workflows_failed_total</code></td>
+<td>Total failed workflows</td>
+</tr>
+<tr>
+<td><code>damascus_workflow_duration_seconds</code></td>
+<td>How long workflows take</td>
+</tr>
+<tr>
+<td><code>damascus_workflow_cost_tokens</code></td>
+<td>Tokens used by workflows</td>
+</tr>
+</tbody></table>
+<hr>
+<h3 id="memory-metrics">Memory Metrics<a href="#memory-metrics" class="heading-anchor">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>What It Means</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>damascus_memories_total</code></td>
+<td>Total stored memories</td>
+</tr>
+<tr>
+<td><code>damascus_memory_retrievals_total</code></td>
+<td>How often memories are retrieved</td>
+</tr>
+<tr>
+<td><code>damascus_memory_retrieval_latency</code></td>
+<td>How fast memory retrieval is</td>
+</tr>
+<tr>
+<td><code>damascus_memory_relevance_score</code></td>
+<td>Average relevance of retrieved memories</td>
+</tr>
+</tbody></table>
+<hr>
+<h3 id="model-metrics">Model Metrics<a href="#model-metrics" class="heading-anchor">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>What It Means</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>damascus_model_requests_total</code></td>
+<td>Total model API calls</td>
+</tr>
+<tr>
+<td><code>damascus_model_latency_seconds</code></td>
+<td>How long model calls take</td>
+</tr>
+<tr>
+<td><code>damascus_model_errors_total</code></td>
+<td>Model call failures</td>
+</tr>
+<tr>
+<td><code>damascus_model_tokens_used</code></td>
+<td>Tokens consumed (by provider)</td>
+</tr>
+<tr>
+<td><code>damascus_model_cost_usd</code></td>
+<td>Estimated cost (by provider)</td>
+</tr>
+</tbody></table>
+<hr>
+<h3 id="evolution-metrics">Evolution Metrics<a href="#evolution-metrics" class="heading-anchor">#</a></h3>
+<p>These are unique to Damascus.</p>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>What It Means</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>damascus_experiments_active</code></td>
+<td>Currently running experiments</td>
+</tr>
+<tr>
+<td><code>damascus_experiments_completed</code></td>
+<td>Total completed experiments</td>
+</tr>
+<tr>
+<td><code>damascus_promotions_total</code></td>
+<td>Total successful promotions</td>
+</tr>
+<tr>
+<td><code>damascus_rollbacks_total</code></td>
+<td>Total rollbacks</td>
+</tr>
+<tr>
+<td><code>damascus_benchmark_score</code></td>
+<td>Current benchmark scores</td>
+</tr>
+<tr>
+<td><code>damascus_improvement_rate</code></td>
+<td>How fast Damascus is improving</td>
+</tr>
+</tbody></table>
+<p>These metrics answer the most important Damascus question:</p>
+<p>&quot;Is the system getting better?&quot;</p>
+<hr>
+<h3 id="security-metrics">Security Metrics<a href="#security-metrics" class="heading-anchor">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>What It Means</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>damascus_auth_failures_total</code></td>
+<td>Failed authentication attempts</td>
+</tr>
+<tr>
+<td><code>damascus_permission_denials_total</code></td>
+<td>Permission check failures</td>
+</tr>
+<tr>
+<td><code>damascus_approval_requests_total</code></td>
+<td>Human approval requests</td>
+</tr>
+<tr>
+<td><code>damascus_audit_events_total</code></td>
+<td>Security audit events</td>
+</tr>
+</tbody></table>
+<hr>
+<h1 id="dashboards-grafana">Dashboards (Grafana)<a href="#dashboards-grafana" class="heading-anchor">#</a></h1>
+<p>Grafana dashboards visualize metrics as charts and graphs.</p>
+<p>Damascus includes pre-built dashboards.</p>
+<h2 id="dashboard-1-system-overview">Dashboard 1: System Overview<a href="#dashboard-1-system-overview" class="heading-anchor">#</a></h2>
+<p>Shows:</p>
+<ul>
+<li>Service health (up/down)</li>
+<li>CPU, RAM, disk usage</li>
+<li>API request rate and latency</li>
+<li>Active workflows</li>
+<li>Error rate</li>
+</ul>
+<p>Use this dashboard for daily operational monitoring.</p>
+<hr>
+<h2 id="dashboard-2-workflow-performance">Dashboard 2: Workflow Performance<a href="#dashboard-2-workflow-performance" class="heading-anchor">#</a></h2>
+<p>Shows:</p>
+<ul>
+<li>Workflows by status (running, completed, failed)</li>
+<li>Average workflow duration</li>
+<li>Most used workflows</li>
+<li>Failure reasons</li>
+<li>Token and cost usage</li>
+</ul>
+<p>Use this dashboard to understand how workflows are performing.</p>
+<hr>
+<h2 id="dashboard-3-model-usage">Dashboard 3: Model Usage<a href="#dashboard-3-model-usage" class="heading-anchor">#</a></h2>
+<p>Shows:</p>
+<ul>
+<li>Requests per model provider</li>
+<li>Latency per provider</li>
+<li>Cost per provider</li>
+<li>Error rates per provider</li>
+<li>Token consumption over time</li>
+</ul>
+<p>Use this dashboard to manage model costs and performance.</p>
+<hr>
+<h2 id="dashboard-4-memory-health">Dashboard 4: Memory Health<a href="#dashboard-4-memory-health" class="heading-anchor">#</a></h2>
+<p>Shows:</p>
+<ul>
+<li>Total memories by type</li>
+<li>Memory growth over time</li>
+<li>Retrieval frequency</li>
+<li>Retrieval relevance scores</li>
+<li>Memory storage size</li>
+</ul>
+<p>Use this dashboard to understand the memory system.</p>
+<hr>
+<h2 id="dashboard-5-evolution-progress">Dashboard 5: Evolution Progress<a href="#dashboard-5-evolution-progress" class="heading-anchor">#</a></h2>
+<p>Shows:</p>
+<ul>
+<li>Active experiments</li>
+<li>Benchmark scores over time</li>
+<li>Promotion history</li>
+<li>Rollback history</li>
+<li>Improvement rate trend</li>
+</ul>
+<p>This is the most important Damascus-specific dashboard.</p>
+<p>It shows whether Damascus is actually improving over time.</p>
+<hr>
+<h2 id="dashboard-6-security">Dashboard 6: Security<a href="#dashboard-6-security" class="heading-anchor">#</a></h2>
+<p>Shows:</p>
+<ul>
+<li>Authentication events</li>
+<li>Permission denials</li>
+<li>Approval requests and responses</li>
+<li>Audit event volume</li>
+<li>Suspicious activity patterns</li>
+</ul>
+<p>Use this dashboard for security monitoring.</p>
+<hr>
+<h1 id="logs-loki">Logs (Loki)<a href="#logs-loki" class="heading-anchor">#</a></h1>
+<p>Logs provide detailed information about what happened.</p>
+<h2 id="log-levels">Log Levels<a href="#log-levels" class="heading-anchor">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>Level</th>
+<th>When To Use</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>DEBUG</td>
+<td>Detailed development info</td>
+<td>&quot;Checking memory for relevant context&quot;</td>
+</tr>
+<tr>
+<td>INFO</td>
+<td>Normal operations</td>
+<td>&quot;Workflow wf_abc123 started&quot;</td>
+</tr>
+<tr>
+<td>WARNING</td>
+<td>Something unusual but not broken</td>
+<td>&quot;Model provider latency above threshold&quot;</td>
+</tr>
+<tr>
+<td>ERROR</td>
+<td>Something broke</td>
+<td>&quot;Failed to connect to PostgreSQL&quot;</td>
+</tr>
+<tr>
+<td>CRITICAL</td>
+<td>System-level failure</td>
+<td>&quot;Out of memory, shutting down&quot;</td>
+</tr>
+</tbody></table>
+<hr>
+<h2 id="log-format">Log Format<a href="#log-format" class="heading-anchor">#</a></h2>
+<p>Damascus uses structured JSON logging in production:</p>
+<pre><code class="language-json">{
+  &quot;timestamp&quot;: &quot;2026-06-15T10:30:00Z&quot;,
+  &quot;level&quot;: &quot;INFO&quot;,
+  &quot;message&quot;: &quot;Workflow completed&quot;,
+  &quot;workflow_id&quot;: &quot;wf_abc123&quot;,
+  &quot;workspace_id&quot;: &quot;ws_def456&quot;,
+  &quot;duration_ms&quot;: 15230,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;trace_id&quot;: &quot;abc123def456&quot;
+}
+</code></pre>
+<p>Structured logs are easier to search, filter, and analyze.</p>
+<hr>
+<h2 id="useful-log-queries">Useful Log Queries<a href="#useful-log-queries" class="heading-anchor">#</a></h2>
+<h3 id="find-all-errors-in-the-last-hour">Find All Errors In The Last Hour<a href="#find-all-errors-in-the-last-hour" class="heading-anchor">#</a></h3>
+<pre><code>{service=&quot;damascus-backend&quot;} |= &quot;ERROR&quot; | json
+</code></pre>
+<h3 id="find-logs-for-a-specific-workflow">Find Logs For A Specific Workflow<a href="#find-logs-for-a-specific-workflow" class="heading-anchor">#</a></h3>
+<pre><code>{service=&quot;damascus-backend&quot;} | json | workflow_id = &quot;wf_abc123&quot;
+</code></pre>
+<h3 id="find-slow-api-requests">Find Slow API Requests<a href="#find-slow-api-requests" class="heading-anchor">#</a></h3>
+<pre><code>{service=&quot;damascus-backend&quot;} | json | duration_ms &gt; 5000
+</code></pre>
+<hr>
+<h1 id="tracing-opentelemetry">Tracing (OpenTelemetry)<a href="#tracing-opentelemetry" class="heading-anchor">#</a></h1>
+<p>Tracing follows a request as it moves through the system.</p>
+<p>Example trace for a workflow execution:</p>
+<pre><code>[User Request] → API (5ms)
+  └── [Workflow Start] → Runtime (2ms)
+      ├── [Research Node] → Agent (3200ms)
+      │   ├── [Model Call] → Ollama (2800ms)
+      │   └── [Tool Call] → Web Search (350ms)
+      ├── [Architecture Node] → Agent (2100ms)
+      │   └── [Model Call] → Ollama (1900ms)
+      └── [Code Node] → Agent (5400ms)
+          ├── [Model Call] → Ollama (4200ms)
+          └── [Tool Call] → File Write (50ms)
+</code></pre>
+<p>Traces help you understand:</p>
+<ul>
+<li>Where time is being spent</li>
+<li>Which components are slow</li>
+<li>Where failures occur</li>
+<li>How different components interact</li>
+</ul>
+<hr>
+<h1 id="alerting">Alerting<a href="#alerting" class="heading-anchor">#</a></h1>
+<p>Alerts notify you when something needs attention.</p>
+<h2 id="critical-alerts-page-immediately">Critical Alerts (Page Immediately)<a href="#critical-alerts-page-immediately" class="heading-anchor">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>Alert</th>
+<th>Condition</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Service Down</td>
+<td>Health check fails for 2 minutes</td>
+<td>A core service has crashed</td>
+</tr>
+<tr>
+<td>Database Unreachable</td>
+<td>PostgreSQL connection fails</td>
+<td>All operations will fail</td>
+</tr>
+<tr>
+<td>Disk Full</td>
+<td>Disk usage &gt; 95%</td>
+<td>System will crash soon</td>
+</tr>
+<tr>
+<td>High Error Rate</td>
+<td>Error rate &gt; 10% for 5 minutes</td>
+<td>Something is broken</td>
+</tr>
+</tbody></table>
+<hr>
+<h2 id="warning-alerts-check-soon">Warning Alerts (Check Soon)<a href="#warning-alerts-check-soon" class="heading-anchor">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>Alert</th>
+<th>Condition</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>High Latency</td>
+<td>API p95 latency &gt; 5 seconds</td>
+<td>Users are experiencing slowness</td>
+</tr>
+<tr>
+<td>High Memory Usage</td>
+<td>RAM &gt; 85% for 10 minutes</td>
+<td>May need more resources</td>
+</tr>
+<tr>
+<td>Model Provider Down</td>
+<td>Provider errors &gt; 50%</td>
+<td>Switch to alternative provider</td>
+</tr>
+<tr>
+<td>Disk Warning</td>
+<td>Disk usage &gt; 80%</td>
+<td>Plan for more storage</td>
+</tr>
+<tr>
+<td>High Token Usage</td>
+<td>Daily token cost &gt; budget</td>
+<td>Costs are higher than expected</td>
+</tr>
+</tbody></table>
+<hr>
+<h2 id="information-alerts-fyi">Information Alerts (FYI)<a href="#information-alerts-fyi" class="heading-anchor">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>Alert</th>
+<th>Condition</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Evolution Promotion</td>
+<td>Variant promoted</td>
+<td>Damascus improved a workflow</td>
+</tr>
+<tr>
+<td>Evolution Rollback</td>
+<td>Promotion rolled back</td>
+<td>An improvement did not work</td>
+</tr>
+<tr>
+<td>Benchmark Regression</td>
+<td>Score dropped &gt; 10%</td>
+<td>Performance declined</td>
+</tr>
+</tbody></table>
+<hr>
+<h2 id="alert-channels">Alert Channels<a href="#alert-channels" class="heading-anchor">#</a></h2>
+<p>Damascus can send alerts to:</p>
+<ul>
+<li>Email</li>
+<li>Slack / Discord</li>
+<li>PagerDuty</li>
+<li>Webhooks</li>
+</ul>
+<p>Configure in Grafana alerting settings.</p>
+<hr>
+<h1 id="operational-procedures">Operational Procedures<a href="#operational-procedures" class="heading-anchor">#</a></h1>
+<h2 id="daily-checks">Daily Checks<a href="#daily-checks" class="heading-anchor">#</a></h2>
+<ol>
+<li>Look at the System Overview dashboard</li>
+<li>Check for any active alerts</li>
+<li>Review error logs from the last 24 hours</li>
+<li>Verify backups completed successfully</li>
+</ol>
+<p>Time needed: 5 minutes</p>
+<hr>
+<h2 id="weekly-checks">Weekly Checks<a href="#weekly-checks" class="heading-anchor">#</a></h2>
+<ol>
+<li>Review the Evolution Progress dashboard</li>
+<li>Check disk usage trends</li>
+<li>Review model costs</li>
+<li>Check memory growth</li>
+<li>Review security dashboard for unusual patterns</li>
+</ol>
+<p>Time needed: 15 minutes</p>
+<hr>
+<h2 id="monthly-checks">Monthly Checks<a href="#monthly-checks" class="heading-anchor">#</a></h2>
+<ol>
+<li>Review overall system performance trends</li>
+<li>Plan capacity for the next month</li>
+<li>Review and clean up old logs</li>
+<li>Update alerting thresholds if needed</li>
+<li>Review evolution history</li>
+</ol>
+<p>Time needed: 30 minutes</p>
+<hr>
+<h1 id="key-insight">Key Insight<a href="#key-insight" class="heading-anchor">#</a></h1>
+<p>Monitoring is not just about catching problems.</p>
+<p>For Damascus, monitoring is also about measuring improvement.</p>
+<p>The Evolution Progress dashboard is the most important view in the system.</p>
+<p>It answers the fundamental Damascus question:</p>
+<p>&quot;Is this system getting better over time?&quot;</p>
+<p>If benchmark scores are increasing, if promotions are succeeding, if rollbacks are rare — Damascus is working as intended.</p>
+<p>Monitoring turns Damascus&#39;s philosophical promise into measurable reality.</p>
+
+        </article>
+        <div class="doc-footer-nav">
+      <a href="../04-Operations/Deployment-Guide.html" class="nav-card prev">
+        <span class="nav-card-label">Previous</span>
+        <span class="nav-card-title">Deployment Guide</span>
+      </a>
+    
+      <a href="../05-Contributing/Contributing-Guide.html" class="nav-card next">
+        <span class="nav-card-label">Next</span>
+        <span class="nav-card-title">Contributing Guide</span>
+      </a>
+    </div>
+      </div>
+    </main>
+
+    <!-- Right Table of Contents Sidebar -->
+    
+    <aside class="site-toc">
+      <div class="toc-title">On this page</div>
+      <ul class="toc-list">
+        <li class="toc-item depth-2">
+  <a href="#system-metrics" class="toc-link">System Metrics</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#application-metrics" class="toc-link">Application Metrics</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#api-metrics" class="toc-link">API Metrics</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#workflow-metrics" class="toc-link">Workflow Metrics</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#memory-metrics" class="toc-link">Memory Metrics</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#model-metrics" class="toc-link">Model Metrics</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#evolution-metrics" class="toc-link">Evolution Metrics</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#security-metrics" class="toc-link">Security Metrics</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#dashboard-1-system-overview" class="toc-link">Dashboard 1: System Overview</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#dashboard-2-workflow-performance" class="toc-link">Dashboard 2: Workflow Performance</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#dashboard-3-model-usage" class="toc-link">Dashboard 3: Model Usage</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#dashboard-4-memory-health" class="toc-link">Dashboard 4: Memory Health</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#dashboard-5-evolution-progress" class="toc-link">Dashboard 5: Evolution Progress</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#dashboard-6-security" class="toc-link">Dashboard 6: Security</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#log-levels" class="toc-link">Log Levels</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#log-format" class="toc-link">Log Format</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#useful-log-queries" class="toc-link">Useful Log Queries</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#find-all-errors-in-the-last-hour" class="toc-link">Find All Errors In The Last Hour</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#find-logs-for-a-specific-workflow" class="toc-link">Find Logs For A Specific Workflow</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#find-slow-api-requests" class="toc-link">Find Slow API Requests</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#critical-alerts-page-immediately" class="toc-link">Critical Alerts (Page Immediately)</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#warning-alerts-check-soon" class="toc-link">Warning Alerts (Check Soon)</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#information-alerts-fyi" class="toc-link">Information Alerts (FYI)</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#alert-channels" class="toc-link">Alert Channels</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#daily-checks" class="toc-link">Daily Checks</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#weekly-checks" class="toc-link">Weekly Checks</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#monthly-checks" class="toc-link">Monthly Checks</a>
+</li>
+
+      </ul>
+    </aside>
+  
+
+  </div>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

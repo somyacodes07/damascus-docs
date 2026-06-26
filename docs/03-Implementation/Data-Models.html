@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Models | Damascus Docs</title>
+  <meta name="description" content="Damascus - Privacy-first, local-first intelligence operating system documentation">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    window.damascusMermaid = mermaid;
+  </script>
+</head>
+<body data-root="../">
+
+  <!-- Global Header -->
+  <header class="site-header">
+    <div class="brand">
+      <button class="mobile-header-btn" aria-label="Toggle sidebar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      <a href="../index.html" class="brand">
+        <div class="logo">D</div>
+        <span class="title">Damascus Docs</span>
+      </a>
+    </div>
+
+    <div class="header-controls">
+      <!-- Search Input Container -->
+      <div class="search-container">
+        <div class="search-input-wrapper">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="text" class="search-input" placeholder="Search docs..." aria-label="Search documentation">
+          <kbd class="search-shortcut">/</kbd>
+        </div>
+        
+        <!-- Results Dropdown -->
+        <div class="search-results-dropdown"></div>
+      </div>
+
+      <!-- Theme Switcher -->
+      <button class="theme-toggle-btn" aria-label="Toggle theme">
+        <!-- Sun (Light Theme Icon) -->
+        <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;">
+          <circle cx="12" cy="12" r="5"></circle>
+          <line x1="12" y1="1" x2="12" y2="3"></line>
+          <line x1="12" y1="21" x2="12" y2="23"></line>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+          <line x1="1" y1="12" x2="3" y2="12"></line>
+          <line x1="21" y1="12" x2="23" y2="12"></line>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+        <!-- Moon (Dark Theme Icon) -->
+        <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Overlay -->
+  <div class="sidebar-overlay"></div>
+
+  <!-- Layout Grid -->
+  <div class="layout-container">
+    
+    <!-- Left Navigation Sidebar -->
+    <aside class="site-sidebar">
+      <div class="sidebar-section">
+  <div class="sidebar-section-title">Vision</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../00-Vision/Mission.html" class="sidebar-nav-link ">Mission</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../00-Vision/Vision.html" class="sidebar-nav-link ">Damascus Vision</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../00-Vision/Why-Damascus.html" class="sidebar-nav-link ">Why Damascus Exists</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Research</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/AI-Operating-Systems.html" class="sidebar-nav-link ">AI Operating Systems</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Agent-Communication-Protocols.html" class="sidebar-nav-link ">Agent Communication Protocols</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Competitive-Landscape.html" class="sidebar-nav-link ">Competitive Landscape</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Hermes-Analysis.html" class="sidebar-nav-link ">Hermes Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Knowledge-Graphs.html" class="sidebar-nav-link ">Knowledge Graphs</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/LangGraph-Analysis.html" class="sidebar-nav-link ">LangGraph Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/MCP-Protocol-Analysis.html" class="sidebar-nav-link ">MCP Protocol Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Memory-Systems.html" class="sidebar-nav-link ">Memory Systems</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Multi-Agent-Systems.html" class="sidebar-nav-link ">Multi Agent Systems</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Odysseus-Analysis.html" class="sidebar-nav-link ">Odysseus Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/OpenHands-Analysis.html" class="sidebar-nav-link ">OpenHands Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Self-Improving-Agents.html" class="sidebar-nav-link ">Self Improving Agents</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Architecture</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Agent-Layer.html" class="sidebar-nav-link ">Agent Layer</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Benchmark-System.html" class="sidebar-nav-link ">Benchmark System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Core-System.html" class="sidebar-nav-link ">Core System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Event-System.html" class="sidebar-nav-link ">Event System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Evolution-Engine.html" class="sidebar-nav-link ">Evolution Engine</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/High-Level-Architecture.html" class="sidebar-nav-link ">High Level Architecture</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Memory-Architecture.html" class="sidebar-nav-link ">Memory Architecture</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Model-Abstraction-Layer.html" class="sidebar-nav-link ">Model Abstraction Layer</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Observability-System.html" class="sidebar-nav-link ">Observability System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Runtime-System.html" class="sidebar-nav-link ">Runtime System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Security-Architecture.html" class="sidebar-nav-link ">Security Architecture</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Tool-Layer.html" class="sidebar-nav-link ">Tool Layer</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Workspace-System.html" class="sidebar-nav-link ">Workspace System</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Implementation</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/API-Design-Guidelines.html" class="sidebar-nav-link ">API Design Guidelines</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Configuration-System.html" class="sidebar-nav-link ">Configuration System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Data-Models.html" class="sidebar-nav-link active">Data Models</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Development-Environment.html" class="sidebar-nav-link ">Development Environment</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Project-Structure.html" class="sidebar-nav-link ">Project Structure</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Technology-Stack.html" class="sidebar-nav-link ">Technology Stack</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Operations</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../04-Operations/Deployment-Guide.html" class="sidebar-nav-link ">Deployment Guide</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../04-Operations/Monitoring-And-Alerting.html" class="sidebar-nav-link ">Monitoring And Alerting</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Contributing</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../05-Contributing/Contributing-Guide.html" class="sidebar-nav-link ">Contributing Guide</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../05-Contributing/Roadmap.html" class="sidebar-nav-link ">Roadmap</a>
+    </li>
+  </ul>
+</div>
+
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      <div class="content-wrapper">
+        <article class="doc-content">
+          <div class="doc-meta"><span class="meta-badge">Version 0.1</span><span class="meta-badge status-implementation-foundation">Implementation Foundation</span><span class="meta-badge priority-critical">Priority Critical</span></div> <h1 id="purpose">Purpose<a href="#purpose" class="heading-anchor">#</a></h1>
+<p>This document defines the core data models used throughout Damascus.</p>
+<p>Data models describe the shape of information that flows through the system. They define what data is stored, what fields exist, and how different pieces of data relate to each other.</p>
+<p>Every subsystem in Damascus works with these shared models.</p>
+<hr>
+<h1 id="naming-conventions">Naming Conventions<a href="#naming-conventions" class="heading-anchor">#</a></h1>
+<p>All data models follow these rules:</p>
+<ul>
+<li>Field names use <code>snake_case</code></li>
+<li>IDs use prefixed format: <code>ws_abc123</code>, <code>wf_def456</code>, <code>ag_ghi789</code></li>
+<li>Timestamps use ISO 8601 format: <code>2026-06-15T10:30:00Z</code></li>
+<li>Enums use <code>UPPER_SNAKE_CASE</code></li>
+</ul>
+<hr>
+<h1 id="workspace-domain">Workspace Domain<a href="#workspace-domain" class="heading-anchor">#</a></h1>
+<h2 id="workspace">Workspace<a href="#workspace" class="heading-anchor">#</a></h2>
+<p>A workspace is the top-level organizational boundary in Damascus.</p>
+<p>Everything belongs to a workspace.</p>
+<pre><code>Workspace
+  id                  # ws_abc123
+  name                # &quot;My AI Project&quot;
+  description         # &quot;Research project for NLP&quot;
+  owner_id            # Principal who owns this workspace
+  settings            # Workspace-level settings (JSON)
+  created_at          # When it was created
+  updated_at          # When it was last modified
+  status              # ACTIVE, ARCHIVED, DELETED
+</code></pre>
+<hr>
+<h2 id="project">Project<a href="#project" class="heading-anchor">#</a></h2>
+<p>A project lives inside a workspace and groups related work together.</p>
+<pre><code>Project
+  id                  # proj_abc123
+  workspace_id        # Which workspace this belongs to
+  name                # &quot;API Backend&quot;
+  description         # &quot;FastAPI backend for user service&quot;
+  tags                # [&quot;python&quot;, &quot;fastapi&quot;, &quot;backend&quot;]
+  created_at
+  updated_at
+  status              # ACTIVE, COMPLETED, ARCHIVED
+</code></pre>
+<hr>
+<h1 id="workflow-domain">Workflow Domain<a href="#workflow-domain" class="heading-anchor">#</a></h1>
+<h2 id="workflow-definition">Workflow Definition<a href="#workflow-definition" class="heading-anchor">#</a></h2>
+<p>A workflow definition is the blueprint for execution. It describes what should happen, in what order.</p>
+<pre><code>WorkflowDefinition
+  id                  # wf_abc123
+  workspace_id        # Which workspace this belongs to
+  name                # &quot;Research and Code&quot;
+  description         # &quot;Research a topic then implement code&quot;
+  version             # 3 (increments with each change)
+  nodes               # List of nodes (steps) in the workflow
+  edges               # Connections between nodes
+  input_schema        # What inputs the workflow expects
+  output_schema       # What outputs the workflow produces
+  created_by          # Who created this workflow
+  created_at
+  updated_at
+  status              # DRAFT, ACTIVE, DEPRECATED, ARCHIVED
+</code></pre>
+<hr>
+<h2 id="workflow-execution">Workflow Execution<a href="#workflow-execution" class="heading-anchor">#</a></h2>
+<p>A workflow execution is a running instance of a workflow definition.</p>
+<pre><code>WorkflowExecution
+  id                  # exec_abc123
+  workflow_id         # Which workflow definition is running
+  workspace_id        # Which workspace
+  inputs              # Input data provided by the user
+  outputs             # Results produced by the workflow
+  state               # Current shared state
+  status              # PENDING, RUNNING, PAUSED, WAITING_APPROVAL,
+                      # COMPLETED, FAILED, CANCELLED
+  started_at
+  completed_at
+  duration_ms         # How long execution took
+  cost                # Estimated cost (tokens, API calls)
+  initiated_by        # Who or what started this execution
+  checkpoint_id       # Latest checkpoint for recovery
+  error               # Error details if failed
+</code></pre>
+<hr>
+<h2 id="workflow-node">Workflow Node<a href="#workflow-node" class="heading-anchor">#</a></h2>
+<p>A single step within a workflow.</p>
+<pre><code>WorkflowNode
+  id                  # node_abc123
+  workflow_id         # Which workflow this belongs to
+  name                # &quot;Research&quot;
+  type                # AGENT, TOOL, HUMAN_APPROVAL, MODEL,
+                      # BENCHMARK, CONDITIONAL, PARALLEL
+  agent_profile_id    # If type is AGENT, which agent to use
+  tool_id             # If type is TOOL, which tool to use
+  config              # Node-specific configuration
+  position            # Order in the workflow
+</code></pre>
+<hr>
+<h1 id="agent-domain">Agent Domain<a href="#agent-domain" class="heading-anchor">#</a></h1>
+<h2 id="agent-profile">Agent Profile<a href="#agent-profile" class="heading-anchor">#</a></h2>
+<p>An agent profile defines a specialized agent&#39;s capabilities and behavior.</p>
+<pre><code>AgentProfile
+  id                  # ag_abc123
+  workspace_id        # Which workspace this belongs to
+  name                # &quot;Research Agent&quot;
+  description         # &quot;Performs web research and summarizes findings&quot;
+  system_prompt       # Instructions for the agent
+  capabilities        # [&quot;web_search&quot;, &quot;summarization&quot;, &quot;analysis&quot;]
+  model_preference    # Preferred model (or routing rule)
+  tools               # List of tools this agent can use
+  max_iterations      # Maximum number of reasoning steps
+  temperature         # Model temperature setting
+  created_at
+  updated_at
+  status              # ACTIVE, DISABLED, DEPRECATED
+</code></pre>
+<hr>
+<h2 id="agent-performance">Agent Performance<a href="#agent-performance" class="heading-anchor">#</a></h2>
+<p>Tracks how well an agent performs over time.</p>
+<pre><code>AgentPerformance
+  id                  # perf_abc123
+  agent_profile_id    # Which agent
+  execution_id        # Which execution this data comes from
+  task_type           # What kind of task was performed
+  success             # true or false
+  quality_score       # 0.0 to 1.0
+  latency_ms          # How long the agent took
+  token_usage         # How many tokens were consumed
+  recorded_at
+</code></pre>
+<hr>
+<h1 id="memory-domain">Memory Domain<a href="#memory-domain" class="heading-anchor">#</a></h1>
+<h2 id="memory-record">Memory Record<a href="#memory-record" class="heading-anchor">#</a></h2>
+<p>A single piece of stored memory.</p>
+<pre><code>MemoryRecord
+  id                  # mem_abc123
+  workspace_id        # Which workspace
+  type                # EPISODIC, SEMANTIC, PROCEDURAL, EVOLUTION
+  content             # The actual memory content
+  summary             # Short summary of the memory
+  source_type         # WORKFLOW, USER, RESEARCH, EVOLUTION
+  source_id           # ID of the source (workflow, etc.)
+  tags                # Descriptive tags
+  importance          # 0.0 to 1.0 (how important is this memory)
+  confidence          # 0.0 to 1.0 (how reliable is this memory)
+  embedding_id        # Reference to vector embedding in Qdrant
+  created_at
+  updated_at
+  accessed_at         # Last time this memory was retrieved
+  access_count        # How many times this memory was used
+  status              # ACTIVE, ARCHIVED, DEPRECATED
+</code></pre>
+<hr>
+<h2 id="memory-link">Memory Link<a href="#memory-link" class="heading-anchor">#</a></h2>
+<p>Connects two memories together (used in knowledge graph).</p>
+<pre><code>MemoryLink
+  id                  # link_abc123
+  source_memory_id    # Starting memory
+  target_memory_id    # Connected memory
+  relationship        # &quot;DERIVED_FROM&quot;, &quot;RELATED_TO&quot;, &quot;IMPROVED_BY&quot;,
+                      # &quot;CONTRADICTS&quot;, &quot;SUPPORTS&quot;
+  strength            # 0.0 to 1.0 (how strong is the connection)
+  created_at
+</code></pre>
+<hr>
+<h1 id="model-domain">Model Domain<a href="#model-domain" class="heading-anchor">#</a></h1>
+<h2 id="model-provider">Model Provider<a href="#model-provider" class="heading-anchor">#</a></h2>
+<p>Represents an available AI model provider.</p>
+<pre><code>ModelProvider
+  id                  # mp_abc123
+  name                # &quot;Ollama Local&quot;
+  type                # OLLAMA, OPENAI, ANTHROPIC, GEMINI, OPENROUTER
+  endpoint            # API endpoint URL
+  api_key_ref         # Reference to stored API key (not the key itself)
+  models              # List of available models
+  is_local            # true if running locally
+  status              # ACTIVE, DISABLED, ERROR
+  created_at
+  updated_at
+</code></pre>
+<hr>
+<h2 id="model-profile">Model Profile<a href="#model-profile" class="heading-anchor">#</a></h2>
+<p>A specific model configuration used for routing.</p>
+<pre><code>ModelProfile
+  id                  # model_abc123
+  provider_id         # Which provider
+  model_name          # &quot;llama3.1:70b&quot; or &quot;gpt-4o&quot;
+  capabilities        # [&quot;reasoning&quot;, &quot;coding&quot;, &quot;research&quot;]
+  context_window      # Maximum context size in tokens
+  cost_per_token      # Estimated cost (0 for local models)
+  latency_class       # FAST, MEDIUM, SLOW
+  quality_class       # BASIC, GOOD, EXCELLENT
+  is_local            # true if running locally
+  status              # ACTIVE, DISABLED
+</code></pre>
+<hr>
+<h1 id="tool-domain">Tool Domain<a href="#tool-domain" class="heading-anchor">#</a></h1>
+<h2 id="tool-registration">Tool Registration<a href="#tool-registration" class="heading-anchor">#</a></h2>
+<p>Represents a tool that agents can use.</p>
+<pre><code>ToolRegistration
+  id                  # tool_abc123
+  name                # &quot;Terminal&quot;
+  description         # &quot;Execute shell commands&quot;
+  type                # NATIVE, MCP
+  mcp_server_url      # MCP server URL (if type is MCP)
+  capabilities        # [&quot;execute_command&quot;, &quot;read_output&quot;]
+  risk_level          # LOW, MEDIUM, HIGH, CRITICAL
+  requires_approval   # true if human approval is needed
+  requires_sandbox    # true if sandbox execution is required
+  status              # ACTIVE, DISABLED
+  created_at
+</code></pre>
+<hr>
+<h1 id="benchmark-domain">Benchmark Domain<a href="#benchmark-domain" class="heading-anchor">#</a></h1>
+<h2 id="benchmark-definition">Benchmark Definition<a href="#benchmark-definition" class="heading-anchor">#</a></h2>
+<p>Describes a benchmark that can measure workflow performance.</p>
+<pre><code>BenchmarkDefinition
+  id                  # bm_abc123
+  workspace_id        # Which workspace
+  name                # &quot;Code Quality Benchmark&quot;
+  description         # &quot;Measures code correctness and style&quot;
+  target_types        # What this benchmark measures [&quot;WORKFLOW&quot;, &quot;AGENT&quot;]
+  metrics             # List of metrics to collect
+  dataset_reference   # Where the test data lives
+  scoring_rules       # How to calculate scores
+  created_at
+  updated_at
+  status              # ACTIVE, DEPRECATED
+</code></pre>
+<hr>
+<h2 id="benchmark-run">Benchmark Run<a href="#benchmark-run" class="heading-anchor">#</a></h2>
+<p>A single execution of a benchmark.</p>
+<pre><code>BenchmarkRun
+  id                  # br_abc123
+  benchmark_id        # Which benchmark was run
+  experiment_id       # Which experiment (if part of evolution)
+  target_id           # What was being tested
+  target_version      # Version of the thing being tested
+  metrics             # Measured results
+  overall_score       # Combined score (0.0 to 1.0)
+  started_at
+  completed_at
+  duration_ms
+  status              # PENDING, RUNNING, COMPLETED, FAILED
+</code></pre>
+<hr>
+<h1 id="evolution-domain">Evolution Domain<a href="#evolution-domain" class="heading-anchor">#</a></h1>
+<h2 id="experiment">Experiment<a href="#experiment" class="heading-anchor">#</a></h2>
+<p>An evolution experiment that tests whether a change improves performance.</p>
+<pre><code>Experiment
+  id                  # exp_abc123
+  workspace_id        # Which workspace
+  name                # &quot;Add Critic Step to Research Workflow&quot;
+  hypothesis          # &quot;Adding a critic agent will improve quality&quot;
+  target_type         # WORKFLOW, TEAM, TOOL_SELECTION, MODEL_ROUTING
+  baseline_id         # The current production version
+  variants            # List of variant IDs to test
+  benchmark_suite     # Which benchmarks to run
+  metrics             # Which metrics to compare
+  resource_budget     # Maximum resources to spend
+  safety_constraints  # What must not be violated
+  status              # PLANNED, RUNNING, EVALUATING, COMPLETED,
+                      # PROMOTED, REJECTED, ROLLED_BACK
+  created_by
+  created_at
+  completed_at
+</code></pre>
+<hr>
+<h2 id="variant">Variant<a href="#variant" class="heading-anchor">#</a></h2>
+<p>A candidate alternative being tested in an experiment.</p>
+<pre><code>Variant
+  id                  # var_abc123
+  experiment_id       # Which experiment
+  name                # &quot;Research + Critic + Code&quot;
+  description         # &quot;Adds a critic step between research and coding&quot;
+  baseline_version_id # What it was based on
+  change_set          # What was changed (structured diff)
+  hypothesis          # Why this might be better
+  benchmark_results   # Results from benchmark runs
+  status              # CREATED, TESTING, EVALUATED, PROMOTED, REJECTED
+  created_at
+</code></pre>
+<hr>
+<h2 id="promotion-record">Promotion Record<a href="#promotion-record" class="heading-anchor">#</a></h2>
+<p>Records when a variant is promoted to production.</p>
+<pre><code>PromotionRecord
+  id                  # promo_abc123
+  experiment_id       # Which experiment
+  variant_id          # Which variant was promoted
+  baseline_id         # What it replaced
+  evidence            # Links to benchmark results
+  expected_benefits   # What improvement was expected
+  actual_benefits     # What improvement was observed
+  approved_by         # Who approved the promotion
+  promoted_at
+  monitoring_plan     # How to monitor after promotion
+  rollback_plan       # How to roll back if needed
+  status              # ACTIVE, MONITORING, STABLE, ROLLED_BACK
+</code></pre>
+<hr>
+<h1 id="security-domain">Security Domain<a href="#security-domain" class="heading-anchor">#</a></h1>
+<h2 id="principal">Principal<a href="#principal" class="heading-anchor">#</a></h2>
+<p>A user or service identity in Damascus.</p>
+<pre><code>Principal
+  id                  # prin_abc123
+  type                # HUMAN, SERVICE, WORKFLOW, AGENT
+  display_name        # &quot;John Doe&quot; or &quot;Evolution Service&quot;
+  auth_method         # LOCAL, OAUTH, API_KEY
+  created_at
+  status              # ACTIVE, DISABLED, SUSPENDED
+</code></pre>
+<hr>
+<h2 id="permission-grant">Permission Grant<a href="#permission-grant" class="heading-anchor">#</a></h2>
+<p>A specific permission given to a principal.</p>
+<pre><code>PermissionGrant
+  id                  # grant_abc123
+  principal_id        # Who has this permission
+  workspace_id        # Which workspace
+  resource_type       # WORKSPACE, WORKFLOW, MEMORY, TOOL, etc.
+  resource_id         # Specific resource (or &quot;*&quot; for all)
+  action              # READ, WRITE, EXECUTE, DELETE, ADMIN
+  expires_at          # When this permission expires (optional)
+  granted_by          # Who gave this permission
+  granted_at
+  status              # ACTIVE, REVOKED, EXPIRED
+</code></pre>
+<hr>
+<h2 id="audit-record">Audit Record<a href="#audit-record" class="heading-anchor">#</a></h2>
+<p>A record of a security-relevant action.</p>
+<pre><code>AuditRecord
+  id                  # audit_abc123
+  principal_id        # Who did this
+  workspace_id        # Where it happened
+  action              # What was done
+  resource_type       # What type of resource was affected
+  resource_id         # Which specific resource
+  outcome             # ALLOWED, DENIED, APPROVED, FAILED
+  approval_id         # Linked approval (if applicable)
+  timestamp
+  details             # Additional context
+</code></pre>
+<hr>
+<h1 id="relationships-between-models">Relationships Between Models<a href="#relationships-between-models" class="heading-anchor">#</a></h1>
+<p>The following shows how the main models connect to each other:</p>
+<pre><code>Workspace
+├── Projects
+├── Workflows
+│   ├── Workflow Executions
+│   └── Workflow Nodes
+│       └── Agent Profiles
+├── Memories
+│   └── Memory Links
+├── Benchmarks
+│   └── Benchmark Runs
+├── Experiments
+│   ├── Variants
+│   └── Promotion Records
+├── Tool Registrations
+├── Model Providers
+│   └── Model Profiles
+├── Principals
+│   └── Permission Grants
+└── Audit Records
+</code></pre>
+<p>Everything flows through the workspace.</p>
+<p>This keeps data organized and supports workspace-level security.</p>
+<hr>
+<h1 id="key-insight">Key Insight<a href="#key-insight" class="heading-anchor">#</a></h1>
+<p>Data models are the shared language of Damascus.</p>
+<p>When every subsystem uses the same models, communication between them becomes natural.</p>
+<p>When the Memory Layer stores a MemoryRecord, the Evolution Engine knows exactly what that looks like. When the Agent Layer reports AgentPerformance, the Benchmark System knows how to read it.</p>
+<p>Consistent data models prevent confusion and reduce bugs.</p>
+<p>They are the invisible foundation that makes everything else work.</p>
+
+        </article>
+        <div class="doc-footer-nav">
+      <a href="../03-Implementation/Configuration-System.html" class="nav-card prev">
+        <span class="nav-card-label">Previous</span>
+        <span class="nav-card-title">Configuration System</span>
+      </a>
+    
+      <a href="../03-Implementation/Development-Environment.html" class="nav-card next">
+        <span class="nav-card-label">Next</span>
+        <span class="nav-card-title">Development Environment</span>
+      </a>
+    </div>
+      </div>
+    </main>
+
+    <!-- Right Table of Contents Sidebar -->
+    
+    <aside class="site-toc">
+      <div class="toc-title">On this page</div>
+      <ul class="toc-list">
+        <li class="toc-item depth-2">
+  <a href="#workspace" class="toc-link">Workspace</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#project" class="toc-link">Project</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#workflow-definition" class="toc-link">Workflow Definition</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#workflow-execution" class="toc-link">Workflow Execution</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#workflow-node" class="toc-link">Workflow Node</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#agent-profile" class="toc-link">Agent Profile</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#agent-performance" class="toc-link">Agent Performance</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#memory-record" class="toc-link">Memory Record</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#memory-link" class="toc-link">Memory Link</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#model-provider" class="toc-link">Model Provider</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#model-profile" class="toc-link">Model Profile</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#tool-registration" class="toc-link">Tool Registration</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#benchmark-definition" class="toc-link">Benchmark Definition</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#benchmark-run" class="toc-link">Benchmark Run</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#experiment" class="toc-link">Experiment</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#variant" class="toc-link">Variant</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#promotion-record" class="toc-link">Promotion Record</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#principal" class="toc-link">Principal</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#permission-grant" class="toc-link">Permission Grant</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#audit-record" class="toc-link">Audit Record</a>
+</li>
+
+      </ul>
+    </aside>
+  
+
+  </div>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

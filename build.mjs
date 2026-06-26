@@ -4,7 +4,7 @@ import { marked } from 'marked';
 
 // Define directories
 const WORKSPACE_DIR = process.cwd();
-const SRC_DIRS = ['00-Vision', '01-Research', '02-Architecture','03-Implementation'];
+const SRC_DIRS = ['00-Vision', '01-Research', '02-Architecture', '03-Implementation', '04-Operations', '05-Contributing'];
 const OUTPUT_DIR = path.join(WORKSPACE_DIR, 'docs');
 const ASSETS_SRC_DIR = path.join(WORKSPACE_DIR, 'assets');
 const ASSETS_OUT_DIR = path.join(OUTPUT_DIR, 'assets');
@@ -164,7 +164,7 @@ async function main() {
         <div class="pillar-icon">👁️</div>
         <h2 class="pillar-title">Vision & Mission</h2>
         <p class="pillar-desc">Explore the core philosophy, mission statement, and long-term objectives of the Damascus platform.</p>
-        <a href="00-Vision/Mission.html" style="margin-top: 16px; display: inline-flex; align-items: center; gap: 4px; font-size: 14px; font-weight: 600;">
+        <a href="00-Vision/Mission.html" style="margin-top: auto; display: inline-flex; align-items: center; gap: 4px; font-size: 14px; font-weight: 600;">
           Read Vision
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
         </a>
@@ -173,7 +173,7 @@ async function main() {
         <div class="pillar-icon">🔬</div>
         <h2 class="pillar-title">Research & Analysis</h2>
         <p class="pillar-desc">Deep dives into AI operating systems, multi-agent systems, memory architectures, and self-improving agents.</p>
-        <a href="01-Research/AI-Operating-Systems.html" style="margin-top: 16px; display: inline-flex; align-items: center; gap: 4px; font-size: 14px; font-weight: 600;">
+        <a href="01-Research/AI-Operating-Systems.html" style="margin-top: auto; display: inline-flex; align-items: center; gap: 4px; font-size: 14px; font-weight: 600;">
           Read Research
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
         </a>
@@ -182,8 +182,35 @@ async function main() {
         <div class="pillar-icon">🏗️</div>
         <h2 class="pillar-title">Core Architecture</h2>
         <p class="pillar-desc">Understand the Damascus Core, workspace system, orchestration layer, and dynamic tool management.</p>
-        <a href="02-Architecture/Core-System.html" style="margin-top: 16px; display: inline-flex; align-items: center; gap: 4px; font-size: 14px; font-weight: 600;">
+        <a href="02-Architecture/Core-System.html" style="margin-top: auto; display: inline-flex; align-items: center; gap: 4px; font-size: 14px; font-weight: 600;">
           Read Architecture
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+      </div>
+      <div class="pillar-card">
+        <div class="pillar-icon">⚙️</div>
+        <h2 class="pillar-title">Implementation</h2>
+        <p class="pillar-desc">Details on the CLI/TUI design, development setup, code structure, configuration, and API specifications.</p>
+        <a href="03-Implementation/Project-Structure.html" style="margin-top: auto; display: inline-flex; align-items: center; gap: 4px; font-size: 14px; font-weight: 600;">
+          Read Implementation
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+      </div>
+      <div class="pillar-card">
+        <div class="pillar-icon">🚀</div>
+        <h2 class="pillar-title">Operations</h2>
+        <p class="pillar-desc">Deployment guidelines, multi-environment strategies, telemetry setup, monitoring, and alerting configurations.</p>
+        <a href="04-Operations/Deployment-Guide.html" style="margin-top: auto; display: inline-flex; align-items: center; gap: 4px; font-size: 14px; font-weight: 600;">
+          Read Operations
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+      </div>
+      <div class="pillar-card">
+        <div class="pillar-icon">🗺️</div>
+        <h2 class="pillar-title">Contributing</h2>
+        <p class="pillar-desc">Information on contributing policies, coding standards, pull request flows, and the development roadmap.</p>
+        <a href="05-Contributing/Contributing-Guide.html" style="margin-top: auto; display: inline-flex; align-items: center; gap: 4px; font-size: 14px; font-weight: 600;">
+          Read Contributing
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
         </a>
       </div>
@@ -280,6 +307,9 @@ function getSectionLabel(dir) {
   if (dir === '00-Vision') return 'Vision';
   if (dir === '01-Research') return 'Research';
   if (dir === '02-Architecture') return 'Architecture';
+  if (dir === '03-Implementation') return 'Implementation';
+  if (dir === '04-Operations') return 'Operations';
+  if (dir === '05-Contributing') return 'Contributing';
   return dir;
 }
 

@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Structure | Damascus Docs</title>
+  <meta name="description" content="Damascus - Privacy-first, local-first intelligence operating system documentation">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    window.damascusMermaid = mermaid;
+  </script>
+</head>
+<body data-root="../">
+
+  <!-- Global Header -->
+  <header class="site-header">
+    <div class="brand">
+      <button class="mobile-header-btn" aria-label="Toggle sidebar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      <a href="../index.html" class="brand">
+        <div class="logo">D</div>
+        <span class="title">Damascus Docs</span>
+      </a>
+    </div>
+
+    <div class="header-controls">
+      <!-- Search Input Container -->
+      <div class="search-container">
+        <div class="search-input-wrapper">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="text" class="search-input" placeholder="Search docs..." aria-label="Search documentation">
+          <kbd class="search-shortcut">/</kbd>
+        </div>
+        
+        <!-- Results Dropdown -->
+        <div class="search-results-dropdown"></div>
+      </div>
+
+      <!-- Theme Switcher -->
+      <button class="theme-toggle-btn" aria-label="Toggle theme">
+        <!-- Sun (Light Theme Icon) -->
+        <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;">
+          <circle cx="12" cy="12" r="5"></circle>
+          <line x1="12" y1="1" x2="12" y2="3"></line>
+          <line x1="12" y1="21" x2="12" y2="23"></line>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+          <line x1="1" y1="12" x2="3" y2="12"></line>
+          <line x1="21" y1="12" x2="23" y2="12"></line>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+        <!-- Moon (Dark Theme Icon) -->
+        <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Overlay -->
+  <div class="sidebar-overlay"></div>
+
+  <!-- Layout Grid -->
+  <div class="layout-container">
+    
+    <!-- Left Navigation Sidebar -->
+    <aside class="site-sidebar">
+      <div class="sidebar-section">
+  <div class="sidebar-section-title">Vision</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../00-Vision/Mission.html" class="sidebar-nav-link ">Mission</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../00-Vision/Vision.html" class="sidebar-nav-link ">Damascus Vision</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../00-Vision/Why-Damascus.html" class="sidebar-nav-link ">Why Damascus Exists</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Research</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/AI-Operating-Systems.html" class="sidebar-nav-link ">AI Operating Systems</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Agent-Communication-Protocols.html" class="sidebar-nav-link ">Agent Communication Protocols</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Competitive-Landscape.html" class="sidebar-nav-link ">Competitive Landscape</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Hermes-Analysis.html" class="sidebar-nav-link ">Hermes Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Knowledge-Graphs.html" class="sidebar-nav-link ">Knowledge Graphs</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/LangGraph-Analysis.html" class="sidebar-nav-link ">LangGraph Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/MCP-Protocol-Analysis.html" class="sidebar-nav-link ">MCP Protocol Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Memory-Systems.html" class="sidebar-nav-link ">Memory Systems</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Multi-Agent-Systems.html" class="sidebar-nav-link ">Multi Agent Systems</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Odysseus-Analysis.html" class="sidebar-nav-link ">Odysseus Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/OpenHands-Analysis.html" class="sidebar-nav-link ">OpenHands Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Self-Improving-Agents.html" class="sidebar-nav-link ">Self Improving Agents</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Architecture</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Agent-Layer.html" class="sidebar-nav-link ">Agent Layer</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Benchmark-System.html" class="sidebar-nav-link ">Benchmark System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Core-System.html" class="sidebar-nav-link ">Core System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Event-System.html" class="sidebar-nav-link ">Event System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Evolution-Engine.html" class="sidebar-nav-link ">Evolution Engine</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/High-Level-Architecture.html" class="sidebar-nav-link ">High Level Architecture</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Memory-Architecture.html" class="sidebar-nav-link ">Memory Architecture</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Model-Abstraction-Layer.html" class="sidebar-nav-link ">Model Abstraction Layer</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Observability-System.html" class="sidebar-nav-link ">Observability System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Runtime-System.html" class="sidebar-nav-link ">Runtime System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Security-Architecture.html" class="sidebar-nav-link ">Security Architecture</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Tool-Layer.html" class="sidebar-nav-link ">Tool Layer</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Workspace-System.html" class="sidebar-nav-link ">Workspace System</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Implementation</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/API-Design-Guidelines.html" class="sidebar-nav-link ">API Design Guidelines</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Configuration-System.html" class="sidebar-nav-link ">Configuration System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Data-Models.html" class="sidebar-nav-link ">Data Models</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Development-Environment.html" class="sidebar-nav-link ">Development Environment</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Project-Structure.html" class="sidebar-nav-link active">Project Structure</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Technology-Stack.html" class="sidebar-nav-link ">Technology Stack</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Operations</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../04-Operations/Deployment-Guide.html" class="sidebar-nav-link ">Deployment Guide</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../04-Operations/Monitoring-And-Alerting.html" class="sidebar-nav-link ">Monitoring And Alerting</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Contributing</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../05-Contributing/Contributing-Guide.html" class="sidebar-nav-link ">Contributing Guide</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../05-Contributing/Roadmap.html" class="sidebar-nav-link ">Roadmap</a>
+    </li>
+  </ul>
+</div>
+
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      <div class="content-wrapper">
+        <article class="doc-content">
+          <div class="doc-meta"><span class="meta-badge">Version 0.1</span><span class="meta-badge status-implementation-guide">Implementation Guide</span><span class="meta-badge priority-critical">Priority Critical</span></div> <h1 id="purpose">Purpose<a href="#purpose" class="heading-anchor">#</a></h1>
+<p>This document defines how the Damascus codebase is organized.</p>
+<p>A clear project structure makes it easier to:</p>
+<ul>
+<li>Find code quickly</li>
+<li>Understand where things belong</li>
+<li>Add new features without confusion</li>
+<li>Onboard new contributors</li>
+</ul>
+<hr>
+<h1 id="repository-strategy">Repository Strategy<a href="#repository-strategy" class="heading-anchor">#</a></h1>
+<p>Damascus uses a monorepo approach.</p>
+<p>All code lives in a single repository.</p>
+<p>Why monorepo:</p>
+<ul>
+<li>Easier to make changes across multiple components</li>
+<li>Shared tooling and configuration</li>
+<li>Simpler dependency management</li>
+<li>One place to search for everything</li>
+</ul>
+<hr>
+<h1 id="top-level-structure">Top-Level Structure<a href="#top-level-structure" class="heading-anchor">#</a></h1>
+<pre><code>damascus/
+├── backend/              # Python backend (FastAPI + core logic)
+├── cli/                  # CLI and TUI interface
+├── damascus-docs/        # Documentation (this site)
+├── benchmarks/           # Benchmark suites and datasets
+├── scripts/              # Development and deployment scripts
+├── docker/               # Docker-related files
+├── docker-compose.yml    # Infrastructure services
+├── justfile              # Project-level commands
+├── README.md             # Project overview
+└── LICENSE               # License file
+</code></pre>
+<hr>
+<h1 id="backend-structure">Backend Structure<a href="#backend-structure" class="heading-anchor">#</a></h1>
+<p>The backend is the core of Damascus. It contains all the intelligence, memory, and evolution logic.</p>
+<pre><code>backend/
+├── damascus/                 # Main Python package
+│   ├── __init__.py
+│   ├── main.py              # FastAPI application entry point
+│   ├── config.py            # Configuration management
+│   │
+│   ├── core/                # Damascus Core (infrastructure)
+│   │   ├── runtime/         # Orchestration Runtime
+│   │   │   ├── interface.py     # Runtime interface (abstract)
+│   │   │   └── langgraph/       # LangGraph adapter
+│   │   ├── state/           # State Manager
+│   │   ├── events/          # Event Bus (NATS)
+│   │   ├── scheduler/       # Scheduler
+│   │   ├── registry/        # Registry Layer
+│   │   │   ├── workflows.py
+│   │   │   ├── agents.py
+│   │   │   ├── tools.py
+│   │   │   ├── models.py
+│   │   │   └── benchmarks.py
+│   │   ├── lifecycle/       # Lifecycle Manager
+│   │   └── observability/   # Observability Layer
+│   │
+│   ├── workspace/           # Workspace System
+│   │   ├── models.py
+│   │   ├── service.py
+│   │   └── api.py
+│   │
+│   ├── agents/              # Agent Layer
+│   │   ├── models.py
+│   │   ├── profiles/        # Agent profile definitions
+│   │   ├── service.py
+│   │   └── api.py
+│   │
+│   ├── memory/              # Memory Layer
+│   │   ├── working.py       # Working memory (Redis)
+│   │   ├── episodic.py      # Episodic memory (PostgreSQL)
+│   │   ├── semantic.py      # Semantic memory (Qdrant)
+│   │   ├── procedural.py    # Procedural memory
+│   │   ├── evolution.py     # Evolution memory
+│   │   ├── graph.py         # Knowledge graph (Apache AGE)
+│   │   ├── service.py
+│   │   └── api.py
+│   │
+│   ├── models/              # Model Abstraction Layer
+│   │   ├── interface.py     # Model interface (abstract)
+│   │   ├── providers/       # Provider adapters
+│   │   │   ├── ollama.py
+│   │   │   ├── openai.py
+│   │   │   ├── anthropic.py
+│   │   │   ├── gemini.py
+│   │   │   └── openrouter.py
+│   │   ├── router.py        # Model routing logic
+│   │   ├── service.py
+│   │   └── api.py
+│   │
+│   ├── tools/               # Tool Layer
+│   │   ├── interface.py     # Tool interface (abstract)
+│   │   ├── mcp/             # MCP integration
+│   │   │   ├── client.py
+│   │   │   └── gateway.py
+│   │   ├── native/          # Native tool implementations
+│   │   │   ├── terminal.py
+│   │   │   ├── browser.py
+│   │   │   ├── git.py
+│   │   │   ├── docker.py
+│   │   │   └── filesystem.py
+│   │   ├── service.py
+│   │   └── api.py
+│   │
+│   ├── evolution/           # Evolution Engine
+│   │   ├── analyzer.py      # Opportunity Analyzer
+│   │   ├── planner.py       # Experiment Planner
+│   │   ├── generator.py     # Variant Generator
+│   │   ├── arena.py         # Evolution Arena
+│   │   ├── benchmark.py     # Benchmark Engine
+│   │   ├── evaluation.py    # Evaluation Engine
+│   │   ├── promotion.py     # Promotion Engine
+│   │   ├── rollback.py      # Rollback Engine
+│   │   ├── lineage.py       # Lineage Service
+│   │   ├── service.py
+│   │   └── api.py
+│   │
+│   ├── research/            # Research Layer
+│   │   ├── service.py
+│   │   └── api.py
+│   │
+│   ├── security/            # Security Layer
+│   │   ├── identity.py      # Identity Service
+│   │   ├── auth.py          # Authentication
+│   │   ├── authorization.py # Authorization Service
+│   │   ├── permissions.py   # Permission Grant Service
+│   │   ├── approval.py      # Approval Service
+│   │   ├── sandbox.py       # Sandbox Policy
+│   │   ├── audit.py         # Audit Service
+│   │   └── api.py
+│   │
+│   ├── workflows/           # Workflow definitions
+│   │   ├── base.py          # Base workflow types
+│   │   └── templates/       # Pre-built workflow templates
+│   │
+│   └── shared/              # Shared utilities
+│       ├── database.py      # Database connection
+│       ├── cache.py         # Redis connection
+│       ├── vector.py        # Qdrant connection
+│       ├── messaging.py     # NATS connection
+│       ├── storage.py       # MinIO connection
+│       └── errors.py        # Common error types
+│
+├── tests/                   # Test suite
+│   ├── unit/                # Unit tests
+│   ├── integration/         # Integration tests
+│   └── benchmarks/          # Benchmark tests
+│
+├── migrations/              # Database migrations
+├── pyproject.toml           # Python project configuration
+└── poetry.lock              # Dependency lock file
+</code></pre>
+<hr>
+<h1 id="key-design-decisions">Key Design Decisions<a href="#key-design-decisions" class="heading-anchor">#</a></h1>
+<h2 id="each-subsystem-has-the-same-shape">Each Subsystem Has The Same Shape<a href="#each-subsystem-has-the-same-shape" class="heading-anchor">#</a></h2>
+<p>Every major subsystem follows a consistent pattern:</p>
+<pre><code>subsystem/
+├── models.py      # Data models (what the data looks like)
+├── service.py     # Business logic (what it does)
+├── api.py         # API endpoints (how users access it)
+└── ...            # Subsystem-specific files
+</code></pre>
+<p>This consistency makes it easy to find things.</p>
+<p>If you want to know how memory works, look in <code>memory/service.py</code>.</p>
+<p>If you want to see the memory API, look in <code>memory/api.py</code>.</p>
+<hr>
+<h2 id="interfaces-before-implementations">Interfaces Before Implementations<a href="#interfaces-before-implementations" class="heading-anchor">#</a></h2>
+<p>Critical systems use abstract interfaces.</p>
+<p>Example:</p>
+<pre><code class="language-python"># models/interface.py (abstract)
+class ModelProvider:
+    async def generate(self, prompt, options): ...
+
+# models/providers/ollama.py (implementation)
+class OllamaProvider(ModelProvider):
+    async def generate(self, prompt, options): ...
+</code></pre>
+<p>This means you can swap implementations without changing the rest of the code.</p>
+<p>Swap Ollama for OpenAI? Change one line of configuration.</p>
+<hr>
+<h2 id="core-is-separate-from-capabilities">Core Is Separate From Capabilities<a href="#core-is-separate-from-capabilities" class="heading-anchor">#</a></h2>
+<p>The <code>core/</code> directory contains infrastructure (runtime, state, events).</p>
+<p>Capability directories (<code>agents/</code>, <code>memory/</code>, <code>tools/</code>, etc.) provide intelligence features.</p>
+<p>Core does not depend on capabilities.</p>
+<p>Capabilities depend on core.</p>
+<p>This prevents circular dependencies and keeps the architecture clean.</p>
+<hr>
+<h1 id="cli-and-tui-structure">CLI And TUI Structure<a href="#cli-and-tui-structure" class="heading-anchor">#</a></h1>
+<p>The CLI and TUI provide the primary user interface for Damascus.</p>
+<pre><code>cli/
+├── damascus_cli/             # Main CLI package
+│   ├── __init__.py
+│   ├── main.py              # CLI entry point
+│   ├── commands/            # CLI commands
+│   │   ├── workspace.py     # damascus workspace ...
+│   │   ├── workflow.py      # damascus workflow ...
+│   │   ├── memory.py        # damascus memory ...
+│   │   ├── agent.py         # damascus agent ...
+│   │   ├── model.py         # damascus model ...
+│   │   ├── benchmark.py     # damascus benchmark ...
+│   │   ├── evolution.py     # damascus evolution ...
+│   │   └── config.py        # damascus config ...
+│   │
+│   ├── tui/                 # Terminal User Interface
+│   │   ├── app.py           # Textual application
+│   │   ├── screens/         # TUI screens
+│   │   │   ├── dashboard.py     # Main dashboard
+│   │   │   ├── workflow.py      # Workflow execution view
+│   │   │   ├── memory.py        # Memory browser
+│   │   │   ├── evolution.py     # Evolution progress
+│   │   │   └── chat.py          # Agent conversation
+│   │   ├── widgets/         # Custom TUI widgets
+│   │   │   ├── progress.py      # Progress indicators
+│   │   │   ├── table.py         # Data tables
+│   │   │   └── chart.py         # Terminal charts
+│   │   └── styles/          # TUI styling (CSS for Textual)
+│   │       └── theme.tcss
+│   │
+│   ├── output/              # Output formatting
+│   │   ├── rich.py          # Rich console output
+│   │   ├── json.py          # JSON output (for piping)
+│   │   └── table.py         # Table formatting
+│   │
+│   └── client.py            # API client (talks to backend)
+│
+├── pyproject.toml
+└── poetry.lock
+</code></pre>
+<hr>
+<h1 id="naming-conventions">Naming Conventions<a href="#naming-conventions" class="heading-anchor">#</a></h1>
+<h2 id="python-backend-cli">Python (Backend + CLI)<a href="#python-backend-cli" class="heading-anchor">#</a></h2>
+<ul>
+<li>Files: <code>snake_case.py</code></li>
+<li>Classes: <code>PascalCase</code></li>
+<li>Functions: <code>snake_case</code></li>
+<li>Constants: <code>UPPER_SNAKE_CASE</code></li>
+<li>Private: <code>_leading_underscore</code></li>
+<li>CLI commands: <code>kebab-case</code> (e.g., <code>damascus workspace create</code>)</li>
+</ul>
+<h2 id="directories">Directories<a href="#directories" class="heading-anchor">#</a></h2>
+<ul>
+<li>Always <code>lowercase</code> or <code>kebab-case</code></li>
+<li>Never use spaces</li>
+</ul>
+<hr>
+<h1 id="dependency-rules">Dependency Rules<a href="#dependency-rules" class="heading-anchor">#</a></h1>
+<p>These rules prevent the codebase from becoming tangled.</p>
+<h2 id="rule-1-core-never-imports-from-capabilities">Rule 1: Core Never Imports From Capabilities<a href="#rule-1-core-never-imports-from-capabilities" class="heading-anchor">#</a></h2>
+<pre><code>core/ → does NOT import from agents/, memory/, tools/, etc.
+</code></pre>
+<hr>
+<h2 id="rule-2-capabilities-may-import-from-core">Rule 2: Capabilities May Import From Core<a href="#rule-2-capabilities-may-import-from-core" class="heading-anchor">#</a></h2>
+<pre><code>memory/ → CAN import from core/
+agents/ → CAN import from core/
+</code></pre>
+<hr>
+<h2 id="rule-3-capabilities-should-not-import-from-each-other-directly">Rule 3: Capabilities Should Not Import From Each Other Directly<a href="#rule-3-capabilities-should-not-import-from-each-other-directly" class="heading-anchor">#</a></h2>
+<pre><code>memory/ → does NOT import from agents/
+agents/ → does NOT import from memory/
+</code></pre>
+<p>Instead, they communicate through:</p>
+<ul>
+<li>The Event Bus</li>
+<li>Service interfaces</li>
+<li>Dependency injection</li>
+</ul>
+<hr>
+<h2 id="rule-4-shared-utilities-are-truly-shared">Rule 4: Shared Utilities Are Truly Shared<a href="#rule-4-shared-utilities-are-truly-shared" class="heading-anchor">#</a></h2>
+<pre><code>shared/ → contains only infrastructure code (database, cache, etc.)
+shared/ → does NOT contain business logic
+</code></pre>
+<hr>
+<h1 id="key-insight">Key Insight<a href="#key-insight" class="heading-anchor">#</a></h1>
+<p>A well-organized project structure is not just about tidiness.</p>
+<p>It enforces architectural boundaries.</p>
+<p>When the code structure mirrors the architecture, developers naturally build things in the right place.</p>
+<p>When the code structure is messy, developers add code wherever is convenient, and the architecture slowly breaks down.</p>
+<p>Damascus organizes code by architectural subsystem.</p>
+<p>Each subsystem is self-contained.</p>
+<p>Each subsystem communicates through defined interfaces.</p>
+<p>This makes the codebase maintainable as it grows.</p>
+
+        </article>
+        <div class="doc-footer-nav">
+      <a href="../03-Implementation/Development-Environment.html" class="nav-card prev">
+        <span class="nav-card-label">Previous</span>
+        <span class="nav-card-title">Development Environment</span>
+      </a>
+    
+      <a href="../03-Implementation/Technology-Stack.html" class="nav-card next">
+        <span class="nav-card-label">Next</span>
+        <span class="nav-card-title">Technology Stack</span>
+      </a>
+    </div>
+      </div>
+    </main>
+
+    <!-- Right Table of Contents Sidebar -->
+    
+    <aside class="site-toc">
+      <div class="toc-title">On this page</div>
+      <ul class="toc-list">
+        <li class="toc-item depth-2">
+  <a href="#each-subsystem-has-the-same-shape" class="toc-link">Each Subsystem Has The Same Shape</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#interfaces-before-implementations" class="toc-link">Interfaces Before Implementations</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#core-is-separate-from-capabilities" class="toc-link">Core Is Separate From Capabilities</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#python-backend-cli" class="toc-link">Python (Backend + CLI)</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#directories" class="toc-link">Directories</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#rule-1-core-never-imports-from-capabilities" class="toc-link">Rule 1: Core Never Imports From Capabilities</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#rule-2-capabilities-may-import-from-core" class="toc-link">Rule 2: Capabilities May Import From Core</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#rule-3-capabilities-should-not-import-from-each-other-directly" class="toc-link">Rule 3: Capabilities Should Not Import From Each Other Directly</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#rule-4-shared-utilities-are-truly-shared" class="toc-link">Rule 4: Shared Utilities Are Truly Shared</a>
+</li>
+
+      </ul>
+    </aside>
+  
+
+  </div>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

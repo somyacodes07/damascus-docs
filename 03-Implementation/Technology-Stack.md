@@ -324,79 +324,104 @@ This allows Damascus to benefit from LangGraph while preserving long-term indepe
 
 ---
 
-# Frontend Stack
+# User Interface Stack
 
-## Decision
+Damascus is a local-first intelligence operating system.
 
-Next.js
+It is not a web application.
 
-React
-
-TypeScript
+The primary interface should feel native to developers and power users.
 
 ---
 
-# Reasons
+## Primary Interface: CLI + TUI
 
-Strong ecosystem.
+Damascus uses a CLI (Command Line Interface) for scripting and automation, and a TUI (Terminal User Interface) for interactive use.
 
-Excellent developer experience.
+This matches the local-first, developer-focused identity of the project.
 
-Large talent pool.
-
-Strong support for:
-
-- dashboards
-- workspaces
-- administration interfaces
-- observability tooling
+Competitors like Claude Code and Hermes use terminal interfaces for the same reason.
 
 ---
 
-# UI Framework
+## CLI Framework
 
-## Decision
+Tyro (or Click)
 
-TailwindCSS
+Purpose:
 
-shadcn/ui
+- Execute commands from scripts
+- Pipe output to other tools
+- Automate workflows
+- Manage workspaces and configuration
 
----
+Examples:
 
-# Reasons
-
-- consistency
-- accessibility
-- customization
-- developer productivity
-
----
-
-# Desktop Application
-
-## Candidates
-
-Electron
-
-Tauri
+```
+damascus workspace create "My Project"
+damascus workflow run research-and-code --input "Build a REST API"
+damascus memory search "authentication patterns"
+damascus benchmark run code-quality
+damascus evolution status
+```
 
 ---
 
-# Decision
+## TUI Framework
 
-Tauri
+Textual (Python)
+
+Rich (Python)
+
+Purpose:
+
+- Interactive workflow execution
+- Live progress display
+- Memory browsing
+- Evolution dashboard
+- Agent conversation view
+- Benchmark results display
+
+Reasons:
+
+- Native Python (same language as backend)
+- Beautiful terminal interfaces
+- Mouse support
+- Responsive layouts
+- No browser needed
+- Lightweight
 
 ---
 
-# Reasons
+## Observability Dashboard
 
-Smaller binaries.
+Grafana (already in the observability stack)
 
-Lower memory usage.
+Purpose:
 
-Rust security model.
+- System metrics and charts
+- Evolution progress over time
+- Model usage and costs
+- Memory growth
 
-Better fit for local-first architecture.
+Grafana provides a web dashboard where needed, without requiring a custom frontend.
+
+---
+
+## Future: Desktop Application
+
+Tauri (Rust)
+
+Not required for V1.
+
+A future desktop application may provide:
+
+- System tray agent
+- Background intelligence layer
+- Native OS integration
+- Visual workflow builder
+
+This is a V2+ consideration.
 
 ---
 
@@ -696,18 +721,11 @@ Backend
 - FastAPI
 - LangGraph Adapter
 
-Frontend
+User Interface
 
-- Next.js
-- React
-- TypeScript
-- Tailwind
-- shadcn/ui
-
-Desktop
-
-- Tauri
-- Rust
+- CLI (Tyro/Click)
+- TUI (Textual/Rich)
+- Grafana (observability dashboard)
 
 Databases
 

@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>API Design Guidelines | Damascus Docs</title>
+  <meta name="description" content="Damascus - Privacy-first, local-first intelligence operating system documentation">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    window.damascusMermaid = mermaid;
+  </script>
+</head>
+<body data-root="../">
+
+  <!-- Global Header -->
+  <header class="site-header">
+    <div class="brand">
+      <button class="mobile-header-btn" aria-label="Toggle sidebar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      <a href="../index.html" class="brand">
+        <div class="logo">D</div>
+        <span class="title">Damascus Docs</span>
+      </a>
+    </div>
+
+    <div class="header-controls">
+      <!-- Search Input Container -->
+      <div class="search-container">
+        <div class="search-input-wrapper">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="text" class="search-input" placeholder="Search docs..." aria-label="Search documentation">
+          <kbd class="search-shortcut">/</kbd>
+        </div>
+        
+        <!-- Results Dropdown -->
+        <div class="search-results-dropdown"></div>
+      </div>
+
+      <!-- Theme Switcher -->
+      <button class="theme-toggle-btn" aria-label="Toggle theme">
+        <!-- Sun (Light Theme Icon) -->
+        <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;">
+          <circle cx="12" cy="12" r="5"></circle>
+          <line x1="12" y1="1" x2="12" y2="3"></line>
+          <line x1="12" y1="21" x2="12" y2="23"></line>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+          <line x1="1" y1="12" x2="3" y2="12"></line>
+          <line x1="21" y1="12" x2="23" y2="12"></line>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+        <!-- Moon (Dark Theme Icon) -->
+        <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Overlay -->
+  <div class="sidebar-overlay"></div>
+
+  <!-- Layout Grid -->
+  <div class="layout-container">
+    
+    <!-- Left Navigation Sidebar -->
+    <aside class="site-sidebar">
+      <div class="sidebar-section">
+  <div class="sidebar-section-title">Vision</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../00-Vision/Mission.html" class="sidebar-nav-link ">Mission</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../00-Vision/Vision.html" class="sidebar-nav-link ">Damascus Vision</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../00-Vision/Why-Damascus.html" class="sidebar-nav-link ">Why Damascus Exists</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Research</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/AI-Operating-Systems.html" class="sidebar-nav-link ">AI Operating Systems</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Agent-Communication-Protocols.html" class="sidebar-nav-link ">Agent Communication Protocols</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Competitive-Landscape.html" class="sidebar-nav-link ">Competitive Landscape</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Hermes-Analysis.html" class="sidebar-nav-link ">Hermes Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Knowledge-Graphs.html" class="sidebar-nav-link ">Knowledge Graphs</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/LangGraph-Analysis.html" class="sidebar-nav-link ">LangGraph Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/MCP-Protocol-Analysis.html" class="sidebar-nav-link ">MCP Protocol Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Memory-Systems.html" class="sidebar-nav-link ">Memory Systems</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Multi-Agent-Systems.html" class="sidebar-nav-link ">Multi Agent Systems</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Odysseus-Analysis.html" class="sidebar-nav-link ">Odysseus Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/OpenHands-Analysis.html" class="sidebar-nav-link ">OpenHands Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Self-Improving-Agents.html" class="sidebar-nav-link ">Self Improving Agents</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Architecture</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Agent-Layer.html" class="sidebar-nav-link ">Agent Layer</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Benchmark-System.html" class="sidebar-nav-link ">Benchmark System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Core-System.html" class="sidebar-nav-link ">Core System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Event-System.html" class="sidebar-nav-link ">Event System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Evolution-Engine.html" class="sidebar-nav-link ">Evolution Engine</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/High-Level-Architecture.html" class="sidebar-nav-link ">High Level Architecture</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Memory-Architecture.html" class="sidebar-nav-link ">Memory Architecture</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Model-Abstraction-Layer.html" class="sidebar-nav-link ">Model Abstraction Layer</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Observability-System.html" class="sidebar-nav-link ">Observability System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Runtime-System.html" class="sidebar-nav-link ">Runtime System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Security-Architecture.html" class="sidebar-nav-link ">Security Architecture</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Tool-Layer.html" class="sidebar-nav-link ">Tool Layer</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Workspace-System.html" class="sidebar-nav-link ">Workspace System</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Implementation</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/API-Design-Guidelines.html" class="sidebar-nav-link active">API Design Guidelines</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Configuration-System.html" class="sidebar-nav-link ">Configuration System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Data-Models.html" class="sidebar-nav-link ">Data Models</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Development-Environment.html" class="sidebar-nav-link ">Development Environment</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Project-Structure.html" class="sidebar-nav-link ">Project Structure</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Technology-Stack.html" class="sidebar-nav-link ">Technology Stack</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Operations</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../04-Operations/Deployment-Guide.html" class="sidebar-nav-link ">Deployment Guide</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../04-Operations/Monitoring-And-Alerting.html" class="sidebar-nav-link ">Monitoring And Alerting</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Contributing</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../05-Contributing/Contributing-Guide.html" class="sidebar-nav-link ">Contributing Guide</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../05-Contributing/Roadmap.html" class="sidebar-nav-link ">Roadmap</a>
+    </li>
+  </ul>
+</div>
+
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      <div class="content-wrapper">
+        <article class="doc-content">
+          <div class="doc-meta"><span class="meta-badge">Version 0.1</span><span class="meta-badge status-implementation-standard">Implementation Standard</span><span class="meta-badge priority-high">Priority High</span></div> <h1 id="purpose">Purpose<a href="#purpose" class="heading-anchor">#</a></h1>
+<p>This document defines how Damascus APIs should be designed.</p>
+<p>Consistent APIs make the platform easier to use, easier to maintain, and easier to extend.</p>
+<p>Every API endpoint in Damascus should follow these guidelines.</p>
+<hr>
+<h1 id="api-style">API Style<a href="#api-style" class="heading-anchor">#</a></h1>
+<p>Damascus uses REST APIs built with FastAPI.</p>
+<p>Why REST:</p>
+<ul>
+<li>Widely understood</li>
+<li>Simple to use</li>
+<li>Great tooling support</li>
+<li>FastAPI generates documentation automatically</li>
+</ul>
+<hr>
+<h1 id="base-url">Base URL<a href="#base-url" class="heading-anchor">#</a></h1>
+<p>All API endpoints are served under a versioned base URL:</p>
+<pre><code>http://localhost:8000/api/v1/
+</code></pre>
+<hr>
+<h1 id="url-structure">URL Structure<a href="#url-structure" class="heading-anchor">#</a></h1>
+<p>URLs should be simple, predictable, and consistent.</p>
+<h2 id="rules">Rules<a href="#rules" class="heading-anchor">#</a></h2>
+<h3 id="use-nouns-not-verbs">Use Nouns, Not Verbs<a href="#use-nouns-not-verbs" class="heading-anchor">#</a></h3>
+<p>Good:</p>
+<pre><code>GET /api/v1/workspaces
+POST /api/v1/workflows
+</code></pre>
+<p>Bad:</p>
+<pre><code>GET /api/v1/getWorkspaces
+POST /api/v1/createWorkflow
+</code></pre>
+<p>The HTTP method (GET, POST, PUT, DELETE) already tells you the action.</p>
+<hr>
+<h3 id="use-plural-nouns-for-collections">Use Plural Nouns For Collections<a href="#use-plural-nouns-for-collections" class="heading-anchor">#</a></h3>
+<p>Good:</p>
+<pre><code>GET /api/v1/workspaces
+GET /api/v1/workflows
+GET /api/v1/agents
+</code></pre>
+<p>Bad:</p>
+<pre><code>GET /api/v1/workspace
+GET /api/v1/workflow
+</code></pre>
+<hr>
+<h3 id="use-ids-for-specific-resources">Use IDs For Specific Resources<a href="#use-ids-for-specific-resources" class="heading-anchor">#</a></h3>
+<pre><code>GET /api/v1/workspaces/{workspace_id}
+GET /api/v1/workflows/{workflow_id}
+</code></pre>
+<hr>
+<h3 id="nest-resources-for-relationships">Nest Resources For Relationships<a href="#nest-resources-for-relationships" class="heading-anchor">#</a></h3>
+<pre><code>GET /api/v1/workspaces/{workspace_id}/workflows
+GET /api/v1/workflows/{workflow_id}/executions
+</code></pre>
+<p>But do not nest more than two levels deep.</p>
+<p>Bad:</p>
+<pre><code>GET /api/v1/workspaces/{id}/workflows/{id}/executions/{id}/traces
+</code></pre>
+<p>Better:</p>
+<pre><code>GET /api/v1/executions/{execution_id}/traces
+</code></pre>
+<hr>
+<h3 id="use-kebab-case-for-multi-word-urls">Use Kebab-Case For Multi-Word URLs<a href="#use-kebab-case-for-multi-word-urls" class="heading-anchor">#</a></h3>
+<p>Good:</p>
+<pre><code>GET /api/v1/benchmark-results
+GET /api/v1/evolution-experiments
+</code></pre>
+<p>Bad:</p>
+<pre><code>GET /api/v1/benchmarkResults
+GET /api/v1/evolution_experiments
+</code></pre>
+<hr>
+<h1 id="http-methods">HTTP Methods<a href="#http-methods" class="heading-anchor">#</a></h1>
+<p>Use the correct HTTP method for each operation.</p>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Purpose</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>GET</td>
+<td>Read data</td>
+<td>Get a list of workflows</td>
+</tr>
+<tr>
+<td>POST</td>
+<td>Create new data</td>
+<td>Create a new workspace</td>
+</tr>
+<tr>
+<td>PUT</td>
+<td>Replace existing data</td>
+<td>Update an entire workflow</td>
+</tr>
+<tr>
+<td>PATCH</td>
+<td>Partially update data</td>
+<td>Change a workflow&#39;s name</td>
+</tr>
+<tr>
+<td>DELETE</td>
+<td>Remove data</td>
+<td>Delete a workspace</td>
+</tr>
+</tbody></table>
+<hr>
+<h1 id="request-and-response-format">Request And Response Format<a href="#request-and-response-format" class="heading-anchor">#</a></h1>
+<h2 id="always-use-json">Always Use JSON<a href="#always-use-json" class="heading-anchor">#</a></h2>
+<p>All requests and responses use JSON.</p>
+<pre><code>Content-Type: application/json
+</code></pre>
+<hr>
+<h2 id="use-snake-case-for-field-names">Use Snake Case For Field Names<a href="#use-snake-case-for-field-names" class="heading-anchor">#</a></h2>
+<p>Good:</p>
+<pre><code class="language-json">{
+  &quot;workspace_id&quot;: &quot;ws_abc123&quot;,
+  &quot;created_at&quot;: &quot;2026-06-15T10:30:00Z&quot;,
+  &quot;display_name&quot;: &quot;My Project&quot;
+}
+</code></pre>
+<p>Bad:</p>
+<pre><code class="language-json">{
+  &quot;workspaceId&quot;: &quot;ws_abc123&quot;,
+  &quot;createdAt&quot;: &quot;2026-06-15T10:30:00Z&quot;
+}
+</code></pre>
+<hr>
+<h2 id="standard-response-envelope">Standard Response Envelope<a href="#standard-response-envelope" class="heading-anchor">#</a></h2>
+<p>All successful responses follow this structure:</p>
+<h3 id="single-resource">Single Resource<a href="#single-resource" class="heading-anchor">#</a></h3>
+<pre><code class="language-json">{
+  &quot;data&quot;: {
+    &quot;id&quot;: &quot;ws_abc123&quot;,
+    &quot;name&quot;: &quot;My Workspace&quot;,
+    &quot;created_at&quot;: &quot;2026-06-15T10:30:00Z&quot;
+  }
+}
+</code></pre>
+<h3 id="collection">Collection<a href="#collection" class="heading-anchor">#</a></h3>
+<pre><code class="language-json">{
+  &quot;data&quot;: [
+    { &quot;id&quot;: &quot;ws_abc123&quot;, &quot;name&quot;: &quot;Workspace A&quot; },
+    { &quot;id&quot;: &quot;ws_def456&quot;, &quot;name&quot;: &quot;Workspace B&quot; }
+  ],
+  &quot;pagination&quot;: {
+    &quot;total&quot;: 42,
+    &quot;page&quot;: 1,
+    &quot;per_page&quot;: 20,
+    &quot;total_pages&quot;: 3
+  }
+}
+</code></pre>
+<hr>
+<h1 id="pagination">Pagination<a href="#pagination" class="heading-anchor">#</a></h1>
+<p>All list endpoints must support pagination.</p>
+<h2 id="parameters">Parameters<a href="#parameters" class="heading-anchor">#</a></h2>
+<pre><code>GET /api/v1/workspaces?page=1&amp;per_page=20
+</code></pre>
+<ul>
+<li><code>page</code> — Page number (default: 1)</li>
+<li><code>per_page</code> — Items per page (default: 20, max: 100)</li>
+</ul>
+<hr>
+<h2 id="response">Response<a href="#response" class="heading-anchor">#</a></h2>
+<pre><code class="language-json">{
+  &quot;data&quot;: [...],
+  &quot;pagination&quot;: {
+    &quot;total&quot;: 42,
+    &quot;page&quot;: 1,
+    &quot;per_page&quot;: 20,
+    &quot;total_pages&quot;: 3
+  }
+}
+</code></pre>
+<hr>
+<h1 id="filtering-and-sorting">Filtering And Sorting<a href="#filtering-and-sorting" class="heading-anchor">#</a></h1>
+<h2 id="filtering">Filtering<a href="#filtering" class="heading-anchor">#</a></h2>
+<p>Use query parameters for simple filters:</p>
+<pre><code>GET /api/v1/workflows?status=running
+GET /api/v1/agents?capability=research
+</code></pre>
+<hr>
+<h2 id="sorting">Sorting<a href="#sorting" class="heading-anchor">#</a></h2>
+<p>Use <code>sort</code> parameter with optional <code>-</code> prefix for descending:</p>
+<pre><code>GET /api/v1/workflows?sort=created_at      # Ascending
+GET /api/v1/workflows?sort=-created_at     # Descending
+</code></pre>
+<hr>
+<h1 id="error-handling">Error Handling<a href="#error-handling" class="heading-anchor">#</a></h1>
+<h2 id="standard-error-response">Standard Error Response<a href="#standard-error-response" class="heading-anchor">#</a></h2>
+<p>All errors follow this structure:</p>
+<pre><code class="language-json">{
+  &quot;error&quot;: {
+    &quot;code&quot;: &quot;WORKSPACE_NOT_FOUND&quot;,
+    &quot;message&quot;: &quot;The workspace with ID &#39;ws_abc123&#39; was not found.&quot;,
+    &quot;details&quot;: null
+  }
+}
+</code></pre>
+<hr>
+<h2 id="http-status-codes">HTTP Status Codes<a href="#http-status-codes" class="heading-anchor">#</a></h2>
+<p>Use the correct status code for each situation.</p>
+<table>
+<thead>
+<tr>
+<th>Code</th>
+<th>Meaning</th>
+<th>When To Use</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>200</td>
+<td>OK</td>
+<td>Successful GET, PUT, PATCH</td>
+</tr>
+<tr>
+<td>201</td>
+<td>Created</td>
+<td>Successful POST (new resource created)</td>
+</tr>
+<tr>
+<td>204</td>
+<td>No Content</td>
+<td>Successful DELETE</td>
+</tr>
+<tr>
+<td>400</td>
+<td>Bad Request</td>
+<td>Invalid input data</td>
+</tr>
+<tr>
+<td>401</td>
+<td>Unauthorized</td>
+<td>Missing or invalid authentication</td>
+</tr>
+<tr>
+<td>403</td>
+<td>Forbidden</td>
+<td>Valid auth, but not enough permissions</td>
+</tr>
+<tr>
+<td>404</td>
+<td>Not Found</td>
+<td>Resource does not exist</td>
+</tr>
+<tr>
+<td>409</td>
+<td>Conflict</td>
+<td>Resource already exists or version conflict</td>
+</tr>
+<tr>
+<td>422</td>
+<td>Unprocessable Entity</td>
+<td>Valid JSON but fails validation</td>
+</tr>
+<tr>
+<td>429</td>
+<td>Too Many Requests</td>
+<td>Rate limit exceeded</td>
+</tr>
+<tr>
+<td>500</td>
+<td>Internal Server Error</td>
+<td>Something went wrong on the server</td>
+</tr>
+</tbody></table>
+<hr>
+<h2 id="error-codes">Error Codes<a href="#error-codes" class="heading-anchor">#</a></h2>
+<p>Use machine-readable error codes alongside human-readable messages.</p>
+<p>Examples:</p>
+<ul>
+<li><code>WORKSPACE_NOT_FOUND</code></li>
+<li><code>WORKFLOW_ALREADY_EXISTS</code></li>
+<li><code>PERMISSION_DENIED</code></li>
+<li><code>MODEL_PROVIDER_UNAVAILABLE</code></li>
+<li><code>BENCHMARK_IN_PROGRESS</code></li>
+<li><code>EVOLUTION_SAFETY_VIOLATION</code></li>
+</ul>
+<hr>
+<h1 id="authentication">Authentication<a href="#authentication" class="heading-anchor">#</a></h1>
+<h2 id="v1-api-keys">V1: API Keys<a href="#v1-api-keys" class="heading-anchor">#</a></h2>
+<p>For V1, Damascus uses API keys for authentication.</p>
+<pre><code>Authorization: Bearer dms_sk_abc123def456
+</code></pre>
+<p>API keys are scoped to workspaces.</p>
+<hr>
+<h2 id="future-oauth-20">Future: OAuth 2.0<a href="#future-oauth-20" class="heading-anchor">#</a></h2>
+<p>Future versions will support OAuth 2.0 for:</p>
+<ul>
+<li>Third-party integrations</li>
+<li>Multi-user deployments</li>
+<li>Enterprise SSO</li>
+</ul>
+<hr>
+<h1 id="versioning">Versioning<a href="#versioning" class="heading-anchor">#</a></h1>
+<h2 id="url-based-versioning">URL-Based Versioning<a href="#url-based-versioning" class="heading-anchor">#</a></h2>
+<pre><code>/api/v1/workspaces
+/api/v2/workspaces
+</code></pre>
+<p>Why URL-based:</p>
+<ul>
+<li>Simple</li>
+<li>Visible</li>
+<li>Easy to understand</li>
+</ul>
+<hr>
+<h2 id="versioning-rules">Versioning Rules<a href="#versioning-rules" class="heading-anchor">#</a></h2>
+<ul>
+<li>Breaking changes require a new version</li>
+<li>Adding new optional fields is not a breaking change</li>
+<li>Removing fields is a breaking change</li>
+<li>Changing field types is a breaking change</li>
+</ul>
+<hr>
+<h1 id="rate-limiting">Rate Limiting<a href="#rate-limiting" class="heading-anchor">#</a></h1>
+<h2 id="headers">Headers<a href="#headers" class="heading-anchor">#</a></h2>
+<p>Rate limit information is included in response headers:</p>
+<pre><code>X-RateLimit-Limit: 100
+X-RateLimit-Remaining: 95
+X-RateLimit-Reset: 1719500000
+</code></pre>
+<hr>
+<h2 id="response-when-limited">Response When Limited<a href="#response-when-limited" class="heading-anchor">#</a></h2>
+<pre><code>HTTP 429 Too Many Requests
+
+{
+  &quot;error&quot;: {
+    &quot;code&quot;: &quot;RATE_LIMIT_EXCEEDED&quot;,
+    &quot;message&quot;: &quot;Too many requests. Try again in 30 seconds.&quot;,
+    &quot;details&quot;: {
+      &quot;retry_after&quot;: 30
+    }
+  }
+}
+</code></pre>
+<hr>
+<h1 id="api-endpoint-reference">API Endpoint Reference<a href="#api-endpoint-reference" class="heading-anchor">#</a></h1>
+<h2 id="workspaces">Workspaces<a href="#workspaces" class="heading-anchor">#</a></h2>
+<pre><code>GET    /api/v1/workspaces              # List workspaces
+POST   /api/v1/workspaces              # Create workspace
+GET    /api/v1/workspaces/{id}         # Get workspace
+PUT    /api/v1/workspaces/{id}         # Update workspace
+DELETE /api/v1/workspaces/{id}         # Delete workspace
+</code></pre>
+<h2 id="workflows">Workflows<a href="#workflows" class="heading-anchor">#</a></h2>
+<pre><code>GET    /api/v1/workflows               # List workflows
+POST   /api/v1/workflows               # Create workflow
+GET    /api/v1/workflows/{id}          # Get workflow
+PUT    /api/v1/workflows/{id}          # Update workflow
+DELETE /api/v1/workflows/{id}          # Delete workflow
+POST   /api/v1/workflows/{id}/execute  # Execute workflow
+POST   /api/v1/workflows/{id}/pause    # Pause workflow
+POST   /api/v1/workflows/{id}/resume   # Resume workflow
+</code></pre>
+<h2 id="memory">Memory<a href="#memory" class="heading-anchor">#</a></h2>
+<pre><code>GET    /api/v1/memories                # Search memories
+POST   /api/v1/memories                # Store memory
+GET    /api/v1/memories/{id}           # Get memory
+DELETE /api/v1/memories/{id}           # Delete memory
+</code></pre>
+<h2 id="agents">Agents<a href="#agents" class="heading-anchor">#</a></h2>
+<pre><code>GET    /api/v1/agents                  # List agents
+POST   /api/v1/agents                  # Register agent
+GET    /api/v1/agents/{id}             # Get agent
+PUT    /api/v1/agents/{id}             # Update agent
+DELETE /api/v1/agents/{id}             # Delete agent
+</code></pre>
+<h2 id="models">Models<a href="#models" class="heading-anchor">#</a></h2>
+<pre><code>GET    /api/v1/models                  # List available models
+GET    /api/v1/models/{id}             # Get model details
+POST   /api/v1/models/generate         # Generate completion
+</code></pre>
+<h2 id="benchmarks">Benchmarks<a href="#benchmarks" class="heading-anchor">#</a></h2>
+<pre><code>GET    /api/v1/benchmarks              # List benchmarks
+POST   /api/v1/benchmarks              # Create benchmark
+GET    /api/v1/benchmarks/{id}         # Get benchmark
+POST   /api/v1/benchmarks/{id}/run     # Run benchmark
+GET    /api/v1/benchmark-results       # List results
+</code></pre>
+<h2 id="evolution">Evolution<a href="#evolution" class="heading-anchor">#</a></h2>
+<pre><code>GET    /api/v1/experiments             # List experiments
+POST   /api/v1/experiments             # Create experiment
+GET    /api/v1/experiments/{id}        # Get experiment
+POST   /api/v1/promotions             # Create promotion
+GET    /api/v1/promotions/{id}        # Get promotion
+POST   /api/v1/rollbacks              # Initiate rollback
+</code></pre>
+<hr>
+<h1 id="key-insight">Key Insight<a href="#key-insight" class="heading-anchor">#</a></h1>
+<p>Good API design makes a platform feel intuitive.</p>
+<p>If a developer can guess the URL for an operation, the API is well designed.</p>
+<p>Damascus APIs follow one simple rule:</p>
+<p>Be predictable.</p>
+<p>The same patterns appear everywhere. The same conventions apply everywhere. No surprises.</p>
+<p>This consistency makes Damascus easier to build on, easier to extend, and easier to maintain.</p>
+
+        </article>
+        <div class="doc-footer-nav">
+      <a href="../02-Architecture/Workspace-System.html" class="nav-card prev">
+        <span class="nav-card-label">Previous</span>
+        <span class="nav-card-title">Workspace System</span>
+      </a>
+    
+      <a href="../03-Implementation/Configuration-System.html" class="nav-card next">
+        <span class="nav-card-label">Next</span>
+        <span class="nav-card-title">Configuration System</span>
+      </a>
+    </div>
+      </div>
+    </main>
+
+    <!-- Right Table of Contents Sidebar -->
+    
+    <aside class="site-toc">
+      <div class="toc-title">On this page</div>
+      <ul class="toc-list">
+        <li class="toc-item depth-2">
+  <a href="#rules" class="toc-link">Rules</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#use-nouns-not-verbs" class="toc-link">Use Nouns, Not Verbs</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#use-plural-nouns-for-collections" class="toc-link">Use Plural Nouns For Collections</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#use-ids-for-specific-resources" class="toc-link">Use IDs For Specific Resources</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#nest-resources-for-relationships" class="toc-link">Nest Resources For Relationships</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#use-kebab-case-for-multi-word-urls" class="toc-link">Use Kebab-Case For Multi-Word URLs</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#always-use-json" class="toc-link">Always Use JSON</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#use-snake-case-for-field-names" class="toc-link">Use Snake Case For Field Names</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#standard-response-envelope" class="toc-link">Standard Response Envelope</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#single-resource" class="toc-link">Single Resource</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#collection" class="toc-link">Collection</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#parameters" class="toc-link">Parameters</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#response" class="toc-link">Response</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#filtering" class="toc-link">Filtering</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#sorting" class="toc-link">Sorting</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#standard-error-response" class="toc-link">Standard Error Response</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#http-status-codes" class="toc-link">HTTP Status Codes</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#error-codes" class="toc-link">Error Codes</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#v1-api-keys" class="toc-link">V1: API Keys</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#future-oauth-20" class="toc-link">Future: OAuth 2.0</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#url-based-versioning" class="toc-link">URL-Based Versioning</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#versioning-rules" class="toc-link">Versioning Rules</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#headers" class="toc-link">Headers</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#response-when-limited" class="toc-link">Response When Limited</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#workspaces" class="toc-link">Workspaces</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#workflows" class="toc-link">Workflows</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#memory" class="toc-link">Memory</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#agents" class="toc-link">Agents</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#models" class="toc-link">Models</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#benchmarks" class="toc-link">Benchmarks</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#evolution" class="toc-link">Evolution</a>
+</li>
+
+      </ul>
+    </aside>
+  
+
+  </div>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

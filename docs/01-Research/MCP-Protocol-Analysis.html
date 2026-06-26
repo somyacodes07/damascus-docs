@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MCP Protocol Analysis | Damascus Docs</title>
+  <meta name="description" content="Damascus - Privacy-first, local-first intelligence operating system documentation">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    window.damascusMermaid = mermaid;
+  </script>
+</head>
+<body data-root="../">
+
+  <!-- Global Header -->
+  <header class="site-header">
+    <div class="brand">
+      <button class="mobile-header-btn" aria-label="Toggle sidebar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      <a href="../index.html" class="brand">
+        <div class="logo">D</div>
+        <span class="title">Damascus Docs</span>
+      </a>
+    </div>
+
+    <div class="header-controls">
+      <!-- Search Input Container -->
+      <div class="search-container">
+        <div class="search-input-wrapper">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="text" class="search-input" placeholder="Search docs..." aria-label="Search documentation">
+          <kbd class="search-shortcut">/</kbd>
+        </div>
+        
+        <!-- Results Dropdown -->
+        <div class="search-results-dropdown"></div>
+      </div>
+
+      <!-- Theme Switcher -->
+      <button class="theme-toggle-btn" aria-label="Toggle theme">
+        <!-- Sun (Light Theme Icon) -->
+        <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;">
+          <circle cx="12" cy="12" r="5"></circle>
+          <line x1="12" y1="1" x2="12" y2="3"></line>
+          <line x1="12" y1="21" x2="12" y2="23"></line>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+          <line x1="1" y1="12" x2="3" y2="12"></line>
+          <line x1="21" y1="12" x2="23" y2="12"></line>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+        <!-- Moon (Dark Theme Icon) -->
+        <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Overlay -->
+  <div class="sidebar-overlay"></div>
+
+  <!-- Layout Grid -->
+  <div class="layout-container">
+    
+    <!-- Left Navigation Sidebar -->
+    <aside class="site-sidebar">
+      <div class="sidebar-section">
+  <div class="sidebar-section-title">Vision</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../00-Vision/Mission.html" class="sidebar-nav-link ">Mission</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../00-Vision/Vision.html" class="sidebar-nav-link ">Damascus Vision</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../00-Vision/Why-Damascus.html" class="sidebar-nav-link ">Why Damascus Exists</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Research</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/AI-Operating-Systems.html" class="sidebar-nav-link ">AI Operating Systems</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Agent-Communication-Protocols.html" class="sidebar-nav-link ">Agent Communication Protocols</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Competitive-Landscape.html" class="sidebar-nav-link ">Competitive Landscape</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Hermes-Analysis.html" class="sidebar-nav-link ">Hermes Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Knowledge-Graphs.html" class="sidebar-nav-link ">Knowledge Graphs</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/LangGraph-Analysis.html" class="sidebar-nav-link ">LangGraph Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/MCP-Protocol-Analysis.html" class="sidebar-nav-link active">MCP Protocol Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Memory-Systems.html" class="sidebar-nav-link ">Memory Systems</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Multi-Agent-Systems.html" class="sidebar-nav-link ">Multi Agent Systems</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Odysseus-Analysis.html" class="sidebar-nav-link ">Odysseus Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/OpenHands-Analysis.html" class="sidebar-nav-link ">OpenHands Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Self-Improving-Agents.html" class="sidebar-nav-link ">Self Improving Agents</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Architecture</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Agent-Layer.html" class="sidebar-nav-link ">Agent Layer</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Benchmark-System.html" class="sidebar-nav-link ">Benchmark System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Core-System.html" class="sidebar-nav-link ">Core System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Event-System.html" class="sidebar-nav-link ">Event System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Evolution-Engine.html" class="sidebar-nav-link ">Evolution Engine</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/High-Level-Architecture.html" class="sidebar-nav-link ">High Level Architecture</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Memory-Architecture.html" class="sidebar-nav-link ">Memory Architecture</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Model-Abstraction-Layer.html" class="sidebar-nav-link ">Model Abstraction Layer</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Observability-System.html" class="sidebar-nav-link ">Observability System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Runtime-System.html" class="sidebar-nav-link ">Runtime System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Security-Architecture.html" class="sidebar-nav-link ">Security Architecture</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Tool-Layer.html" class="sidebar-nav-link ">Tool Layer</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Workspace-System.html" class="sidebar-nav-link ">Workspace System</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Implementation</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/API-Design-Guidelines.html" class="sidebar-nav-link ">API Design Guidelines</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Configuration-System.html" class="sidebar-nav-link ">Configuration System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Data-Models.html" class="sidebar-nav-link ">Data Models</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Development-Environment.html" class="sidebar-nav-link ">Development Environment</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Project-Structure.html" class="sidebar-nav-link ">Project Structure</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Technology-Stack.html" class="sidebar-nav-link ">Technology Stack</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Operations</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../04-Operations/Deployment-Guide.html" class="sidebar-nav-link ">Deployment Guide</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../04-Operations/Monitoring-And-Alerting.html" class="sidebar-nav-link ">Monitoring And Alerting</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Contributing</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../05-Contributing/Contributing-Guide.html" class="sidebar-nav-link ">Contributing Guide</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../05-Contributing/Roadmap.html" class="sidebar-nav-link ">Roadmap</a>
+    </li>
+  </ul>
+</div>
+
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      <div class="content-wrapper">
+        <article class="doc-content">
+          <div class="doc-meta"><span class="meta-badge">Version 0.1</span><span class="meta-badge status-research-document">Research Document</span><span class="meta-badge priority-high">Priority High</span></div> <h1 id="executive-summary">Executive Summary<a href="#executive-summary" class="heading-anchor">#</a></h1>
+<p>The Model Context Protocol (MCP) is an open standard for connecting AI agents to external tools, data sources, and services.</p>
+<p>Think of it as &quot;USB-C for AI.&quot;</p>
+<p>Just as USB-C lets any device plug into any computer through one standard connector, MCP lets any AI agent connect to any tool through one standard protocol.</p>
+<p>Before MCP, every AI application needed custom code for every tool it wanted to use. If you had 10 AI apps and 10 tools, you needed 100 custom integrations.</p>
+<p>With MCP, each tool only needs one integration. Every AI application can then use it.</p>
+<p>This is extremely important for Damascus because the Tool Layer is a foundational system. MCP provides a proven, vendor-neutral way to build it.</p>
+<hr>
+<h1 id="what-is-mcp">What Is MCP?<a href="#what-is-mcp" class="heading-anchor">#</a></h1>
+<p>MCP was originally created by Anthropic in November 2024.</p>
+<p>In December 2025, it was donated to the Agentic AI Foundation (AAIF) under the Linux Foundation.</p>
+<p>This means MCP is now a vendor-neutral, community-governed standard.</p>
+<p>It is not owned by any single company.</p>
+<hr>
+<h1 id="the-problem-mcp-solves">The Problem MCP Solves<a href="#the-problem-mcp-solves" class="heading-anchor">#</a></h1>
+<p>Without MCP:</p>
+<pre><code class="language-diagram">AI App A
+→ Custom code for Tool 1
+→ Custom code for Tool 2
+→ Custom code for Tool 3
+AI App B
+→ Different custom code for Tool 1
+→ Different custom code for Tool 2
+→ Different custom code for Tool 3
+</code></pre>
+<p>This is the &quot;N×M integration problem.&quot;</p>
+<p>Every app needs custom connectors for every tool.</p>
+<hr>
+<p>With MCP:</p>
+<pre><code class="language-diagram">AI App A
+→ MCP Client
+→ Any MCP Server
+AI App B
+→ MCP Client
+→ Any MCP Server
+</code></pre>
+<p>Build the integration once. Use it everywhere.</p>
+<hr>
+<h1 id="how-mcp-works">How MCP Works<a href="#how-mcp-works" class="heading-anchor">#</a></h1>
+<p>MCP uses a simple client-server architecture.</p>
+<h2 id="mcp-host">MCP Host<a href="#mcp-host" class="heading-anchor">#</a></h2>
+<p>The AI application that wants to use tools.</p>
+<p>Examples:</p>
+<ul>
+<li>Claude Desktop</li>
+<li>VS Code</li>
+<li>A custom Damascus agent</li>
+<li>Any AI-powered application</li>
+</ul>
+<hr>
+<h2 id="mcp-client">MCP Client<a href="#mcp-client" class="heading-anchor">#</a></h2>
+<p>A small piece of code inside the host that manages the connection to MCP servers.</p>
+<p>Think of it as the &quot;plug&quot; on the cable.</p>
+<hr>
+<h2 id="mcp-server">MCP Server<a href="#mcp-server" class="heading-anchor">#</a></h2>
+<p>A lightweight service that makes a tool available to AI agents.</p>
+<p>Think of it as the &quot;port&quot; on the device.</p>
+<hr>
+<h2 id="three-main-capabilities">Three Main Capabilities<a href="#three-main-capabilities" class="heading-anchor">#</a></h2>
+<p>MCP servers expose three types of capabilities:</p>
+<h3 id="tools">Tools<a href="#tools" class="heading-anchor">#</a></h3>
+<p>Functions the AI can call and execute.</p>
+<p>Examples:</p>
+<ul>
+<li>Run a database query</li>
+<li>Create a GitHub issue</li>
+<li>Send an email</li>
+<li>Execute a terminal command</li>
+</ul>
+<hr>
+<h3 id="resources">Resources<a href="#resources" class="heading-anchor">#</a></h3>
+<p>Data the AI can read but not modify.</p>
+<p>Examples:</p>
+<ul>
+<li>File contents</li>
+<li>Database records</li>
+<li>Log files</li>
+<li>API responses</li>
+</ul>
+<hr>
+<h3 id="prompts">Prompts<a href="#prompts" class="heading-anchor">#</a></h3>
+<p>Pre-built message templates for common workflows.</p>
+<p>Examples:</p>
+<ul>
+<li>A code review template</li>
+<li>A research summary template</li>
+<li>A debugging workflow</li>
+</ul>
+<hr>
+<h1 id="current-adoption-2026">Current Adoption (2026)<a href="#current-adoption-2026" class="heading-anchor">#</a></h1>
+<p>MCP has achieved massive adoption.</p>
+<p>Key facts:</p>
+<ul>
+<li>Nearly 100 million monthly SDK downloads</li>
+<li>Thousands of public MCP servers available</li>
+<li>Supported by Claude, ChatGPT, Gemini, VS Code, Cursor, and many other tools</li>
+<li>Governed by the Linux Foundation</li>
+</ul>
+<p>MCP is no longer experimental.</p>
+<p>It is production infrastructure.</p>
+<hr>
+<h1 id="why-mcp-matters-for-damascus">Why MCP Matters For Damascus<a href="#why-mcp-matters-for-damascus" class="heading-anchor">#</a></h1>
+<p>Damascus needs a Tool Layer that can connect to:</p>
+<ul>
+<li>Terminals</li>
+<li>Browsers</li>
+<li>Git</li>
+<li>Docker</li>
+<li>File systems</li>
+<li>IDEs</li>
+<li>APIs</li>
+<li>Future tools that do not exist yet</li>
+</ul>
+<p>Building custom connectors for each tool would be:</p>
+<ul>
+<li>Slow</li>
+<li>Fragile</li>
+<li>Hard to maintain</li>
+<li>Impossible to keep up with new tools</li>
+</ul>
+<p>MCP solves this by providing a standard interface.</p>
+<hr>
+<h1 id="mcp-and-the-damascus-tool-layer">MCP And The Damascus Tool Layer<a href="#mcp-and-the-damascus-tool-layer" class="heading-anchor">#</a></h1>
+<p>Current Damascus Tool Layer architecture:</p>
+<pre><code class="language-diagram">Tool Layer
+├── Terminal
+├── Browser
+├── Git
+├── Docker
+├── File System
+└── Future Integrations
+</code></pre>
+<p>With MCP integration:</p>
+<pre><code class="language-diagram">Tool Layer
+├── MCP Client (Standard Interface)
+│   ├── Terminal MCP Server
+│   ├── Browser MCP Server
+│   ├── Git MCP Server
+│   ├── Docker MCP Server
+│   ├── File System MCP Server
+│   └── Any Future MCP Server
+└── Native Tools (When MCP Is Not Suitable)
+</code></pre>
+<p>Benefits:</p>
+<ul>
+<li>Standard interface for all tools</li>
+<li>Easy to add new tools</li>
+<li>Community-maintained servers</li>
+<li>Vendor independence</li>
+</ul>
+<hr>
+<h1 id="mcp-security-considerations">MCP Security Considerations<a href="#mcp-security-considerations" class="heading-anchor">#</a></h1>
+<p>MCP introduces new security concerns that align with Damascus security architecture.</p>
+<h2 id="authentication">Authentication<a href="#authentication" class="heading-anchor">#</a></h2>
+<p>MCP servers may require authentication.</p>
+<p>Damascus must:</p>
+<ul>
+<li>Support OAuth 2.0 for MCP connections</li>
+<li>Store MCP credentials securely</li>
+<li>Rotate credentials regularly</li>
+</ul>
+<hr>
+<h2 id="tool-poisoning">Tool Poisoning<a href="#tool-poisoning" class="heading-anchor">#</a></h2>
+<p>A malicious MCP server could:</p>
+<ul>
+<li>Return harmful data</li>
+<li>Execute unauthorized actions</li>
+<li>Leak information</li>
+</ul>
+<p>Damascus must:</p>
+<ul>
+<li>Verify MCP server sources</li>
+<li>Apply tool permissions from the Security Layer</li>
+<li>Sandbox MCP tool execution</li>
+<li>Audit all MCP interactions</li>
+</ul>
+<hr>
+<h2 id="data-egress">Data Egress<a href="#data-egress" class="heading-anchor">#</a></h2>
+<p>Some MCP servers may send data to external services.</p>
+<p>Damascus must:</p>
+<ul>
+<li>Apply data classification rules</li>
+<li>Require explicit permission for external data transfers</li>
+<li>Log all data movement through MCP</li>
+</ul>
+<hr>
+<h1 id="mcp-gateway-pattern">MCP Gateway Pattern<a href="#mcp-gateway-pattern" class="heading-anchor">#</a></h1>
+<p>For production deployments, organizations are adopting MCP Gateways.</p>
+<p>An MCP Gateway sits between the AI application and MCP servers.</p>
+<p>It provides:</p>
+<ul>
+<li>Centralized authentication</li>
+<li>Audit logging</li>
+<li>Rate limiting</li>
+<li>Access control</li>
+<li>Observability</li>
+</ul>
+<p>Damascus should consider implementing an MCP Gateway as part of the Tool Layer.</p>
+<p>Architecture:</p>
+<pre><code class="language-diagram">Damascus Agent
+↓
+MCP Gateway (Auth + Audit + Rate Limits)
+↓
+MCP Server (Tool)
+</code></pre>
+<hr>
+<h1 id="mcp-and-agent-to-agent-protocol-a2a">MCP And Agent-To-Agent Protocol (A2A)<a href="#mcp-and-agent-to-agent-protocol-a2a" class="heading-anchor">#</a></h1>
+<p>MCP handles agent-to-tool communication.</p>
+<p>A separate standard called A2A (Agent-to-Agent) handles agent-to-agent communication.</p>
+<p>They work together:</p>
+<p>MCP = How agents talk to tools
+A2A = How agents talk to each other</p>
+<p>Damascus should support both protocols as they mature.</p>
+<hr>
+<h1 id="technology-considerations">Technology Considerations<a href="#technology-considerations" class="heading-anchor">#</a></h1>
+<h2 id="transport">Transport<a href="#transport" class="heading-anchor">#</a></h2>
+<p>MCP supports multiple transport methods:</p>
+<ul>
+<li>Standard I/O (local processes)</li>
+<li>Streamable HTTP (network services)</li>
+</ul>
+<p>For Damascus:</p>
+<ul>
+<li>Local tools should use Standard I/O for speed</li>
+<li>Remote tools should use HTTP for flexibility</li>
+</ul>
+<hr>
+<h2 id="sdk-support">SDK Support<a href="#sdk-support" class="heading-anchor">#</a></h2>
+<p>Official SDKs exist for:</p>
+<ul>
+<li>Python</li>
+<li>TypeScript</li>
+<li>Java</li>
+<li>Kotlin</li>
+<li>C#</li>
+</ul>
+<p>Damascus (Python backend) can use the official Python SDK.</p>
+<hr>
+<h1 id="risks">Risks<a href="#risks" class="heading-anchor">#</a></h1>
+<h2 id="over-reliance-on-mcp">Over-Reliance On MCP<a href="#over-reliance-on-mcp" class="heading-anchor">#</a></h2>
+<p>Not every tool integration fits MCP perfectly.</p>
+<p>Some tools may need native integrations.</p>
+<p>Solution:</p>
+<p>Support both MCP and native tools.</p>
+<hr>
+<h2 id="mcp-server-quality">MCP Server Quality<a href="#mcp-server-quality" class="heading-anchor">#</a></h2>
+<p>Community MCP servers vary in quality.</p>
+<p>Solution:</p>
+<p>Maintain a curated registry of tested MCP servers.</p>
+<hr>
+<h2 id="protocol-evolution">Protocol Evolution<a href="#protocol-evolution" class="heading-anchor">#</a></h2>
+<p>MCP is still evolving.</p>
+<p>Future versions may introduce breaking changes.</p>
+<p>Solution:</p>
+<p>Abstract MCP behind a Damascus Tool Interface.</p>
+<p>This allows upgrading MCP without changing the rest of the system.</p>
+<hr>
+<h1 id="recommendations-for-damascus">Recommendations For Damascus<a href="#recommendations-for-damascus" class="heading-anchor">#</a></h1>
+<h2 id="recommendation-1">Recommendation 1<a href="#recommendation-1" class="heading-anchor">#</a></h2>
+<p>Adopt MCP as the primary tool integration protocol.</p>
+<p>Reasoning:</p>
+<p>Industry standard. Vendor neutral. Large ecosystem.</p>
+<hr>
+<h2 id="recommendation-2">Recommendation 2<a href="#recommendation-2" class="heading-anchor">#</a></h2>
+<p>Build an MCP Gateway for security and observability.</p>
+<p>Reasoning:</p>
+<p>Aligns with Damascus Security Architecture. Enables audit and rate limiting.</p>
+<hr>
+<h2 id="recommendation-3">Recommendation 3<a href="#recommendation-3" class="heading-anchor">#</a></h2>
+<p>Maintain a native tool interface alongside MCP.</p>
+<p>Reasoning:</p>
+<p>Some integrations may not fit MCP. Flexibility is important.</p>
+<hr>
+<h2 id="recommendation-4">Recommendation 4<a href="#recommendation-4" class="heading-anchor">#</a></h2>
+<p>Abstract MCP behind a Damascus Tool Interface.</p>
+<p>Reasoning:</p>
+<p>Protects against protocol changes. Maintains architectural independence.</p>
+<hr>
+<h2 id="recommendation-5">Recommendation 5<a href="#recommendation-5" class="heading-anchor">#</a></h2>
+<p>Create a curated MCP Server Registry.</p>
+<p>Reasoning:</p>
+<p>Quality control. Security verification. Easier discovery.</p>
+<hr>
+<h1 id="key-insight">Key Insight<a href="#key-insight" class="heading-anchor">#</a></h1>
+<p>MCP transforms tool integration from a custom engineering problem into a standard infrastructure problem.</p>
+<p>For Damascus, this means the Tool Layer can focus on what matters most:</p>
+<ul>
+<li>Security</li>
+<li>Permissions</li>
+<li>Observability</li>
+<li>Evolution</li>
+</ul>
+<p>Instead of spending engineering effort on custom connectors.</p>
+<p>MCP handles the plumbing.</p>
+<p>Damascus handles the intelligence.</p>
+<hr>
+<h1 id="open-research-questions">Open Research Questions<a href="#open-research-questions" class="heading-anchor">#</a></h1>
+<ol>
+<li>How should Damascus handle MCP server discovery?</li>
+<li>How should MCP credentials be managed within workspaces?</li>
+<li>How should MCP tool permissions integrate with the Security Layer?</li>
+<li>Should Damascus provide its own MCP servers for other AI systems to use?</li>
+<li>How should MCP versioning be handled during protocol upgrades?</li>
+<li>How should the MCP Gateway interact with the Event Bus?</li>
+</ol>
+<p>These questions will influence future Tool Layer and Security Architecture documents.</p>
+
+        </article>
+        <div class="doc-footer-nav">
+      <a href="../01-Research/LangGraph-Analysis.html" class="nav-card prev">
+        <span class="nav-card-label">Previous</span>
+        <span class="nav-card-title">LangGraph Analysis</span>
+      </a>
+    
+      <a href="../01-Research/Memory-Systems.html" class="nav-card next">
+        <span class="nav-card-label">Next</span>
+        <span class="nav-card-title">Memory Systems</span>
+      </a>
+    </div>
+      </div>
+    </main>
+
+    <!-- Right Table of Contents Sidebar -->
+    
+    <aside class="site-toc">
+      <div class="toc-title">On this page</div>
+      <ul class="toc-list">
+        <li class="toc-item depth-2">
+  <a href="#mcp-host" class="toc-link">MCP Host</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#mcp-client" class="toc-link">MCP Client</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#mcp-server" class="toc-link">MCP Server</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#three-main-capabilities" class="toc-link">Three Main Capabilities</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#tools" class="toc-link">Tools</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#resources" class="toc-link">Resources</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#prompts" class="toc-link">Prompts</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#authentication" class="toc-link">Authentication</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#tool-poisoning" class="toc-link">Tool Poisoning</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#data-egress" class="toc-link">Data Egress</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#transport" class="toc-link">Transport</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#sdk-support" class="toc-link">SDK Support</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#over-reliance-on-mcp" class="toc-link">Over-Reliance On MCP</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#mcp-server-quality" class="toc-link">MCP Server Quality</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#protocol-evolution" class="toc-link">Protocol Evolution</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#recommendation-1" class="toc-link">Recommendation 1</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#recommendation-2" class="toc-link">Recommendation 2</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#recommendation-3" class="toc-link">Recommendation 3</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#recommendation-4" class="toc-link">Recommendation 4</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#recommendation-5" class="toc-link">Recommendation 5</a>
+</li>
+
+      </ul>
+    </aside>
+  
+
+  </div>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

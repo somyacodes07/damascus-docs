@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contributing Guide | Damascus Docs</title>
+  <meta name="description" content="Damascus - Privacy-first, local-first intelligence operating system documentation">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    window.damascusMermaid = mermaid;
+  </script>
+</head>
+<body data-root="../">
+
+  <!-- Global Header -->
+  <header class="site-header">
+    <div class="brand">
+      <button class="mobile-header-btn" aria-label="Toggle sidebar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      <a href="../index.html" class="brand">
+        <div class="logo">D</div>
+        <span class="title">Damascus Docs</span>
+      </a>
+    </div>
+
+    <div class="header-controls">
+      <!-- Search Input Container -->
+      <div class="search-container">
+        <div class="search-input-wrapper">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="text" class="search-input" placeholder="Search docs..." aria-label="Search documentation">
+          <kbd class="search-shortcut">/</kbd>
+        </div>
+        
+        <!-- Results Dropdown -->
+        <div class="search-results-dropdown"></div>
+      </div>
+
+      <!-- Theme Switcher -->
+      <button class="theme-toggle-btn" aria-label="Toggle theme">
+        <!-- Sun (Light Theme Icon) -->
+        <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;">
+          <circle cx="12" cy="12" r="5"></circle>
+          <line x1="12" y1="1" x2="12" y2="3"></line>
+          <line x1="12" y1="21" x2="12" y2="23"></line>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+          <line x1="1" y1="12" x2="3" y2="12"></line>
+          <line x1="21" y1="12" x2="23" y2="12"></line>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+        <!-- Moon (Dark Theme Icon) -->
+        <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Overlay -->
+  <div class="sidebar-overlay"></div>
+
+  <!-- Layout Grid -->
+  <div class="layout-container">
+    
+    <!-- Left Navigation Sidebar -->
+    <aside class="site-sidebar">
+      <div class="sidebar-section">
+  <div class="sidebar-section-title">Vision</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../00-Vision/Mission.html" class="sidebar-nav-link ">Mission</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../00-Vision/Vision.html" class="sidebar-nav-link ">Damascus Vision</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../00-Vision/Why-Damascus.html" class="sidebar-nav-link ">Why Damascus Exists</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Research</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/AI-Operating-Systems.html" class="sidebar-nav-link ">AI Operating Systems</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Agent-Communication-Protocols.html" class="sidebar-nav-link ">Agent Communication Protocols</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Competitive-Landscape.html" class="sidebar-nav-link ">Competitive Landscape</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Hermes-Analysis.html" class="sidebar-nav-link ">Hermes Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Knowledge-Graphs.html" class="sidebar-nav-link ">Knowledge Graphs</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/LangGraph-Analysis.html" class="sidebar-nav-link ">LangGraph Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/MCP-Protocol-Analysis.html" class="sidebar-nav-link ">MCP Protocol Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Memory-Systems.html" class="sidebar-nav-link ">Memory Systems</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Multi-Agent-Systems.html" class="sidebar-nav-link ">Multi Agent Systems</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Odysseus-Analysis.html" class="sidebar-nav-link ">Odysseus Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/OpenHands-Analysis.html" class="sidebar-nav-link ">OpenHands Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Self-Improving-Agents.html" class="sidebar-nav-link ">Self Improving Agents</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Architecture</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Agent-Layer.html" class="sidebar-nav-link ">Agent Layer</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Benchmark-System.html" class="sidebar-nav-link ">Benchmark System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Core-System.html" class="sidebar-nav-link ">Core System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Event-System.html" class="sidebar-nav-link ">Event System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Evolution-Engine.html" class="sidebar-nav-link ">Evolution Engine</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/High-Level-Architecture.html" class="sidebar-nav-link ">High Level Architecture</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Memory-Architecture.html" class="sidebar-nav-link ">Memory Architecture</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Model-Abstraction-Layer.html" class="sidebar-nav-link ">Model Abstraction Layer</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Observability-System.html" class="sidebar-nav-link ">Observability System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Runtime-System.html" class="sidebar-nav-link ">Runtime System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Security-Architecture.html" class="sidebar-nav-link ">Security Architecture</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Tool-Layer.html" class="sidebar-nav-link ">Tool Layer</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Workspace-System.html" class="sidebar-nav-link ">Workspace System</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Implementation</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/API-Design-Guidelines.html" class="sidebar-nav-link ">API Design Guidelines</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Configuration-System.html" class="sidebar-nav-link ">Configuration System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Data-Models.html" class="sidebar-nav-link ">Data Models</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Development-Environment.html" class="sidebar-nav-link ">Development Environment</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Project-Structure.html" class="sidebar-nav-link ">Project Structure</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Technology-Stack.html" class="sidebar-nav-link ">Technology Stack</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Operations</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../04-Operations/Deployment-Guide.html" class="sidebar-nav-link ">Deployment Guide</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../04-Operations/Monitoring-And-Alerting.html" class="sidebar-nav-link ">Monitoring And Alerting</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Contributing</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../05-Contributing/Contributing-Guide.html" class="sidebar-nav-link active">Contributing Guide</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../05-Contributing/Roadmap.html" class="sidebar-nav-link ">Roadmap</a>
+    </li>
+  </ul>
+</div>
+
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      <div class="content-wrapper">
+        <article class="doc-content">
+          <div class="doc-meta"><span class="meta-badge">Version 0.1</span><span class="meta-badge status-community-document">Community Document</span><span class="meta-badge priority-high">Priority High</span></div> <h1 id="welcome">Welcome<a href="#welcome" class="heading-anchor">#</a></h1>
+<p>Thank you for your interest in contributing to Damascus!</p>
+<p>Damascus is an open-source project that aims to build a privacy-first, self-improving intelligence operating system.</p>
+<p>Every contribution matters — whether it is code, documentation, bug reports, ideas, or feedback.</p>
+<p>This guide will help you get started.</p>
+<hr>
+<h1 id="ways-to-contribute">Ways To Contribute<a href="#ways-to-contribute" class="heading-anchor">#</a></h1>
+<h2 id="report-bugs">Report Bugs<a href="#report-bugs" class="heading-anchor">#</a></h2>
+<p>Found something that does not work right?</p>
+<ol>
+<li>Check if the bug has already been reported in GitHub Issues</li>
+<li>If not, create a new issue with:<ul>
+<li>What you expected to happen</li>
+<li>What actually happened</li>
+<li>Steps to reproduce the problem</li>
+<li>Your environment (OS, Python version, etc.)</li>
+</ul>
+</li>
+</ol>
+<p>A good bug report saves everyone time.</p>
+<hr>
+<h2 id="suggest-features">Suggest Features<a href="#suggest-features" class="heading-anchor">#</a></h2>
+<p>Have an idea for something Damascus should do?</p>
+<ol>
+<li>Check if it has already been suggested in GitHub Discussions</li>
+<li>If not, create a new discussion with:<ul>
+<li>What the feature does</li>
+<li>Why it would be useful</li>
+<li>How it fits with Damascus&#39;s mission</li>
+</ul>
+</li>
+</ol>
+<p>Remember the Damascus decision framework:</p>
+<p>Does it help Damascus become better at becoming better?</p>
+<hr>
+<h2 id="improve-documentation">Improve Documentation<a href="#improve-documentation" class="heading-anchor">#</a></h2>
+<p>Documentation is never finished.</p>
+<p>You can help by:</p>
+<ul>
+<li>Fixing typos</li>
+<li>Clarifying confusing sections</li>
+<li>Adding examples</li>
+<li>Translating to other languages</li>
+<li>Writing tutorials</li>
+</ul>
+<hr>
+<h2 id="write-code">Write Code<a href="#write-code" class="heading-anchor">#</a></h2>
+<p>Ready to write code? Here is how.</p>
+<hr>
+<h1 id="code-contribution-process">Code Contribution Process<a href="#code-contribution-process" class="heading-anchor">#</a></h1>
+<h2 id="step-1-find-something-to-work-on">Step 1: Find Something To Work On<a href="#step-1-find-something-to-work-on" class="heading-anchor">#</a></h2>
+<ul>
+<li>Look for issues labeled <code>good-first-issue</code> for beginner-friendly tasks</li>
+<li>Look for issues labeled <code>help-wanted</code> for tasks we need help with</li>
+<li>Or propose your own idea in GitHub Discussions first</li>
+</ul>
+<hr>
+<h2 id="step-2-set-up-your-environment">Step 2: Set Up Your Environment<a href="#step-2-set-up-your-environment" class="heading-anchor">#</a></h2>
+<p>Follow the Development-Environment.md guide to get everything running locally.</p>
+<hr>
+<h2 id="step-3-create-a-branch">Step 3: Create A Branch<a href="#step-3-create-a-branch" class="heading-anchor">#</a></h2>
+<pre><code class="language-bash"># Always branch from main
+git checkout main
+git pull origin main
+
+# Create your branch
+git checkout -b feature/your-feature-name
+</code></pre>
+<p>Branch naming:</p>
+<ul>
+<li><code>feature/add-memory-search</code> — For new features</li>
+<li><code>fix/workflow-crash-on-empty-input</code> — For bug fixes</li>
+<li><code>docs/update-api-guidelines</code> — For documentation</li>
+<li><code>refactor/simplify-event-bus</code> — For code improvements</li>
+</ul>
+<hr>
+<h2 id="step-4-make-your-changes">Step 4: Make Your Changes<a href="#step-4-make-your-changes" class="heading-anchor">#</a></h2>
+<p>Write your code following the code standards below.</p>
+<p>Make sure to:</p>
+<ul>
+<li>Write tests for new code</li>
+<li>Update documentation if needed</li>
+<li>Keep changes focused (one feature per PR)</li>
+</ul>
+<hr>
+<h2 id="step-5-test-your-changes">Step 5: Test Your Changes<a href="#step-5-test-your-changes" class="heading-anchor">#</a></h2>
+<pre><code class="language-bash"># Run all tests
+pytest
+
+# Run linting
+ruff check .
+ruff format --check .
+
+# Run type checking
+mypy damascus/
+</code></pre>
+<p>All tests must pass before submitting.</p>
+<hr>
+<h2 id="step-6-commit-your-changes">Step 6: Commit Your Changes<a href="#step-6-commit-your-changes" class="heading-anchor">#</a></h2>
+<p>Write clear commit messages:</p>
+<p>Good:</p>
+<pre><code>feat: add semantic search to memory retrieval
+
+Implement vector similarity search using Qdrant for the semantic
+memory layer. Supports filtering by workspace and memory type.
+</code></pre>
+<pre><code>fix: prevent workflow crash when model provider is unavailable
+
+Add retry logic and fallback model selection when the primary
+model provider returns a connection error.
+</code></pre>
+<p>Bad:</p>
+<pre><code>fixed stuff
+</code></pre>
+<pre><code>wip
+</code></pre>
+<h3 id="commit-message-format">Commit Message Format<a href="#commit-message-format" class="heading-anchor">#</a></h3>
+<pre><code>type: short description
+
+Longer description explaining what and why (not how).
+</code></pre>
+<p>Types:</p>
+<ul>
+<li><code>feat</code> — New feature</li>
+<li><code>fix</code> — Bug fix</li>
+<li><code>docs</code> — Documentation changes</li>
+<li><code>refactor</code> — Code restructuring (no behavior change)</li>
+<li><code>test</code> — Adding or fixing tests</li>
+<li><code>chore</code> — Build, CI, or tooling changes</li>
+</ul>
+<hr>
+<h2 id="step-7-submit-a-pull-request">Step 7: Submit A Pull Request<a href="#step-7-submit-a-pull-request" class="heading-anchor">#</a></h2>
+<p>Push your branch and create a PR on GitHub.</p>
+<pre><code class="language-bash">git push origin feature/your-feature-name
+</code></pre>
+<p>In your PR description, include:</p>
+<ul>
+<li>What the change does</li>
+<li>Why it is needed</li>
+<li>How to test it</li>
+<li>Any relevant issue numbers</li>
+</ul>
+<hr>
+<h2 id="step-8-code-review">Step 8: Code Review<a href="#step-8-code-review" class="heading-anchor">#</a></h2>
+<p>A maintainer will review your PR.</p>
+<p>They may ask for changes. This is normal and helpful.</p>
+<p>Common feedback:</p>
+<ul>
+<li>&quot;Can you add a test for this case?&quot;</li>
+<li>&quot;This could be simpler — how about...&quot;</li>
+<li>&quot;Please update the docs for this change&quot;</li>
+</ul>
+<p>Be open to feedback. We are all building something together.</p>
+<hr>
+<h1 id="code-standards">Code Standards<a href="#code-standards" class="heading-anchor">#</a></h1>
+<h2 id="python-backend">Python (Backend)<a href="#python-backend" class="heading-anchor">#</a></h2>
+<h3 id="formatting">Formatting<a href="#formatting" class="heading-anchor">#</a></h3>
+<p>Use <code>ruff</code> for formatting:</p>
+<pre><code class="language-bash">ruff format .
+</code></pre>
+<h3 id="linting">Linting<a href="#linting" class="heading-anchor">#</a></h3>
+<p>Use <code>ruff</code> for linting:</p>
+<pre><code class="language-bash">ruff check .
+</code></pre>
+<h3 id="type-hints">Type Hints<a href="#type-hints" class="heading-anchor">#</a></h3>
+<p>All public functions must have type hints:</p>
+<p>Good:</p>
+<pre><code class="language-python">async def get_workspace(workspace_id: str) -&gt; Workspace:
+    ...
+</code></pre>
+<p>Bad:</p>
+<pre><code class="language-python">async def get_workspace(workspace_id):
+    ...
+</code></pre>
+<h3 id="docstrings">Docstrings<a href="#docstrings" class="heading-anchor">#</a></h3>
+<p>All public classes and functions need docstrings:</p>
+<pre><code class="language-python">async def store_memory(
+    content: str,
+    memory_type: MemoryType,
+    workspace_id: str,
+) -&gt; MemoryRecord:
+    &quot;&quot;&quot;Store a new memory record in the appropriate memory layer.
+
+    Args:
+        content: The memory content to store.
+        memory_type: The type of memory (episodic, semantic, etc.).
+        workspace_id: The workspace this memory belongs to.
+
+    Returns:
+        The created MemoryRecord with an assigned ID.
+
+    Raises:
+        WorkspaceNotFoundError: If the workspace does not exist.
+    &quot;&quot;&quot;
+</code></pre>
+<hr>
+<h2 id="typescript-frontend">TypeScript (Frontend)<a href="#typescript-frontend" class="heading-anchor">#</a></h2>
+<h3 id="formatting">Formatting<a href="#formatting" class="heading-anchor">#</a></h3>
+<p>Use Prettier:</p>
+<pre><code class="language-bash">npx prettier --write .
+</code></pre>
+<h3 id="linting">Linting<a href="#linting" class="heading-anchor">#</a></h3>
+<p>Use ESLint:</p>
+<pre><code class="language-bash">npm run lint
+</code></pre>
+<h3 id="types">Types<a href="#types" class="heading-anchor">#</a></h3>
+<p>Use TypeScript types for all props and return values.</p>
+<p>No <code>any</code> types unless absolutely necessary.</p>
+<hr>
+<h2 id="tests">Tests<a href="#tests" class="heading-anchor">#</a></h2>
+<h3 id="what-to-test">What To Test<a href="#what-to-test" class="heading-anchor">#</a></h3>
+<ul>
+<li>Every public function should have at least one test</li>
+<li>Test normal cases and error cases</li>
+<li>Test edge cases (empty inputs, missing data, etc.)</li>
+</ul>
+<h3 id="how-to-write-tests">How To Write Tests<a href="#how-to-write-tests" class="heading-anchor">#</a></h3>
+<pre><code class="language-python"># tests/unit/memory/test_semantic.py
+
+import pytest
+from damascus.memory.semantic import SemanticMemory
+
+class TestSemanticMemory:
+    async def test_store_and_retrieve(self):
+        &quot;&quot;&quot;Storing a memory should make it retrievable by similarity search.&quot;&quot;&quot;
+        memory = SemanticMemory()
+        record = await memory.store(&quot;FastAPI is great for async APIs&quot;)
+        results = await memory.search(&quot;best framework for async&quot;)
+        assert len(results) &gt; 0
+        assert results[0].id == record.id
+
+    async def test_search_returns_empty_for_irrelevant_query(self):
+        &quot;&quot;&quot;Searching for unrelated content should return no results.&quot;&quot;&quot;
+        memory = SemanticMemory()
+        await memory.store(&quot;FastAPI is great for async APIs&quot;)
+        results = await memory.search(&quot;how to bake a chocolate cake&quot;)
+        assert len(results) == 0
+</code></pre>
+<hr>
+<h1 id="architecture-guidelines">Architecture Guidelines<a href="#architecture-guidelines" class="heading-anchor">#</a></h1>
+<h2 id="follow-the-dependency-rules">Follow The Dependency Rules<a href="#follow-the-dependency-rules" class="heading-anchor">#</a></h2>
+<p>See Project-Structure.md for the full rules.</p>
+<p>Key rule: Core never imports from capabilities. Capabilities never import from each other directly.</p>
+<hr>
+<h2 id="use-interfaces">Use Interfaces<a href="#use-interfaces" class="heading-anchor">#</a></h2>
+<p>New subsystems should define interfaces before implementations:</p>
+<pre><code class="language-python"># Good: interface first
+class MemoryProvider(ABC):
+    @abstractmethod
+    async def store(self, content: str) -&gt; MemoryRecord: ...
+
+    @abstractmethod
+    async def search(self, query: str) -&gt; list[MemoryRecord]: ...
+
+# Then implementation
+class QdrantMemoryProvider(MemoryProvider):
+    async def store(self, content: str) -&gt; MemoryRecord: ...
+    async def search(self, query: str) -&gt; list[MemoryRecord]: ...
+</code></pre>
+<hr>
+<h2 id="use-events-for-cross-system-communication">Use Events For Cross-System Communication<a href="#use-events-for-cross-system-communication" class="heading-anchor">#</a></h2>
+<p>Do not import one subsystem from another. Use the Event Bus:</p>
+<pre><code class="language-python"># Good: use events
+await event_bus.publish(&quot;WorkflowCompleted&quot;, {&quot;workflow_id&quot;: wf_id})
+
+# Bad: direct import
+from damascus.evolution import check_for_improvement
+</code></pre>
+<hr>
+<h1 id="review-process">Review Process<a href="#review-process" class="heading-anchor">#</a></h1>
+<h2 id="who-reviews">Who Reviews<a href="#who-reviews" class="heading-anchor">#</a></h2>
+<ul>
+<li>At least one maintainer must approve every PR</li>
+<li>For architecture-level changes, two maintainers must approve</li>
+<li>Security-related changes require security-focused review</li>
+</ul>
+<h2 id="review-criteria">Review Criteria<a href="#review-criteria" class="heading-anchor">#</a></h2>
+<ul>
+<li>Does the code work correctly?</li>
+<li>Are there sufficient tests?</li>
+<li>Does it follow the code standards?</li>
+<li>Does it follow the architecture guidelines?</li>
+<li>Is the documentation updated?</li>
+<li>Is the change focused (not too large)?</li>
+</ul>
+<h2 id="response-time">Response Time<a href="#response-time" class="heading-anchor">#</a></h2>
+<p>We aim to review PRs within 3 business days.</p>
+<p>If your PR has not been reviewed, feel free to ping the maintainers.</p>
+<hr>
+<h1 id="governance">Governance<a href="#governance" class="heading-anchor">#</a></h1>
+<h2 id="decision-making">Decision Making<a href="#decision-making" class="heading-anchor">#</a></h2>
+<ul>
+<li>Small changes: Approved by one maintainer</li>
+<li>Medium changes: Discussed in PR, approved by two maintainers</li>
+<li>Large architectural changes: Discussed in GitHub Discussions first, then RFC process</li>
+</ul>
+<h2 id="maintainers">Maintainers<a href="#maintainers" class="heading-anchor">#</a></h2>
+<p>Maintainers are responsible for:</p>
+<ul>
+<li>Reviewing PRs</li>
+<li>Maintaining code quality</li>
+<li>Guiding architectural decisions</li>
+<li>Helping new contributors</li>
+</ul>
+<hr>
+<h1 id="code-of-conduct">Code Of Conduct<a href="#code-of-conduct" class="heading-anchor">#</a></h1>
+<p>Be kind. Be respectful. Be constructive.</p>
+<p>We are building something together. Everyone is welcome regardless of experience level, background, or identity.</p>
+<p>Rules:</p>
+<ul>
+<li>Treat everyone with respect</li>
+<li>Give constructive feedback</li>
+<li>Accept constructive feedback graciously</li>
+<li>Focus on the work, not the person</li>
+<li>No harassment, discrimination, or personal attacks</li>
+</ul>
+<hr>
+<h1 id="getting-help">Getting Help<a href="#getting-help" class="heading-anchor">#</a></h1>
+<ul>
+<li>GitHub Discussions — For questions and ideas</li>
+<li>GitHub Issues — For bugs and feature requests</li>
+<li>Documentation — For learning how Damascus works</li>
+</ul>
+<p>Do not be afraid to ask questions.</p>
+<p>Every expert was once a beginner.</p>
+<hr>
+<h1 id="key-insight">Key Insight<a href="#key-insight" class="heading-anchor">#</a></h1>
+<p>Open source is not just about code.</p>
+<p>It is about community.</p>
+<p>The best contributions are often not the most complex ones.</p>
+<p>A clear bug report, a well-written test, a fixed typo in documentation — these things matter enormously.</p>
+<p>Damascus grows because people care enough to contribute.</p>
+<p>Thank you for being one of those people.</p>
+
+        </article>
+        <div class="doc-footer-nav">
+      <a href="../04-Operations/Monitoring-And-Alerting.html" class="nav-card prev">
+        <span class="nav-card-label">Previous</span>
+        <span class="nav-card-title">Monitoring And Alerting</span>
+      </a>
+    
+      <a href="../05-Contributing/Roadmap.html" class="nav-card next">
+        <span class="nav-card-label">Next</span>
+        <span class="nav-card-title">Roadmap</span>
+      </a>
+    </div>
+      </div>
+    </main>
+
+    <!-- Right Table of Contents Sidebar -->
+    
+    <aside class="site-toc">
+      <div class="toc-title">On this page</div>
+      <ul class="toc-list">
+        <li class="toc-item depth-2">
+  <a href="#report-bugs" class="toc-link">Report Bugs</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#suggest-features" class="toc-link">Suggest Features</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#improve-documentation" class="toc-link">Improve Documentation</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#write-code" class="toc-link">Write Code</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#step-1-find-something-to-work-on" class="toc-link">Step 1: Find Something To Work On</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#step-2-set-up-your-environment" class="toc-link">Step 2: Set Up Your Environment</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#step-3-create-a-branch" class="toc-link">Step 3: Create A Branch</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#step-4-make-your-changes" class="toc-link">Step 4: Make Your Changes</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#step-5-test-your-changes" class="toc-link">Step 5: Test Your Changes</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#step-6-commit-your-changes" class="toc-link">Step 6: Commit Your Changes</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#commit-message-format" class="toc-link">Commit Message Format</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#step-7-submit-a-pull-request" class="toc-link">Step 7: Submit A Pull Request</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#step-8-code-review" class="toc-link">Step 8: Code Review</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#python-backend" class="toc-link">Python (Backend)</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#formatting" class="toc-link">Formatting</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#linting" class="toc-link">Linting</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#type-hints" class="toc-link">Type Hints</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#docstrings" class="toc-link">Docstrings</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#typescript-frontend" class="toc-link">TypeScript (Frontend)</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#formatting" class="toc-link">Formatting</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#linting" class="toc-link">Linting</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#types" class="toc-link">Types</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#tests" class="toc-link">Tests</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#what-to-test" class="toc-link">What To Test</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#how-to-write-tests" class="toc-link">How To Write Tests</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#follow-the-dependency-rules" class="toc-link">Follow The Dependency Rules</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#use-interfaces" class="toc-link">Use Interfaces</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#use-events-for-cross-system-communication" class="toc-link">Use Events For Cross-System Communication</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#who-reviews" class="toc-link">Who Reviews</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#review-criteria" class="toc-link">Review Criteria</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#response-time" class="toc-link">Response Time</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#decision-making" class="toc-link">Decision Making</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#maintainers" class="toc-link">Maintainers</a>
+</li>
+
+      </ul>
+    </aside>
+  
+
+  </div>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

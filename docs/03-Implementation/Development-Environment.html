@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Development Environment | Damascus Docs</title>
+  <meta name="description" content="Damascus - Privacy-first, local-first intelligence operating system documentation">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    window.damascusMermaid = mermaid;
+  </script>
+</head>
+<body data-root="../">
+
+  <!-- Global Header -->
+  <header class="site-header">
+    <div class="brand">
+      <button class="mobile-header-btn" aria-label="Toggle sidebar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      <a href="../index.html" class="brand">
+        <div class="logo">D</div>
+        <span class="title">Damascus Docs</span>
+      </a>
+    </div>
+
+    <div class="header-controls">
+      <!-- Search Input Container -->
+      <div class="search-container">
+        <div class="search-input-wrapper">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="text" class="search-input" placeholder="Search docs..." aria-label="Search documentation">
+          <kbd class="search-shortcut">/</kbd>
+        </div>
+        
+        <!-- Results Dropdown -->
+        <div class="search-results-dropdown"></div>
+      </div>
+
+      <!-- Theme Switcher -->
+      <button class="theme-toggle-btn" aria-label="Toggle theme">
+        <!-- Sun (Light Theme Icon) -->
+        <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;">
+          <circle cx="12" cy="12" r="5"></circle>
+          <line x1="12" y1="1" x2="12" y2="3"></line>
+          <line x1="12" y1="21" x2="12" y2="23"></line>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+          <line x1="1" y1="12" x2="3" y2="12"></line>
+          <line x1="21" y1="12" x2="23" y2="12"></line>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+        <!-- Moon (Dark Theme Icon) -->
+        <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Overlay -->
+  <div class="sidebar-overlay"></div>
+
+  <!-- Layout Grid -->
+  <div class="layout-container">
+    
+    <!-- Left Navigation Sidebar -->
+    <aside class="site-sidebar">
+      <div class="sidebar-section">
+  <div class="sidebar-section-title">Vision</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../00-Vision/Mission.html" class="sidebar-nav-link ">Mission</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../00-Vision/Vision.html" class="sidebar-nav-link ">Damascus Vision</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../00-Vision/Why-Damascus.html" class="sidebar-nav-link ">Why Damascus Exists</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Research</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/AI-Operating-Systems.html" class="sidebar-nav-link ">AI Operating Systems</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Agent-Communication-Protocols.html" class="sidebar-nav-link ">Agent Communication Protocols</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Competitive-Landscape.html" class="sidebar-nav-link ">Competitive Landscape</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Hermes-Analysis.html" class="sidebar-nav-link ">Hermes Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Knowledge-Graphs.html" class="sidebar-nav-link ">Knowledge Graphs</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/LangGraph-Analysis.html" class="sidebar-nav-link ">LangGraph Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/MCP-Protocol-Analysis.html" class="sidebar-nav-link ">MCP Protocol Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Memory-Systems.html" class="sidebar-nav-link ">Memory Systems</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Multi-Agent-Systems.html" class="sidebar-nav-link ">Multi Agent Systems</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Odysseus-Analysis.html" class="sidebar-nav-link ">Odysseus Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/OpenHands-Analysis.html" class="sidebar-nav-link ">OpenHands Analysis</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../01-Research/Self-Improving-Agents.html" class="sidebar-nav-link ">Self Improving Agents</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Architecture</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Agent-Layer.html" class="sidebar-nav-link ">Agent Layer</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Benchmark-System.html" class="sidebar-nav-link ">Benchmark System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Core-System.html" class="sidebar-nav-link ">Core System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Event-System.html" class="sidebar-nav-link ">Event System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Evolution-Engine.html" class="sidebar-nav-link ">Evolution Engine</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/High-Level-Architecture.html" class="sidebar-nav-link ">High Level Architecture</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Memory-Architecture.html" class="sidebar-nav-link ">Memory Architecture</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Model-Abstraction-Layer.html" class="sidebar-nav-link ">Model Abstraction Layer</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Observability-System.html" class="sidebar-nav-link ">Observability System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Runtime-System.html" class="sidebar-nav-link ">Runtime System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Security-Architecture.html" class="sidebar-nav-link ">Security Architecture</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Tool-Layer.html" class="sidebar-nav-link ">Tool Layer</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../02-Architecture/Workspace-System.html" class="sidebar-nav-link ">Workspace System</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Implementation</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/API-Design-Guidelines.html" class="sidebar-nav-link ">API Design Guidelines</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Configuration-System.html" class="sidebar-nav-link ">Configuration System</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Data-Models.html" class="sidebar-nav-link ">Data Models</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Development-Environment.html" class="sidebar-nav-link active">Development Environment</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Project-Structure.html" class="sidebar-nav-link ">Project Structure</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../03-Implementation/Technology-Stack.html" class="sidebar-nav-link ">Technology Stack</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Operations</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../04-Operations/Deployment-Guide.html" class="sidebar-nav-link ">Deployment Guide</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../04-Operations/Monitoring-And-Alerting.html" class="sidebar-nav-link ">Monitoring And Alerting</a>
+    </li>
+  </ul>
+</div>
+<div class="sidebar-section">
+  <div class="sidebar-section-title">Contributing</div>
+  <ul class="sidebar-nav-list">
+    <li class="sidebar-nav-item">
+      <a href="../05-Contributing/Contributing-Guide.html" class="sidebar-nav-link ">Contributing Guide</a>
+    </li>
+    <li class="sidebar-nav-item">
+      <a href="../05-Contributing/Roadmap.html" class="sidebar-nav-link ">Roadmap</a>
+    </li>
+  </ul>
+</div>
+
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      <div class="content-wrapper">
+        <article class="doc-content">
+          <div class="doc-meta"><span class="meta-badge">Version 0.1</span><span class="meta-badge status-implementation-guide">Implementation Guide</span><span class="meta-badge priority-critical">Priority Critical</span></div> <h1 id="purpose">Purpose<a href="#purpose" class="heading-anchor">#</a></h1>
+<p>This document explains how to set up a complete Damascus development environment on your local machine.</p>
+<p>After following this guide, you will have all the services Damascus needs running locally and be ready to start developing.</p>
+<hr>
+<h1 id="prerequisites">Prerequisites<a href="#prerequisites" class="heading-anchor">#</a></h1>
+<p>Before you begin, make sure you have these tools installed.</p>
+<h2 id="required-software">Required Software<a href="#required-software" class="heading-anchor">#</a></h2>
+<h3 id="python-312">Python 3.12+<a href="#python-312" class="heading-anchor">#</a></h3>
+<p>Damascus backend is written in Python.</p>
+<p>Install: <a href="https://www.python.org/downloads/">https://www.python.org/downloads/</a></p>
+<p>Verify:</p>
+<pre><code class="language-bash">python --version
+</code></pre>
+<hr>
+<h3 id="docker-and-docker-compose">Docker and Docker Compose<a href="#docker-and-docker-compose" class="heading-anchor">#</a></h3>
+<p>Damascus uses Docker to run infrastructure services.</p>
+<p>Install: <a href="https://docs.docker.com/get-docker/">https://docs.docker.com/get-docker/</a></p>
+<p>Verify:</p>
+<pre><code class="language-bash">docker --version
+docker compose version
+</code></pre>
+<hr>
+<h3 id="git">Git<a href="#git" class="heading-anchor">#</a></h3>
+<p>For version control.</p>
+<p>Install: <a href="https://git-scm.com/">https://git-scm.com/</a></p>
+<p>Verify:</p>
+<pre><code class="language-bash">git --version
+</code></pre>
+<hr>
+<h2 id="recommended-tools">Recommended Tools<a href="#recommended-tools" class="heading-anchor">#</a></h2>
+<h3 id="poetry-python-package-manager">Poetry (Python Package Manager)<a href="#poetry-python-package-manager" class="heading-anchor">#</a></h3>
+<p>Better dependency management than pip.</p>
+<p>Install:</p>
+<pre><code class="language-bash">pip install poetry
+</code></pre>
+<hr>
+<h3 id="just-command-runner">Just (Command Runner)<a href="#just-command-runner" class="heading-anchor">#</a></h3>
+<p>A simpler alternative to Make for running project commands.</p>
+<p>Install:</p>
+<pre><code class="language-bash">brew install just       # macOS
+cargo install just      # Any platform
+</code></pre>
+<hr>
+<h3 id="ide">IDE<a href="#ide" class="heading-anchor">#</a></h3>
+<p>Recommended: VS Code with these extensions:</p>
+<ul>
+<li>Python</li>
+<li>Pylance</li>
+<li>Ruff (linting)</li>
+<li>Docker</li>
+</ul>
+<hr>
+<h1 id="getting-started">Getting Started<a href="#getting-started" class="heading-anchor">#</a></h1>
+<h2 id="step-1-clone-the-repository">Step 1: Clone The Repository<a href="#step-1-clone-the-repository" class="heading-anchor">#</a></h2>
+<pre><code class="language-bash">git clone https://github.com/your-org/damascus.git
+cd damascus
+</code></pre>
+<hr>
+<h2 id="step-2-start-infrastructure-services">Step 2: Start Infrastructure Services<a href="#step-2-start-infrastructure-services" class="heading-anchor">#</a></h2>
+<p>Damascus depends on several infrastructure services. Docker Compose starts them all:</p>
+<pre><code class="language-bash">docker compose up -d
+</code></pre>
+<p>This starts:</p>
+<ul>
+<li>PostgreSQL (port 5432) — structured data storage</li>
+<li>Redis (port 6379) — working memory and caching</li>
+<li>Qdrant (port 6333) — semantic vector memory</li>
+<li>NATS (port 4222) — event messaging</li>
+<li>MinIO (port 9000) — object storage</li>
+<li>Prometheus (port 9090) — metrics</li>
+<li>Grafana (port 3000) — dashboards</li>
+</ul>
+<p>Verify everything is running:</p>
+<pre><code class="language-bash">docker compose ps
+</code></pre>
+<p>All services should show &quot;running&quot; status.</p>
+<hr>
+<h2 id="step-3-set-up-the-backend">Step 3: Set Up The Backend<a href="#step-3-set-up-the-backend" class="heading-anchor">#</a></h2>
+<pre><code class="language-bash">cd backend
+
+# Create virtual environment
+poetry install
+
+# Activate environment
+poetry shell
+
+# Run database migrations
+python manage.py migrate
+
+# Start the development server
+uvicorn damascus.main:app --reload --port 8000
+</code></pre>
+<p>The backend API should now be available at <a href="http://localhost:8000">http://localhost:8000</a></p>
+<p>API documentation is automatically available at <a href="http://localhost:8000/docs">http://localhost:8000/docs</a></p>
+<hr>
+<h2 id="step-4-set-up-the-cli">Step 4: Set Up The CLI<a href="#step-4-set-up-the-cli" class="heading-anchor">#</a></h2>
+<pre><code class="language-bash">cd cli
+
+# Install CLI package
+poetry install
+
+# Verify CLI works
+damascus --help
+
+# Launch the TUI (interactive interface)
+damascus tui
+</code></pre>
+<p>The CLI is now available as the <code>damascus</code> command.</p>
+<p>The TUI provides an interactive terminal dashboard for workflows, memory, and evolution.</p>
+<hr>
+<h2 id="step-5-configure-model-providers">Step 5: Configure Model Providers<a href="#step-5-configure-model-providers" class="heading-anchor">#</a></h2>
+<p>Damascus needs at least one AI model provider to function.</p>
+<h3 id="option-a-local-models-with-ollama-recommended-for-development">Option A: Local Models with Ollama (Recommended for Development)<a href="#option-a-local-models-with-ollama-recommended-for-development" class="heading-anchor">#</a></h3>
+<pre><code class="language-bash"># Install Ollama
+curl -fsSL https://ollama.com/install.sh | sh
+
+# Pull a model
+ollama pull llama3.1
+
+# Ollama runs automatically on port 11434
+</code></pre>
+<h3 id="option-b-cloud-providers">Option B: Cloud Providers<a href="#option-b-cloud-providers" class="heading-anchor">#</a></h3>
+<p>Create a <code>.env</code> file in the backend directory:</p>
+<pre><code class="language-env"># OpenAI
+OPENAI_API_KEY=your-key-here
+
+# Anthropic
+ANTHROPIC_API_KEY=your-key-here
+
+# Google Gemini
+GOOGLE_API_KEY=your-key-here
+
+# OpenRouter (access to many models)
+OPENROUTER_API_KEY=your-key-here
+</code></pre>
+<p>You only need one provider to get started.</p>
+<p>Ollama (local) is recommended for development because it is free and private.</p>
+<hr>
+<h2 id="step-6-verify-the-setup">Step 6: Verify The Setup<a href="#step-6-verify-the-setup" class="heading-anchor">#</a></h2>
+<p>Run the verification script:</p>
+<pre><code class="language-bash">python scripts/verify_setup.py
+</code></pre>
+<p>This checks:</p>
+<ul>
+<li>All infrastructure services are reachable</li>
+<li>Database migrations are applied</li>
+<li>At least one model provider is configured</li>
+<li>Backend API is responding</li>
+<li>CLI can reach the backend</li>
+</ul>
+<hr>
+<h1 id="docker-compose-reference">Docker Compose Reference<a href="#docker-compose-reference" class="heading-anchor">#</a></h1>
+<p>The full Docker Compose file is located at <code>docker-compose.yml</code> in the project root.</p>
+<h2 id="service-details">Service Details<a href="#service-details" class="heading-anchor">#</a></h2>
+<h3 id="postgresql">PostgreSQL<a href="#postgresql" class="heading-anchor">#</a></h3>
+<pre><code class="language-yaml">ports: 5432
+credentials:
+  user: damascus
+  password: damascus_dev
+  database: damascus
+</code></pre>
+<p>Contains:</p>
+<ul>
+<li>Workspace data</li>
+<li>Workflow definitions</li>
+<li>Agent registries</li>
+<li>Benchmark results</li>
+<li>Episodic memory</li>
+<li>Apache AGE (graph extension)</li>
+</ul>
+<hr>
+<h3 id="redis">Redis<a href="#redis" class="heading-anchor">#</a></h3>
+<pre><code class="language-yaml">ports: 6379
+</code></pre>
+<p>Contains:</p>
+<ul>
+<li>Working memory (active execution state)</li>
+<li>Task queues</li>
+<li>Caching</li>
+<li>Rate limiting state</li>
+</ul>
+<hr>
+<h3 id="qdrant">Qdrant<a href="#qdrant" class="heading-anchor">#</a></h3>
+<pre><code class="language-yaml">ports:
+  http: 6333
+  grpc: 6334
+</code></pre>
+<p>Contains:</p>
+<ul>
+<li>Semantic memory (vector embeddings)</li>
+<li>Document embeddings</li>
+<li>Research embeddings</li>
+</ul>
+<hr>
+<h3 id="nats">NATS<a href="#nats" class="heading-anchor">#</a></h3>
+<pre><code class="language-yaml">ports:
+  client: 4222
+  monitoring: 8222
+</code></pre>
+<p>Handles:</p>
+<ul>
+<li>Event bus messages</li>
+<li>Subsystem communication</li>
+<li>Background job coordination</li>
+</ul>
+<p>NATS monitoring dashboard: <a href="http://localhost:8222">http://localhost:8222</a></p>
+<hr>
+<h3 id="minio">MinIO<a href="#minio" class="heading-anchor">#</a></h3>
+<pre><code class="language-yaml">ports:
+  api: 9000
+  console: 9001
+</code></pre>
+<p>Contains:</p>
+<ul>
+<li>Large file storage</li>
+<li>Research artifacts</li>
+<li>Benchmark datasets</li>
+<li>Exported memories</li>
+</ul>
+<p>MinIO console: <a href="http://localhost:9001">http://localhost:9001</a></p>
+<p>Default credentials:</p>
+<ul>
+<li>User: damascus</li>
+<li>Password: damascus_dev</li>
+</ul>
+<hr>
+<h1 id="environment-variables">Environment Variables<a href="#environment-variables" class="heading-anchor">#</a></h1>
+<p>All configuration is done through environment variables.</p>
+<p>See Configuration-System.md for the complete reference.</p>
+<p>Key variables for development:</p>
+<pre><code class="language-env"># Application
+DAMASCUS_ENV=development
+DAMASCUS_DEBUG=true
+DAMASCUS_LOG_LEVEL=debug
+
+# Database
+DATABASE_URL=postgresql://damascus:damascus_dev@localhost:5432/damascus
+
+# Redis
+REDIS_URL=redis://localhost:6379
+
+# Qdrant
+QDRANT_URL=http://localhost:6333
+
+# NATS
+NATS_URL=nats://localhost:4222
+
+# MinIO
+MINIO_ENDPOINT=localhost:9000
+MINIO_ACCESS_KEY=damascus
+MINIO_SECRET_KEY=damascus_dev
+</code></pre>
+<hr>
+<h1 id="common-development-tasks">Common Development Tasks<a href="#common-development-tasks" class="heading-anchor">#</a></h1>
+<h2 id="running-tests">Running Tests<a href="#running-tests" class="heading-anchor">#</a></h2>
+<pre><code class="language-bash"># All tests
+pytest
+
+# Specific module
+pytest tests/test_memory/
+
+# With coverage
+pytest --cov=damascus
+</code></pre>
+<hr>
+<h2 id="running-linters">Running Linters<a href="#running-linters" class="heading-anchor">#</a></h2>
+<pre><code class="language-bash"># Python linting
+ruff check .
+
+# Python formatting
+ruff format .
+</code></pre>
+<hr>
+<h2 id="database-operations">Database Operations<a href="#database-operations" class="heading-anchor">#</a></h2>
+<pre><code class="language-bash"># Create a new migration
+python manage.py makemigrations
+
+# Apply migrations
+python manage.py migrate
+
+# Reset database (WARNING: deletes all data)
+python manage.py reset_db
+</code></pre>
+<hr>
+<h2 id="viewing-logs">Viewing Logs<a href="#viewing-logs" class="heading-anchor">#</a></h2>
+<pre><code class="language-bash"># All services
+docker compose logs -f
+
+# Specific service
+docker compose logs -f postgres
+
+# Backend logs
+# (Visible in the terminal where you ran uvicorn)
+</code></pre>
+<hr>
+<h2 id="stopping-everything">Stopping Everything<a href="#stopping-everything" class="heading-anchor">#</a></h2>
+<pre><code class="language-bash"># Stop infrastructure
+docker compose down
+
+# Stop and remove all data
+docker compose down -v
+</code></pre>
+<hr>
+<h1 id="troubleshooting">Troubleshooting<a href="#troubleshooting" class="heading-anchor">#</a></h1>
+<h2 id="port-conflicts">Port Conflicts<a href="#port-conflicts" class="heading-anchor">#</a></h2>
+<p>If a port is already in use:</p>
+<pre><code class="language-bash"># Find what is using the port
+lsof -i :5432
+
+# Kill the process or change the port in docker-compose.yml
+</code></pre>
+<hr>
+<h2 id="docker-issues">Docker Issues<a href="#docker-issues" class="heading-anchor">#</a></h2>
+<pre><code class="language-bash"># Restart Docker
+docker compose restart
+
+# Rebuild containers
+docker compose build --no-cache
+
+# Full reset
+docker compose down -v
+docker compose up -d
+</code></pre>
+<hr>
+<h2 id="python-issues">Python Issues<a href="#python-issues" class="heading-anchor">#</a></h2>
+<pre><code class="language-bash"># Recreate virtual environment
+poetry env remove python
+poetry install
+</code></pre>
+<hr>
+<h2 id="database-connection-issues">Database Connection Issues<a href="#database-connection-issues" class="heading-anchor">#</a></h2>
+<p>Make sure PostgreSQL is running:</p>
+<pre><code class="language-bash">docker compose ps postgres
+</code></pre>
+<p>Test the connection:</p>
+<pre><code class="language-bash">psql postgresql://damascus:damascus_dev@localhost:5432/damascus
+</code></pre>
+<hr>
+<h1 id="key-insight">Key Insight<a href="#key-insight" class="heading-anchor">#</a></h1>
+<p>The Damascus development environment is designed to be simple.</p>
+<p>One <code>docker compose up -d</code> command starts all infrastructure.</p>
+<p>A few more commands start the backend and CLI.</p>
+<p>Complexity lives in the platform, not in the setup process.</p>
+<p>If setup takes more than 15 minutes on a fresh machine, something is wrong.</p>
+
+        </article>
+        <div class="doc-footer-nav">
+      <a href="../03-Implementation/Data-Models.html" class="nav-card prev">
+        <span class="nav-card-label">Previous</span>
+        <span class="nav-card-title">Data Models</span>
+      </a>
+    
+      <a href="../03-Implementation/Project-Structure.html" class="nav-card next">
+        <span class="nav-card-label">Next</span>
+        <span class="nav-card-title">Project Structure</span>
+      </a>
+    </div>
+      </div>
+    </main>
+
+    <!-- Right Table of Contents Sidebar -->
+    
+    <aside class="site-toc">
+      <div class="toc-title">On this page</div>
+      <ul class="toc-list">
+        <li class="toc-item depth-2">
+  <a href="#required-software" class="toc-link">Required Software</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#python-312" class="toc-link">Python 3.12+</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#docker-and-docker-compose" class="toc-link">Docker and Docker Compose</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#git" class="toc-link">Git</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#recommended-tools" class="toc-link">Recommended Tools</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#poetry-python-package-manager" class="toc-link">Poetry (Python Package Manager)</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#just-command-runner" class="toc-link">Just (Command Runner)</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#ide" class="toc-link">IDE</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#step-1-clone-the-repository" class="toc-link">Step 1: Clone The Repository</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#step-2-start-infrastructure-services" class="toc-link">Step 2: Start Infrastructure Services</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#step-3-set-up-the-backend" class="toc-link">Step 3: Set Up The Backend</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#step-4-set-up-the-cli" class="toc-link">Step 4: Set Up The CLI</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#step-5-configure-model-providers" class="toc-link">Step 5: Configure Model Providers</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#option-a-local-models-with-ollama-recommended-for-development" class="toc-link">Option A: Local Models with Ollama (Recommended for Development)</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#option-b-cloud-providers" class="toc-link">Option B: Cloud Providers</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#step-6-verify-the-setup" class="toc-link">Step 6: Verify The Setup</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#service-details" class="toc-link">Service Details</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#postgresql" class="toc-link">PostgreSQL</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#redis" class="toc-link">Redis</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#qdrant" class="toc-link">Qdrant</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#nats" class="toc-link">NATS</a>
+</li>
+<li class="toc-item depth-3">
+  <a href="#minio" class="toc-link">MinIO</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#running-tests" class="toc-link">Running Tests</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#running-linters" class="toc-link">Running Linters</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#database-operations" class="toc-link">Database Operations</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#viewing-logs" class="toc-link">Viewing Logs</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#stopping-everything" class="toc-link">Stopping Everything</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#port-conflicts" class="toc-link">Port Conflicts</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#docker-issues" class="toc-link">Docker Issues</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#python-issues" class="toc-link">Python Issues</a>
+</li>
+<li class="toc-item depth-2">
+  <a href="#database-connection-issues" class="toc-link">Database Connection Issues</a>
+</li>
+
+      </ul>
+    </aside>
+  
+
+  </div>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
