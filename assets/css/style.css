@@ -448,14 +448,16 @@ aside.site-sidebar {
 main.main-content {
   flex: 1;
   margin-left: var(--sidebar-width);
-  padding: 40px calc(var(--toc-width) + 48px) 40px 48px;
-  display: block;
+  margin-right: calc(var(--toc-width) + 24px);
+  padding: 40px 80px;
+  display: flex;
+  justify-content: center;
 }
 
 .content-wrapper {
   width: 100%;
+  min-width: 0;
   max-width: var(--content-max-width);
-  margin: 0 auto;
   display: flex;
   flex-direction: column;
 }
